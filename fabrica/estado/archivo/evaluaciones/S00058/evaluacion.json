@@ -1,0 +1,978 @@
+{
+ "evaluacion": "S00058",
+ "creada_el": "2026-11-30T07:51:21",
+ "judge_policy_version": "juez-sesion-v4",
+ "policy_hash": "8c697f2934a473ea265a952f207942fe7ad4852754395c8f8db52ae75311e8bc",
+ "judge_model": "claude-sonnet (subagente de la sesión, solo lectura de su tanda)",
+ "session_id": "cse_01Auekbypq3YC2P76P1vg9Ss",
+ "preguntas": 47,
+ "tandas": [
+  {
+   "tanda": "01",
+   "ids": [
+    "0.0",
+    "0.1",
+    "0.2",
+    "1.0",
+    "1.1",
+    "2.0",
+    "2.1",
+    "2.2",
+    "3.0",
+    "3.1"
+   ],
+   "prompt_sha256": "631965b212fd87c367c0f3ec661228795fa14494ccd567472f2dbee39f9c273e",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "0.0": "a9081aba58ab74fab164962b94a61d7cec759ebe3cf0b39f5e1678aa380c2b09",
+    "0.1": "94011d34c1f2c323fed667edbd18f3db5025d0fbc5295726ce7a28b1bf873330",
+    "0.2": "1870f1a9beb870446beabdbc2ab298d7b210550b19f9523d30f7cf9324032f89",
+    "1.0": "b784c7514952600d4a0f042db6e9e89eae75ff74429324efafa471e61fa5bd9b",
+    "1.1": "920cf1ab348d711b0aa1abdc3fd27bb62de2457224fadcd594cdc44dd9a3f53d",
+    "2.0": "88ce7281f2ad5f688467c6ea5674145969d99e226d8202a590cacccc9e7d258f",
+    "2.1": "56faa0d635fad9eed794eb6d6ed237ea8bc42b6d1ebc043b160c9c0d9816b0e4",
+    "2.2": "a2abb86d88b9b07e975d011a274a47e8c359664eda3298878441b6170d6939c7",
+    "3.0": "97b6611715ee81bfa8ded2aa2b232cd0b61039ba0a9d958dadfe68d1437f9340",
+    "3.1": "9a816d9813866b101c72dd67cf0275bf3f518dbdf49c59a14f70ae13962be1d9"
+   },
+   "veredictos": [
+    {
+     "question_id": "0.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto del art. 4 LO 5/2000 dice literalmente que el Ministerio Fiscal y el Juez de Menores velarán en todo momento por la protección de los derechos de las víctimas y perjudicados. La cita reproduce esa frase completa, que contiene los dos sujetos de la opción a. Las otras opciones (LAJ y Fiscal, Oficina de Atención a la Víctima y Juez, equipo técnico y entidad de protección) no coinciden con el texto. La pregunta es clara y no regala la respuesta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto indica que el Letrado de la Administración de Justicia debe derivar a la víctima de violencia a la Oficina de Atención a la Víctima competente. La cita recoge exactamente esa obligación, con el sujeto y el destino. Ninguna otra opción (asistencia jurídica gratuita, entidad de protección, servicios sociales municipales) aparece como destino de derivación en el texto. La pregunta está bien formada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto establece que, si no se personan y no renuncian ni reservan las acciones civiles, el Ministerio Fiscal las ejercitará si correspondiere. La cita contiene la condición y el sujeto completos. El LAJ solo informa, y el Juez de oficio y la entidad pública no aparecen en el texto con esa función. Hay una única respuesta correcta y la pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 12 LO 1/2004 enumera entre los legitimados para la acción de cesación de publicidad ilícita al Ministerio Fiscal, y la cita contiene la lista completa. Defensor del Pueblo, Consejo de Consumidores y Comisión Nacional de los Mercados no figuran en la lista, así que solo la opción a es correcta. La pregunta es clara, aunque la lista es una enumeración y el distractor no figura en ella. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto dice que están legitimadas las Asociaciones que tengan como objetivo único la defensa de los intereses de la mujer. La cita incluye esa condición. Las otras opciones (asociaciones de consumidores, de anunciantes, de utilidad pública) no aparecen en el artículo. Comparte artículo con 1.0, pero prueba un dato distinto (asociaciones frente a Fiscal) y no hay parecidas declaradas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 13.4 Ley 42/2007 dice que el Plan se aprueba mediante real decreto en un plazo máximo de dos años. La cita (apartado 4) contiene la norma y el plazo, que son los dos elementos de la opción a. Las demás combinaciones (orden ministerial, ley, acuerdo sectorial) contradicen el texto. Es un dato útil de examen (forma y plazo). No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto indica que el real decreto debe especificar la vigencia del Plan, que no podrá ser superior a diez años. La cita lo recoge íntegro. Cinco, seis y quince años no corresponden al texto (quince lo excede, y cinco y seis no son el máximo fijado). La parecida nueva:ley-42-2007:13:0 pregunta por la norma y el plazo de aprobación, que es un dato distinto de la vigencia, así que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Pregunta negativa. El texto del art. 13.2 enumera la comunidad científica, los agentes económicos y sociales, las Administraciones públicas afectadas y las organizaciones sin fines lucrativos. La cita contiene la lista completa, de modo que se ve que las opciones a, b y c figuran y que las entidades financieras no. La opción d es la única que no aparece. La pregunta es clara y el distractor es inequívocamente ajeno al texto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 24.2.d LO 3/2007 habla de promover la presencia equilibrada de mujeres y hombres en los órganos de control y de gobierno de los centros docentes. La cita contiene esa letra d) completa. Departamentos didácticos, asociaciones del alumnado y comisiones de convivencia no se mencionan en el texto. Hay una única respuesta correcta y la pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 24.2.b menciona que la eliminación de comportamientos y contenidos sexistas debe tener especial consideración en los libros de texto y materiales educativos. La cita contiene la letra b) completa. Las bibliotecas escolares, las páginas web y los reglamentos de régimen interior no figuran en el texto. Es una pregunta distinta de 3.0 (otra letra del apartado 2) y clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "01",
+    "transcripcion": "agent-a35227a9557583e04.jsonl",
+    "respuesta_sha256": "752b48d9777679e1f087a9e68a689ffc9e5be2ba1695b79f11fe0c9a739f1943"
+   },
+   "registrada_el": "2026-11-30T07:52:36",
+   "intentos": [
+    {
+     "t": "2026-11-30T07:52:36",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "01",
+      "transcripcion": "agent-a35227a9557583e04.jsonl",
+      "respuesta_sha256": "752b48d9777679e1f087a9e68a689ffc9e5be2ba1695b79f11fe0c9a739f1943"
+     },
+     "respuesta": "[\n{\"question_id\":\"0.0\",\"verdict\":\"VALID\",\"reason\":\"El texto del art. 4 LO 5/2000 dice literalmente que el Ministerio Fiscal y el Juez de Menores velarán en todo momento por la protección de los derechos de las víctimas y perjudicados. La cita reproduce esa frase completa, que contiene los dos sujetos de la opción a. Las otras opciones (LAJ y Fiscal, Oficina de Atención a la Víctima y Juez, equipo técnico y entidad de protección) no coinciden con el texto. La pregunta es clara y no regala la respuesta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.1\",\"verdict\":\"VALID\",\"reason\":\"El texto indica que el Letrado de la Administración de Justicia debe derivar a la víctima de violencia a la Oficina de Atención a la Víctima competente. La cita recoge exactamente esa obligación, con el sujeto y el destino. Ninguna otra opción (asistencia jurídica gratuita, entidad de protección, servicios sociales municipales) aparece como destino de derivación en el texto. La pregunta está bien formada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.2\",\"verdict\":\"VALID\",\"reason\":\"El texto establece que, si no se personan y no renuncian ni reservan las acciones civiles, el Ministerio Fiscal las ejercitará si correspondiere. La cita contiene la condición y el sujeto completos. El LAJ solo informa, y el Juez de oficio y la entidad pública no aparecen en el texto con esa función. Hay una única respuesta correcta y la pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 12 LO 1/2004 enumera entre los legitimados para la acción de cesación de publicidad ilícita al Ministerio Fiscal, y la cita contiene la lista completa. Defensor del Pueblo, Consejo de Consumidores y Comisión Nacional de los Mercados no figuran en la lista, así que solo la opción a es correcta. La pregunta es clara, aunque la lista es una enumeración y el distractor no figura en ella. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.1\",\"verdict\":\"VALID\",\"reason\":\"El texto dice que están legitimadas las Asociaciones que tengan como objetivo único la defensa de los intereses de la mujer. La cita incluye esa condición. Las otras opciones (asociaciones de consumidores, de anunciantes, de utilidad pública) no aparecen en el artículo. Comparte artículo con 1.0, pero prueba un dato distinto (asociaciones frente a Fiscal) y no hay parecidas declaradas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 13.4 Ley 42/2007 dice que el Plan se aprueba mediante real decreto en un plazo máximo de dos años. La cita (apartado 4) contiene la norma y el plazo, que son los dos elementos de la opción a. Las demás combinaciones (orden ministerial, ley, acuerdo sectorial) contradicen el texto. Es un dato útil de examen (forma y plazo). No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.1\",\"verdict\":\"VALID\",\"reason\":\"El texto indica que el real decreto debe especificar la vigencia del Plan, que no podrá ser superior a diez años. La cita lo recoge íntegro. Cinco, seis y quince años no corresponden al texto (quince lo excede, y cinco y seis no son el máximo fijado). La parecida nueva:ley-42-2007:13:0 pregunta por la norma y el plazo de aprobación, que es un dato distinto de la vigencia, así que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.2\",\"verdict\":\"VALID\",\"reason\":\"Pregunta negativa. El texto del art. 13.2 enumera la comunidad científica, los agentes económicos y sociales, las Administraciones públicas afectadas y las organizaciones sin fines lucrativos. La cita contiene la lista completa, de modo que se ve que las opciones a, b y c figuran y que las entidades financieras no. La opción d es la única que no aparece. La pregunta es clara y el distractor es inequívocamente ajeno al texto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 24.2.d LO 3/2007 habla de promover la presencia equilibrada de mujeres y hombres en los órganos de control y de gobierno de los centros docentes. La cita contiene esa letra d) completa. Departamentos didácticos, asociaciones del alumnado y comisiones de convivencia no se mencionan en el texto. Hay una única respuesta correcta y la pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 24.2.b menciona que la eliminación de comportamientos y contenidos sexistas debe tener especial consideración en los libros de texto y materiales educativos. La cita contiene la letra b) completa. Las bibliotecas escolares, las páginas web y los reglamentos de régimen interior no figuran en el texto. Es una pregunta distinta de 3.0 (otra letra del apartado 2) y clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "02",
+   "ids": [
+    "3.2",
+    "4.0",
+    "4.1",
+    "5.0",
+    "5.1",
+    "6.0",
+    "6.1",
+    "6.2",
+    "7.0",
+    "7.1"
+   ],
+   "prompt_sha256": "8cd2e51c4f07665ed3bf8016fdd5b3fd76075427be049e01fc56d95b0ebe00c2",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "3.2": "059d2d5889905ffca78d72914931b007d58b74d9c2c2e4f925f39e1f26a80eec",
+    "4.0": "c2c89cc30baf31853d5d75b5543196d0dda7655dc8f163c19227cd880dcf3b76",
+    "4.1": "1fd28ccfdfc2c79ee484234a25b071273d0a3b03970774c34ee45c76b1165df8",
+    "5.0": "7733b3e6ce0278de3cba60bf8a5ea26347a9972b07d215d8298c8fbed903d259",
+    "5.1": "04640e147ea91d72c1d323445684975744906fe6773d9f7e6ede58d519ff7a7f",
+    "6.0": "68423143e244b9b07881916ad3cb08f1bc00da1aa6619ad15e460d8595c35311",
+    "6.1": "c68ab3042502b7feff9973f95d611c2339a61c21aaf22e6bf0de53bb56939225",
+    "6.2": "54ee82182c1b5e71176a3c76c20e3e45805a459baf77e8698850770f3718799c",
+    "7.0": "de09342aaae60c9cc596c73a200df705703606c4ee9d870d3371eab93c268b58",
+    "7.1": "0ece74d0c1d880bf6f72e282ad61a6db845bb8cbd6560020423a7ea68c722869"
+   },
+   "veredictos": [
+    {
+     "question_id": "3.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 24.2.c) prevé exactamente la integración del estudio y aplicación del principio de igualdad en los programas de formación inicial y permanente del profesorado, y la cita lo recoge completo. Las otras opciones (asignatura optativa de coeducación, reserva de plazas, informe del Instituto de las Mujeres) no figuran en el texto como actuaciones exigidas. La pregunta está bien formada y el escenario es útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 6.2 dice que los guardias civiles deben comunicar previamente a sus superiores los desplazamientos al extranjero, y la cita contiene esa frase entera. Los distractores (autorización de la Dirección General, Delegación del Gobierno, Ministerio de Defensa) no aparecen en el texto. No hay parecidas. La pregunta es clara y la respuesta no se delata.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto aplica a los desplazamientos al extranjero las mismas limitaciones que a los desplazamientos por territorio nacional, y la cita lo dice. La parecida 4.0 evalúa otro hecho de la misma frase (la comunicación previa a los superiores), no las limitaciones, así que no es duplicada. Los distractores no están respaldados por el texto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 9.2.f) atribuye a la Subsecretaría la coordinación e impulso de la política de tráfico y seguridad vial, y la cita incluye ese apartado f). Secretaría de Estado de Seguridad, Dirección General de la Guardia Civil y Secretaría General Técnica no tienen esa función en el texto. La cita es larga, pero contiene todo lo necesario.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 9.2.c) atribuye a la Subsecretaría la gestión de las competencias sobre procesos electorales y registro de partidos políticos, y la cita llega hasta ese apartado c). La parecida 5.0 evalúa otra función (el apartado f, tráfico), aunque la respuesta sea la misma, así que no es duplicada. La Dirección General de Política Interior aparece en el texto solo como órgano dependiente, sin esa atribución, por lo que no compite como correcta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 27.2 fija un plazo de validez de cinco días si las pruebas son en la misma localidad y de diez días en otro caso. La cita incluye ambos plazos, así que diez días queda identificado como distractor. Tres y quince días no aparecen en el texto. Es una pregunta de plazo, apta para examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 27.2 exige que el documento sea visado previamente por la Intervención de Armas de la Guardia Civil, y la cita lo dice. Sin ese visado el documento no es válido. Notario, federación deportiva y autoridad municipal no aparecen en el texto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 27.1 permite probar las armas en campos de federaciones deportivas, polígonos, campos o galerías de tiro autorizados y terrenos cinegéticos controlados, y la cita lo recoge. La condición del permiso de la Intervención de Armas está en el enunciado. Los distractores (fincas privadas, acuartelamientos, espacios abiertos) no figuran en el texto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 37.1 da al delegado de protección de datos un plazo máximo de dos meses desde la recepción de la reclamación para comunicar su decisión al afectado, y la cita lo contiene. El distractor de un mes corresponde al apartado 2 (reclamación remitida por la AEPD), pero la pregunta fija claramente el supuesto del apartado 1. Tres meses y quince días hábiles no aparecen en el texto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 37.2 establece que, si la AEPD remite la reclamación al delegado de protección de datos, este responde en el plazo de un mes, y la cita lo recoge. El distractor de dos meses pertenece al supuesto del apartado 1, que el enunciado excluye al hablar de la remisión por la Agencia. La pregunta evalúa un hecho distinto del de 7.0 (otro supuesto y otro plazo), así que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "02",
+    "transcripcion": "agent-aef6138a615f3bdbd.jsonl",
+    "respuesta_sha256": "1050c417df081a39df799c3c29cb87b4801cd5807f3706a10d4db9de2c09141e"
+   },
+   "registrada_el": "2026-11-30T07:52:36",
+   "intentos": [
+    {
+     "t": "2026-11-30T07:52:36",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "02",
+      "transcripcion": "agent-aef6138a615f3bdbd.jsonl",
+      "respuesta_sha256": "1050c417df081a39df799c3c29cb87b4801cd5807f3706a10d4db9de2c09141e"
+     },
+     "respuesta": "[\n{\"question_id\":\"3.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 24.2.c) prevé exactamente la integración del estudio y aplicación del principio de igualdad en los programas de formación inicial y permanente del profesorado, y la cita lo recoge completo. Las otras opciones (asignatura optativa de coeducación, reserva de plazas, informe del Instituto de las Mujeres) no figuran en el texto como actuaciones exigidas. La pregunta está bien formada y el escenario es útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 6.2 dice que los guardias civiles deben comunicar previamente a sus superiores los desplazamientos al extranjero, y la cita contiene esa frase entera. Los distractores (autorización de la Dirección General, Delegación del Gobierno, Ministerio de Defensa) no aparecen en el texto. No hay parecidas. La pregunta es clara y la respuesta no se delata.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.1\",\"verdict\":\"VALID\",\"reason\":\"El texto aplica a los desplazamientos al extranjero las mismas limitaciones que a los desplazamientos por territorio nacional, y la cita lo dice. La parecida 4.0 evalúa otro hecho de la misma frase (la comunicación previa a los superiores), no las limitaciones, así que no es duplicada. Los distractores no están respaldados por el texto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 9.2.f) atribuye a la Subsecretaría la coordinación e impulso de la política de tráfico y seguridad vial, y la cita incluye ese apartado f). Secretaría de Estado de Seguridad, Dirección General de la Guardia Civil y Secretaría General Técnica no tienen esa función en el texto. La cita es larga, pero contiene todo lo necesario.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 9.2.c) atribuye a la Subsecretaría la gestión de las competencias sobre procesos electorales y registro de partidos políticos, y la cita llega hasta ese apartado c). La parecida 5.0 evalúa otra función (el apartado f, tráfico), aunque la respuesta sea la misma, así que no es duplicada. La Dirección General de Política Interior aparece en el texto solo como órgano dependiente, sin esa atribución, por lo que no compite como correcta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 27.2 fija un plazo de validez de cinco días si las pruebas son en la misma localidad y de diez días en otro caso. La cita incluye ambos plazos, así que diez días queda identificado como distractor. Tres y quince días no aparecen en el texto. Es una pregunta de plazo, apta para examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 27.2 exige que el documento sea visado previamente por la Intervención de Armas de la Guardia Civil, y la cita lo dice. Sin ese visado el documento no es válido. Notario, federación deportiva y autoridad municipal no aparecen en el texto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 27.1 permite probar las armas en campos de federaciones deportivas, polígonos, campos o galerías de tiro autorizados y terrenos cinegéticos controlados, y la cita lo recoge. La condición del permiso de la Intervención de Armas está en el enunciado. Los distractores (fincas privadas, acuartelamientos, espacios abiertos) no figuran en el texto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 37.1 da al delegado de protección de datos un plazo máximo de dos meses desde la recepción de la reclamación para comunicar su decisión al afectado, y la cita lo contiene. El distractor de un mes corresponde al apartado 2 (reclamación remitida por la AEPD), pero la pregunta fija claramente el supuesto del apartado 1. Tres meses y quince días hábiles no aparecen en el texto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 37.2 establece que, si la AEPD remite la reclamación al delegado de protección de datos, este responde en el plazo de un mes, y la cita lo recoge. El distractor de dos meses pertenece al supuesto del apartado 1, que el enunciado excluye al hablar de la remisión por la Agencia. La pregunta evalúa un hecho distinto del de 7.0 (otro supuesto y otro plazo), así que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "03",
+   "ids": [
+    "7.2",
+    "8.0",
+    "8.1",
+    "8.2",
+    "9.0",
+    "10.0",
+    "11.0",
+    "11.1",
+    "11.2",
+    "12.0"
+   ],
+   "prompt_sha256": "58092c7d7d117a184a8731a6468f0c831a8301262d93a9c6b861b80bf37586bd",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "7.2": "b075a4bca1b84a2ce465193127440976a5bf1d1296c2e5f3128e5b8389aff477",
+    "8.0": "78d2d91a3d2b33b062b2d3d3946854039ec1fcf3690ae6c946313095ba4a2836",
+    "8.1": "4c625675daed92a48e3045c24c6cb0828a9cfa1b0b4e60e0e980494a2478705f",
+    "8.2": "3c352e4158c5bf2d0eada2554136a300764b0cec012ba6abe50da22c51b962ee",
+    "9.0": "3f8a24960808223fe407eb9e58d193d27578bd83ba650204c86f38f2fe7cf764",
+    "10.0": "c82b814b05ad32c2efb1ccbdd57c4e45cae478d5621a2c8ec93fe8abb64814ca",
+    "11.0": "841dc2f220e7f99816f26cb06c598c3a309c41c51d7d75b2d571e5597927cf59",
+    "11.1": "f46aff94a410676260df407eb5a8028548391f9f5819c765769e4f3c19d9e706",
+    "11.2": "14c99016594945293cc680c77b8683cc5269f4023d218c826cb09d7095f9dec8",
+    "12.0": "2d715ed54b310882d5e3b23a824a9079145b126146166210ac010bd0e90ab21d"
+   },
+   "veredictos": [
+    {
+     "question_id": "7.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 37.2 dice que, si el DPD no comunica la respuesta en el plazo, la autoridad continuará el procedimiento conforme al Título VIII. La cita contiene exactamente ese elemento. Las otras opciones (silencio desestimatorio, sanción automática, nueva reclamación) no figuran en el texto. La parecida nueva:lo-3-2018:37:1 pregunta por el plazo de un mes, que es otro dato, así que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 9.1 atribuye a la Inspección de Trabajo y Seguridad Social la vigilancia y control de la normativa, y la cita lo recoge. El INSST solo presta colaboración pericial y asesoramiento técnico (apdo. 2), y las otras opciones no tienen respaldo como titulares de la función. Solo una opción es correcta y la pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 9.1.f faculta al inspector a ordenar la paralización inmediata de trabajos ante riesgo grave e inminente, y la cita incluye esa letra completa. El texto dice que la Inspección propone la sanción (no la impone), no prevé clausura definitiva y no exige autorización judicial. Por tanto, las demás opciones son incorrectas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 9.1.c indica que la Inspección elabora los informes solicitados por los Juzgados de lo Social en demandas de accidentes de trabajo y enfermedades profesionales, y la cita lo contiene íntegro. Despidos colectivos, conflictos colectivos y reclamaciones salariales no aparecen en el texto. Respuesta única y pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "9.0",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "Es una pregunta NO. El art. 48 solo permite dispensar la muerte dolosa del cónyuge o de la persona con análoga afectividad y el parentesco de tercer grado colateral. Las opciones a, b y c aparecen en la cita. La opción d (parentesco en línea recta) no se menciona en el texto, y que sea un impedimento no dispensable depende de otro artículo (el 47) que no está incluido. Solo se llega a ella por eliminación, así que la respaldada se marca false por prudencia.",
+     "criteria_checked": {
+      "respaldada": false,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 41 permite que el reglamento introduzca especificaciones o graduaciones sin crear nuevas infracciones o sanciones ni alterar su naturaleza y límites. La cita recoge ese contenido, aunque queda cortada antes de la finalidad. Tipificar nuevas infracciones, elevar importes (alteraría los límites) o modificar la naturaleza quedan excluidos por el propio texto. Respuesta única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 16.1 exige el informe previo de la Abogacía del Estado en la provincia antes de dictar la expulsión, y la cita lo contiene. El Consejo de Estado, la Comisaría General y el Ministerio Fiscal no aparecen en el texto. La excepción por urgencia no hace falta para elegir la respuesta. Ninguna otra opción es correcta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 16.1 exceptúa el informe previo cuando concurran razones de urgencia debidamente motivadas, y la cita incluye la cláusula completa. Renuncia del interesado, condena penal firme y autorización de la Delegación del Gobierno no figuran en el texto. Pregunta distinta de la 11.0 (esta trata de la excepción) y sin parecidas listadas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 16.2 dice que el interesado puede presentar personalmente sus medios de defensa ante el órgano consultivo, salvo que se opongan motivos de seguridad del Estado. La cita contiene la regla y la excepción. Las demás opciones (solo escrito, solo por abogado, autorización de la autoridad) contradicen o no aparecen en el texto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 5.3 establece que las edades del articulado se refieren siempre al momento de la comisión de los hechos, aunque se rebasen antes del procedimiento o durante él. La cita recoge el elemento decisivo. Inicio del procedimiento, sentencia y detención quedan descartados por el texto. Respuesta única y pregunta útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "03",
+    "transcripcion": "agent-aa24785d60c838f31.jsonl",
+    "respuesta_sha256": "ea1e3aa1778e11940c6c3f88e101c85d9ca0c424ccaa7fe2aeb9c7c2235e8abb"
+   },
+   "registrada_el": "2026-11-30T07:53:22",
+   "intentos": [
+    {
+     "t": "2026-11-30T07:53:22",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "03",
+      "transcripcion": "agent-aa24785d60c838f31.jsonl",
+      "respuesta_sha256": "ea1e3aa1778e11940c6c3f88e101c85d9ca0c424ccaa7fe2aeb9c7c2235e8abb"
+     },
+     "respuesta": "[\n{\"question_id\":\"7.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 37.2 dice que, si el DPD no comunica la respuesta en el plazo, la autoridad continuará el procedimiento conforme al Título VIII. La cita contiene exactamente ese elemento. Las otras opciones (silencio desestimatorio, sanción automática, nueva reclamación) no figuran en el texto. La parecida nueva:lo-3-2018:37:1 pregunta por el plazo de un mes, que es otro dato, así que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 9.1 atribuye a la Inspección de Trabajo y Seguridad Social la vigilancia y control de la normativa, y la cita lo recoge. El INSST solo presta colaboración pericial y asesoramiento técnico (apdo. 2), y las otras opciones no tienen respaldo como titulares de la función. Solo una opción es correcta y la pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 9.1.f faculta al inspector a ordenar la paralización inmediata de trabajos ante riesgo grave e inminente, y la cita incluye esa letra completa. El texto dice que la Inspección propone la sanción (no la impone), no prevé clausura definitiva y no exige autorización judicial. Por tanto, las demás opciones son incorrectas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 9.1.c indica que la Inspección elabora los informes solicitados por los Juzgados de lo Social en demandas de accidentes de trabajo y enfermedades profesionales, y la cita lo contiene íntegro. Despidos colectivos, conflictos colectivos y reclamaciones salariales no aparecen en el texto. Respuesta única y pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"9.0\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"Es una pregunta NO. El art. 48 solo permite dispensar la muerte dolosa del cónyuge o de la persona con análoga afectividad y el parentesco de tercer grado colateral. Las opciones a, b y c aparecen en la cita. La opción d (parentesco en línea recta) no se menciona en el texto, y que sea un impedimento no dispensable depende de otro artículo (el 47) que no está incluido. Solo se llega a ella por eliminación, así que la respaldada se marca false por prudencia.\",\"criteria_checked\":{\"respaldada\":false,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 41 permite que el reglamento introduzca especificaciones o graduaciones sin crear nuevas infracciones o sanciones ni alterar su naturaleza y límites. La cita recoge ese contenido, aunque queda cortada antes de la finalidad. Tipificar nuevas infracciones, elevar importes (alteraría los límites) o modificar la naturaleza quedan excluidos por el propio texto. Respuesta única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 16.1 exige el informe previo de la Abogacía del Estado en la provincia antes de dictar la expulsión, y la cita lo contiene. El Consejo de Estado, la Comisaría General y el Ministerio Fiscal no aparecen en el texto. La excepción por urgencia no hace falta para elegir la respuesta. Ninguna otra opción es correcta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 16.1 exceptúa el informe previo cuando concurran razones de urgencia debidamente motivadas, y la cita incluye la cláusula completa. Renuncia del interesado, condena penal firme y autorización de la Delegación del Gobierno no figuran en el texto. Pregunta distinta de la 11.0 (esta trata de la excepción) y sin parecidas listadas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 16.2 dice que el interesado puede presentar personalmente sus medios de defensa ante el órgano consultivo, salvo que se opongan motivos de seguridad del Estado. La cita contiene la regla y la excepción. Las demás opciones (solo escrito, solo por abogado, autorización de la autoridad) contradicen o no aparecen en el texto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 5.3 establece que las edades del articulado se refieren siempre al momento de la comisión de los hechos, aunque se rebasen antes del procedimiento o durante él. La cita recoge el elemento decisivo. Inicio del procedimiento, sentencia y detención quedan descartados por el texto. Respuesta única y pregunta útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "04",
+   "ids": [
+    "12.1",
+    "12.2",
+    "13.0",
+    "13.1",
+    "14.0",
+    "14.1",
+    "15.0",
+    "15.1",
+    "16.0",
+    "16.1"
+   ],
+   "prompt_sha256": "b2ffa45f285c41d7ee9b02b734c7e644dbde1d62f2aebef5012c0aff35695193",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "12.1": "be189bed4db6d0a3b3bd3dff5d863aaeed120cd2b3b9cfff7c6b5c55938eb486",
+    "12.2": "115185035921ce496f1f5367b78d1d625fd355de6459d577787ece47337117b9",
+    "13.0": "67813cdd0cc0cb6ada14cf6e977769dd310ac574074d5eac2d7df3d6fbca4d3b",
+    "13.1": "6ba460214d1f4e45e8bae379ac9019be9af7e054160a2261bfaa7a41bba01092",
+    "14.0": "3bccb0129f2674387d630ce88d4f0d8fe26a5111d460d8a24ef65d06b9528429",
+    "14.1": "3f65d47de3c984807c06b2ae8ac3164056519c633e9fa71032b4a4bb90b2be3c",
+    "15.0": "df27484039e7e7fa9df52ca604f1f7398fb00c40625285801b5f1f61a2e39864",
+    "15.1": "6bf2a568c55cdbfa6cdf24b4649576f18f5e7dd9221f2ef7264296c2fe2bf216",
+    "16.0": "c7bf2b331cd83a594ea7e0b2ea50b778b28fa83beb1445fea63cb0903919012d",
+    "16.1": "b8b0ca43b55c2dc84379d696de00a9b4c14be9e26a57128a359e5fe226bbd32f"
+   },
+   "veredictos": [
+    {
+     "question_id": "12.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 5.2 dice que a los menores con las circunstancias de los nº 1, 2 y 3 del art. 20 CP se les aplican, en caso necesario, las medidas terapéuticas del art. 7.1 letras d) y e). La opción a lo recoge literalmente. La cita contiene todo lo necesario y los distractores (internamiento cerrado, libertad vigilada, prestaciones) no aparecen como aplicables en el texto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 5.1 establece que los menores son responsables cuando cometen los hechos del art. 1 y no concurre causa de exención o extinción. La opción a es fiel y la cita basta. Los distractores (infracción administrativa grave, peligrosidad social, condena previa) no figuran en el texto. Es un requisito concreto y útil para examen, y no duplica la 12.1, que trata del apartado 2.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 13.2 dice que la Administración promoverá acuerdos de autorregulación para contribuir al cumplimiento de la legislación publicitaria. La opción a es literal, la cita lo contiene y los otros tipos de acuerdo o contrato no aparecen en el texto. No hay parecidas declaradas. La 13.1 pregunta por los mecanismos, un dato distinto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 13.2 exige que los acuerdos de autorregulación cuenten con mecanismos de control preventivo y de resolución extrajudicial de controversias eficaces. La opción a coincide y la cita lo recoge completo. Los distractores (sanción económica, inspección, arbitraje obligatorio) no figuran en el texto. Pregunta un dato distinto del de la 13.0, por lo que no la considero duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "14.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 14.1 dice que el Ministerio de Medio Ambiente y los Ministerios afectados elaboran de forma conjunta los Planes Sectoriales. La opción a lo reproduce. La cita contiene el elemento de elaboración. Las comunidades autónomas solo son consultadas (apartado 2), y la Conferencia Sectorial y el Consejo Estatal no aparecen. No hay parecidas declaradas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "14.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 14.3 dice que el Consejo de Ministros aprueba los Planes sectoriales mediante Real Decreto, a propuesta conjunta del Ministerio de Medio Ambiente y los Ministerios implicados. La opción a es correcta, y la cita contiene tanto el órgano como la norma. Ninguna otra opción está respaldada. La parecida 14.0 trata de quién elabora los planes, no de quién los aprueba, así que no es el mismo hecho.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 25.2 lista como actuaciones a promover la inclusión de enseñanzas en los planes de estudio, la creación de postgrados específicos y la realización de estudios e investigaciones. Solo la opción a (postgrados específicos) figura en la lista. La reserva de plazas, la paridad en tribunales de tesis y la gratuidad no aparecen. La cita incluye la lista completa. No hay parecidas declaradas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 25.1 dice que las Administraciones fomentarán la enseñanza y la investigación sobre el significado y alcance de la igualdad entre mujeres y hombres. La opción a lo recoge y la cita es suficiente. Los distractores (contratación preferente, unidades sancionadoras, exención de tasas) no figuran en el texto. La parecida 15.0 pregunta por el apartado 2 (qué se promueve), así que la pregunta es distinta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Pregunta NO. El art. 7.1 enumera como límites el régimen disciplinario, el secreto profesional y el respeto a la dignidad de las personas, las instituciones y los poderes públicos. La opción d (autorización previa de superiores) no figura, y es la correcta. La cita contiene los tres límites que aparecen como distractores, así que se ve que las otras opciones sí están en el texto. Solo una opción es la ausente.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 7.2 dice que en asuntos de servicio la libertad de expresión queda sujeta a la disciplina y a los deberes de neutralidad política y sindical, y de reserva. La opción a es literal y la cita basta. Obediencia y subordinación, imparcialidad y confidencialidad judicial, y lealtad y exclusividad no figuran en el texto. Es distinta de la 16.0, que trata del apartado 1.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "04",
+    "transcripcion": "agent-a377c153b80ba66b4.jsonl",
+    "respuesta_sha256": "7c2dbe3a3f535888f107fdf8b1c86ff25a2a81232aada4ed5f085b79f04922e0"
+   },
+   "registrada_el": "2026-11-30T07:53:18",
+   "intentos": [
+    {
+     "t": "2026-11-30T07:53:18",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "04",
+      "transcripcion": "agent-a377c153b80ba66b4.jsonl",
+      "respuesta_sha256": "7c2dbe3a3f535888f107fdf8b1c86ff25a2a81232aada4ed5f085b79f04922e0"
+     },
+     "respuesta": "[\n{\"question_id\":\"12.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 5.2 dice que a los menores con las circunstancias de los nº 1, 2 y 3 del art. 20 CP se les aplican, en caso necesario, las medidas terapéuticas del art. 7.1 letras d) y e). La opción a lo recoge literalmente. La cita contiene todo lo necesario y los distractores (internamiento cerrado, libertad vigilada, prestaciones) no aparecen como aplicables en el texto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 5.1 establece que los menores son responsables cuando cometen los hechos del art. 1 y no concurre causa de exención o extinción. La opción a es fiel y la cita basta. Los distractores (infracción administrativa grave, peligrosidad social, condena previa) no figuran en el texto. Es un requisito concreto y útil para examen, y no duplica la 12.1, que trata del apartado 2.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 13.2 dice que la Administración promoverá acuerdos de autorregulación para contribuir al cumplimiento de la legislación publicitaria. La opción a es literal, la cita lo contiene y los otros tipos de acuerdo o contrato no aparecen en el texto. No hay parecidas declaradas. La 13.1 pregunta por los mecanismos, un dato distinto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 13.2 exige que los acuerdos de autorregulación cuenten con mecanismos de control preventivo y de resolución extrajudicial de controversias eficaces. La opción a coincide y la cita lo recoge completo. Los distractores (sanción económica, inspección, arbitraje obligatorio) no figuran en el texto. Pregunta un dato distinto del de la 13.0, por lo que no la considero duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 14.1 dice que el Ministerio de Medio Ambiente y los Ministerios afectados elaboran de forma conjunta los Planes Sectoriales. La opción a lo reproduce. La cita contiene el elemento de elaboración. Las comunidades autónomas solo son consultadas (apartado 2), y la Conferencia Sectorial y el Consejo Estatal no aparecen. No hay parecidas declaradas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 14.3 dice que el Consejo de Ministros aprueba los Planes sectoriales mediante Real Decreto, a propuesta conjunta del Ministerio de Medio Ambiente y los Ministerios implicados. La opción a es correcta, y la cita contiene tanto el órgano como la norma. Ninguna otra opción está respaldada. La parecida 14.0 trata de quién elabora los planes, no de quién los aprueba, así que no es el mismo hecho.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 25.2 lista como actuaciones a promover la inclusión de enseñanzas en los planes de estudio, la creación de postgrados específicos y la realización de estudios e investigaciones. Solo la opción a (postgrados específicos) figura en la lista. La reserva de plazas, la paridad en tribunales de tesis y la gratuidad no aparecen. La cita incluye la lista completa. No hay parecidas declaradas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 25.1 dice que las Administraciones fomentarán la enseñanza y la investigación sobre el significado y alcance de la igualdad entre mujeres y hombres. La opción a lo recoge y la cita es suficiente. Los distractores (contratación preferente, unidades sancionadoras, exención de tasas) no figuran en el texto. La parecida 15.0 pregunta por el apartado 2 (qué se promueve), así que la pregunta es distinta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.0\",\"verdict\":\"VALID\",\"reason\":\"Pregunta NO. El art. 7.1 enumera como límites el régimen disciplinario, el secreto profesional y el respeto a la dignidad de las personas, las instituciones y los poderes públicos. La opción d (autorización previa de superiores) no figura, y es la correcta. La cita contiene los tres límites que aparecen como distractores, así que se ve que las otras opciones sí están en el texto. Solo una opción es la ausente.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 7.2 dice que en asuntos de servicio la libertad de expresión queda sujeta a la disciplina y a los deberes de neutralidad política y sindical, y de reserva. La opción a es literal y la cita basta. Obediencia y subordinación, imparcialidad y confidencialidad judicial, y lealtad y exclusividad no figuran en el texto. Es distinta de la 16.0, que trata del apartado 1.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "05",
+   "ids": [
+    "17.0",
+    "17.1",
+    "18.0",
+    "18.1",
+    "18.2",
+    "19.0",
+    "19.1"
+   ],
+   "prompt_sha256": "ccda55653571c2948e542f0e6b9e69fad4a4f7b9b5242fb929154bf1043e22aa",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "17.0": "101a06790087e11aa5349d4277d1e1bb0e9a0755d0b0e9b2d35a86fe6ba0a48f",
+    "17.1": "f5bc4c72b0e2a82a6aec810d15926f06c6fc59799c2ac2f07a8e6e3828f9b894",
+    "18.0": "ddbe20eff4b59bec830d3d0803d28538e545ecee24046ca79cfd096c841414f3",
+    "18.1": "922de543d21f432204e4ca71eb80fb43d998b12413978776893b2e83ca632615",
+    "18.2": "884df4db4309317399e4fe58ce81a905fd2ce183eb2c994854ee138964365f4a",
+    "19.0": "79f0f3451ef66b73c773c2a2ac1a935287be01cea0893e6782e271f2551b93c9",
+    "19.1": "dce583ca8f08c656828e02586b94898f195eac54e760482afc280da0753cdcbf"
+   },
+   "veredictos": [
+    {
+     "question_id": "17.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 2.e) del art. 10 atribuye a la Secretaría General Técnica 'la coordinación de las relaciones del Departamento con el Defensor del Pueblo'. La cita incluye el encabezado (SGT) y el párrafo e), así que basta por sí sola. Ninguna otra opción (Subsecretaría, Gabinete, Secretaría de Estado de Seguridad) aparece con esa función en el texto. La parecida rd-207-2024-32 trata del Registro Nacional de Asociaciones, un hecho distinto aunque la respuesta sea el mismo órgano. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "17.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 2 dice que las funciones corresponden a la SGT 'salvo que estén expresamente atribuidas a otros órganos del Departamento'. La cita recoge esa salvedad literal. Los distractores (avocación del Ministro, Guardia Civil, materias de la UE) no figuran en el texto como salvedad. La pregunta es específica y útil, no una mera fórmula de aprobación. No hay duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 28.2 establece que el marcado único incluye el nombre del fabricante o marca, el país o lugar de fabricación, la numeración de fábrica y el modelo cuando sea posible. Eso coincide con la opción a, y la cita contiene todos los elementos. Los distractores (propietario, licencia, guía de pertenencia, armero) no están en el texto. Es una pregunta de contenido enumerado, útil para examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 28.2 dice que, si un componente esencial es demasiado pequeño para el marcado, 'se marcará al menos con la numeración de fábrica'. La cita lo recoge literalmente. Las demás opciones (nombre del fabricante, código de la Intervención, año y lugar) no son lo exigido como mínimo. El apartado 3 menciona dos números para componentes pequeños, pero eso no contradice la opción a. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 28.3.a) dice que la numeración de fábrica incluye el 'número asignado a cada fábrica o taller por la Intervención Central de Armas y Explosivos'. La cita contiene ese dato y basta para responder. El Banco Oficial de Pruebas, el Ministerio de Industria y la Delegación del Gobierno no aparecen con esa función. Es una pregunta sobre un órgano concreto y es útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 40 dice que las transferencias internacionales se rigen también por 'las circulares de la Agencia Española de Protección de Datos y de las autoridades autonómicas de protección de datos, en el ámbito de sus respectivas competencias'. La cita contiene ese elemento completo. Los distractores (CEPD/Comisión Europea, ministerios, Banco de España/CNMV) no están en el texto. No hay duplicada y la pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.1",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El texto dice que 'en todo caso se aplicarán a los tratamientos en que consista la propia transferencia las disposiciones contenidas en dichas normas, en particular las que regulan los principios de protección de datos', así que la respuesta está respaldada. Pero la cita sola no es suficiente: 'dichas normas' no tiene referente sin la primera frase (RGPD, LO 3/2018, normas de desarrollo y circulares). La opción correcta ('Las de esas normas...') tampoco es autosuficiente, porque ni la pregunta ni la opción dicen cuáles son esas normas. Además es la única opción redactada en términos del propio artículo, así que los distractores genéricos (país de destino, cláusulas contractuales, sede del encargado) la delatan. Hay que reformular la pregunta y la cita.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": false,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "05",
+    "transcripcion": "agent-a7eb582fec1b1b81c.jsonl",
+    "respuesta_sha256": "1d1a52e7090efa8458d00cbeffc107a49a37fbb77d885588900c92919cd98f76"
+   },
+   "registrada_el": "2026-11-30T07:53:55",
+   "intentos": [
+    {
+     "t": "2026-11-30T07:53:55",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "05",
+      "transcripcion": "agent-a7eb582fec1b1b81c.jsonl",
+      "respuesta_sha256": "1d1a52e7090efa8458d00cbeffc107a49a37fbb77d885588900c92919cd98f76"
+     },
+     "respuesta": "[\n{\"question_id\":\"17.0\",\"verdict\":\"VALID\",\"reason\":\"El apartado 2.e) del art. 10 atribuye a la Secretaría General Técnica 'la coordinación de las relaciones del Departamento con el Defensor del Pueblo'. La cita incluye el encabezado (SGT) y el párrafo e), así que basta por sí sola. Ninguna otra opción (Subsecretaría, Gabinete, Secretaría de Estado de Seguridad) aparece con esa función en el texto. La parecida rd-207-2024-32 trata del Registro Nacional de Asociaciones, un hecho distinto aunque la respuesta sea el mismo órgano. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"17.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado 2 dice que las funciones corresponden a la SGT 'salvo que estén expresamente atribuidas a otros órganos del Departamento'. La cita recoge esa salvedad literal. Los distractores (avocación del Ministro, Guardia Civil, materias de la UE) no figuran en el texto como salvedad. La pregunta es específica y útil, no una mera fórmula de aprobación. No hay duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 28.2 establece que el marcado único incluye el nombre del fabricante o marca, el país o lugar de fabricación, la numeración de fábrica y el modelo cuando sea posible. Eso coincide con la opción a, y la cita contiene todos los elementos. Los distractores (propietario, licencia, guía de pertenencia, armero) no están en el texto. Es una pregunta de contenido enumerado, útil para examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 28.2 dice que, si un componente esencial es demasiado pequeño para el marcado, 'se marcará al menos con la numeración de fábrica'. La cita lo recoge literalmente. Las demás opciones (nombre del fabricante, código de la Intervención, año y lugar) no son lo exigido como mínimo. El apartado 3 menciona dos números para componentes pequeños, pero eso no contradice la opción a. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 28.3.a) dice que la numeración de fábrica incluye el 'número asignado a cada fábrica o taller por la Intervención Central de Armas y Explosivos'. La cita contiene ese dato y basta para responder. El Banco Oficial de Pruebas, el Ministerio de Industria y la Delegación del Gobierno no aparecen con esa función. Es una pregunta sobre un órgano concreto y es útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"19.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 40 dice que las transferencias internacionales se rigen también por 'las circulares de la Agencia Española de Protección de Datos y de las autoridades autonómicas de protección de datos, en el ámbito de sus respectivas competencias'. La cita contiene ese elemento completo. Los distractores (CEPD/Comisión Europea, ministerios, Banco de España/CNMV) no están en el texto. No hay duplicada y la pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"19.1\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El texto dice que 'en todo caso se aplicarán a los tratamientos en que consista la propia transferencia las disposiciones contenidas en dichas normas, en particular las que regulan los principios de protección de datos', así que la respuesta está respaldada. Pero la cita sola no es suficiente: 'dichas normas' no tiene referente sin la primera frase (RGPD, LO 3/2018, normas de desarrollo y circulares). La opción correcta ('Las de esas normas...') tampoco es autosuficiente, porque ni la pregunta ni la opción dicen cuáles son esas normas. Además es la única opción redactada en términos del propio artículo, así que los distractores genéricos (país de destino, cláusulas contractuales, sede del encargado) la delatan. Hay que reformular la pregunta y la cita.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":false,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  }
+ ]
+}
