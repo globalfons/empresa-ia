@@ -1,0 +1,962 @@
+{
+ "evaluacion": "S00059",
+ "creada_el": "2026-12-07T07:50:50",
+ "judge_policy_version": "juez-sesion-v4",
+ "policy_hash": "8c697f2934a473ea265a952f207942fe7ad4852754395c8f8db52ae75311e8bc",
+ "judge_model": "claude-sonnet (subagente de la sesión, solo lectura de su tanda)",
+ "session_id": "cse_01Auekbypq3YC2P76P1vg9Ss",
+ "preguntas": 46,
+ "tandas": [
+  {
+   "tanda": "01",
+   "ids": [
+    "0.0",
+    "0.1",
+    "0.2",
+    "1.0",
+    "1.1",
+    "2.0",
+    "3.0",
+    "3.1",
+    "4.0",
+    "5.0"
+   ],
+   "prompt_sha256": "d7457f292e8d6e7ff1257d247fdd5b31ab66ac9dc8639acd5ba985d548a41a0e",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "0.0": "e18ff9e6aee0845df8d9c98deb0a1fa980342fef5a4ad0eb8d80171b3a5da1ce",
+    "0.1": "440d13d5e0dd39c5681805390ef9ea69be45af0375fd10083af2b6abe8705b11",
+    "0.2": "c9f9b68da8b24cbac75a88fd44c91aec6e0936278f783014bdc6ca8f253a8e1e",
+    "1.0": "3c83f4aa834add668dae85bc7ff5bd56eea2558ea6cdb529c9a56bf4c9c58ee2",
+    "1.1": "1fb1c0b8dbdfaadc3271a5956f617ffda09f3bbd9b51c1cf7278fefa0de2d86c",
+    "2.0": "258c6532ba77bb9d5c5929e2dec4fef39a3f89f0f0989f42a1082bb7f37f75dc",
+    "3.0": "c45a0d3a5e2a90191fd0d419fab3446f543c2d5693cb4ed6f075b241b6764667",
+    "3.1": "82554a3d7bc49c6d203b26e50dcdfc986d264e08637ca954750a3929b7d659e4",
+    "4.0": "2e628c4a22b9bf0d94b4db55d9f9e4a3aee4ff4d3f9cebd7556f6d6fdbab6692",
+    "5.0": "d1372b88957c5cbd180e6e4ac71ca1aff277c2deeca2cfd9a0df588e8fd4102e"
+   },
+   "veredictos": [
+    {
+     "question_id": "0.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 1.2 dice que las disposiciones se aplican tanto en los servicios sanitarios públicos como en la sanidad privada. La opción a lo recoge entera. La cita contiene el apartado 2 completo. Las otras opciones limitan el ámbito a públicos, a concertada o a centros sociosanitarios, y el texto no las respalda. Pregunta clara y no trivial.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 1.1.c) establece la acreditación como requisito previo y necesario para el pleno desarrollo de las actuaciones de los arts. 2 y 3. La cita reproduce literalmente ese apartado. Los distractores (mérito en concursos, trámite posterior, opción voluntaria) contradicen el texto o no figuran en él. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 1.1.c) menciona la acreditación tanto del responsable de cuidados generales como del de cuidados especializados. La cita incluye ambos elementos. Los distractores añaden requisitos que el texto no contiene (título de especialista, atención primaria, un año de experiencia). La pregunta es distinta de 0.1, que trata de la naturaleza de la acreditación, y no hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 30.1 somete a inspección y control los centros y establecimientos sanitarios y las actividades de promoción y publicidad. La cita contiene todo ello. Investigación y docencia, formación continuada y voluntariado no aparecen en el texto. Respuesta única y pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 30.2 dice que las condiciones de evaluación de los centros del art. 66 serán análogas a las fijadas para los Centros públicos. La cita contiene esa frase y basta para elegir la opción a. Los distractores no figuran en el texto. Es un dato concreto de examen, distinto del de 1.0 (apartado 1), y no es una mera repetición de otro artículo.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 39 dice que el equipo técnico se integra por un especialista en psiquiatría, un médico forense y el del establecimiento. La cita lo reproduce completo, con los tres miembros. Los distractores cambian la composición (psicólogo, jurista, director, educador) y el texto los contradice. Respuesta única y pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 44.Tres dice que el recurso suspende la sanción salvo que, por acto de indisciplina grave, la corrección no pueda demorarse. La cita incluye regla y excepción. Los distractores (aislamiento en celda, reincidencia, recurso fuera de plazo) no son excepciones del texto. El aislamiento solo aparece en el texto para la tramitación urgente, no como excepción a la suspensión. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 44.Tres dice que los recursos contra la sanción de aislamiento en celda son de tramitación urgente y preferente. La cita lo reproduce literalmente. Los distractores (ordinaria, ante el director, plazo de diez días) no tienen apoyo en el texto. Es distinta de 3.0, que trata de la excepción a la suspensión, y no hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 12.1.a) atribuye a la Dirección General de Tráfico la planificación y programación estratégica del organismo, y la cita lo contiene. El apartado 4 refuerza que esa función se ejerce bajo la dependencia directa de la persona titular del organismo. Subsecretaría, Observatorio y Secretaría de Estado no figuran como competentes. La parecida rd-207-2024-35 trata de la dirección de los Centros de Gestión de Tráfico (letra l), que es otro hecho, así que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 8.1.a) dice que la información estadística sobre la participación de las pymes en contratos adjudicados se publica semestralmente. La cita contiene esa frase. La periodicidad trimestral del texto es solo para los contratos menores, que es otro supuesto. Las demás opciones no figuran. Es un dato de plazo concreto y útil, y la respuesta es única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "01",
+    "transcripcion": "agent-ad60ed5fea20d9277.jsonl",
+    "respuesta_sha256": "1dc30a129b96a696fd1377cb5640bc1bf351139797efa013578060af0e3dd486"
+   },
+   "registrada_el": "2026-12-07T07:51:57",
+   "intentos": [
+    {
+     "t": "2026-12-07T07:51:57",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "01",
+      "transcripcion": "agent-ad60ed5fea20d9277.jsonl",
+      "respuesta_sha256": "1dc30a129b96a696fd1377cb5640bc1bf351139797efa013578060af0e3dd486"
+     },
+     "respuesta": "[\n{\"question_id\":\"0.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 1.2 dice que las disposiciones se aplican tanto en los servicios sanitarios públicos como en la sanidad privada. La opción a lo recoge entera. La cita contiene el apartado 2 completo. Las otras opciones limitan el ámbito a públicos, a concertada o a centros sociosanitarios, y el texto no las respalda. Pregunta clara y no trivial.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 1.1.c) establece la acreditación como requisito previo y necesario para el pleno desarrollo de las actuaciones de los arts. 2 y 3. La cita reproduce literalmente ese apartado. Los distractores (mérito en concursos, trámite posterior, opción voluntaria) contradicen el texto o no figuran en él. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 1.1.c) menciona la acreditación tanto del responsable de cuidados generales como del de cuidados especializados. La cita incluye ambos elementos. Los distractores añaden requisitos que el texto no contiene (título de especialista, atención primaria, un año de experiencia). La pregunta es distinta de 0.1, que trata de la naturaleza de la acreditación, y no hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 30.1 somete a inspección y control los centros y establecimientos sanitarios y las actividades de promoción y publicidad. La cita contiene todo ello. Investigación y docencia, formación continuada y voluntariado no aparecen en el texto. Respuesta única y pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 30.2 dice que las condiciones de evaluación de los centros del art. 66 serán análogas a las fijadas para los Centros públicos. La cita contiene esa frase y basta para elegir la opción a. Los distractores no figuran en el texto. Es un dato concreto de examen, distinto del de 1.0 (apartado 1), y no es una mera repetición de otro artículo.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 39 dice que el equipo técnico se integra por un especialista en psiquiatría, un médico forense y el del establecimiento. La cita lo reproduce completo, con los tres miembros. Los distractores cambian la composición (psicólogo, jurista, director, educador) y el texto los contradice. Respuesta única y pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 44.Tres dice que el recurso suspende la sanción salvo que, por acto de indisciplina grave, la corrección no pueda demorarse. La cita incluye regla y excepción. Los distractores (aislamiento en celda, reincidencia, recurso fuera de plazo) no son excepciones del texto. El aislamiento solo aparece en el texto para la tramitación urgente, no como excepción a la suspensión. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 44.Tres dice que los recursos contra la sanción de aislamiento en celda son de tramitación urgente y preferente. La cita lo reproduce literalmente. Los distractores (ordinaria, ante el director, plazo de diez días) no tienen apoyo en el texto. Es distinta de 3.0, que trata de la excepción a la suspensión, y no hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 12.1.a) atribuye a la Dirección General de Tráfico la planificación y programación estratégica del organismo, y la cita lo contiene. El apartado 4 refuerza que esa función se ejerce bajo la dependencia directa de la persona titular del organismo. Subsecretaría, Observatorio y Secretaría de Estado no figuran como competentes. La parecida rd-207-2024-35 trata de la dirección de los Centros de Gestión de Tráfico (letra l), que es otro hecho, así que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 8.1.a) dice que la información estadística sobre la participación de las pymes en contratos adjudicados se publica semestralmente. La cita contiene esa frase. La periodicidad trimestral del texto es solo para los contratos menores, que es otro supuesto. Las demás opciones no figuran. Es un dato de plazo concreto y útil, y la respuesta es única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "02",
+   "ids": [
+    "5.1",
+    "6.0",
+    "6.1",
+    "6.2",
+    "7.0",
+    "7.1",
+    "7.2",
+    "8.0",
+    "8.1",
+    "8.2"
+   ],
+   "prompt_sha256": "a4ec5eace3c52d6c04351c7ef6c52e2aa3efddd0c5e034d166c98bd05598bdab",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "5.1": "10961e5dd370d87642abaf93cd8e025f06971abeca9f552280090b78b863d228",
+    "6.0": "d91002da16a9a51070762ac4e67d6d582b3dd30b52515658958d550beb07d1f9",
+    "6.1": "51fbfaf8bfeca0dfd045d3ac9238ec052a0f7cc367dc693e70ddaec167c18981",
+    "6.2": "aab5205c96b492840415b1086fdbeaedc5968378ce654fda08341c52e12ef814",
+    "7.0": "64e801000338b8eaf9704b72b94af427ecf305baade85d648c6dc30381c22482",
+    "7.1": "bfefd4005bba7f66921a1800b5242813f721d72d5e64e604de1f731ec05a40ab",
+    "7.2": "e64771ac0d3bf6980ab00efa692ec08f28506c17e387e9556c86d177b49bfff2",
+    "8.0": "0f44ec3b2795a8a12ceffad33c37f7a950deba8f3da454a51102f5b91407ac94",
+    "8.1": "3b7b2c7430a2a48d33670dd263fd443e891db66d47fa1c68f47e145b00e717a3",
+    "8.2": "ff02b4942db4dd9f2be7b2647e93f4a9fc8e1e7018c95a633fa9aaf9f8e83cc6"
+   },
+   "veredictos": [
+    {
+     "question_id": "5.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 8.1.a) dice que 'igualmente serán objeto de publicación las decisiones de desistimiento y renuncia de los contratos', lo que respalda la opción 0. La cita contiene esa frase completa. Las exclusiones de licitadores, la revisión de precios y la cesión no aparecen en el texto, así que solo hay una respuesta correcta. La pregunta es clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 41.2 fija una duración máxima de nueve meses para el procedimiento de aprobación de normas corporativas vinculantes. La cita lo recoge íntegramente. Seis, tres y doce meses no figuran en el texto. Es un plazo concreto, material de examen válido. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 41.1 dice que las cláusulas contractuales tipo se someterán previamente al dictamen del Comité Europeo de Protección de Datos. La cita contiene ese dato. Consejo de Estado, Comisión Europea y Consejo Consultivo son distractores sin apoyo en el texto. Es un hecho distinto del plazo y de la suspensión (6.0 y 6.2), por lo que no hay duplicado.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 41.2 dice que el procedimiento queda suspendido por la remisión al Comité Europeo de Protección de Datos y continúa tras la notificación del dictamen. La cita incluye la suspensión y la continuación. Los distractores (archivo, ampliación a doce meses, resolver sin esperar al dictamen) contradicen el texto. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 48 a bis) establece diez días hábiles por fallecimiento del cónyuge, pareja de hecho o familiar de primer grado de consanguinidad. La cita lo recoge. Cinco días corresponde al apartado a), tres días a otro supuesto de fallecimiento y quince días al matrimonio. Ninguno de esos es válido para el supuesto preguntado, así que la respuesta es única. No tiene parecidas registradas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 48 a bis) fija cinco días hábiles para el fallecimiento de un familiar de segundo grado de consanguinidad en distinta localidad. La cita contiene el supuesto completo, con las dos localidades. Tres días corresponde a la misma localidad, cuatro a enfermedad grave y diez al primer grado. La parecida nueva:trebep:48:0 trata del primer grado (diez días), un hecho distinto, por lo que no es duplicado.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 48 a bis) dice que el permiso por fallecimiento puede iniciarse en cualquier momento dentro de las cuatro semanas posteriores. La cita lo recoge íntegramente. Diez días, mes natural y dos semanas no aparecen en el texto. Es un plazo concreto y distinto de la duración del permiso, sin duplicado.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 45, apartado Cuatro, prohíbe a los funcionarios usar armas de fuego en sus funciones de vigilancia. La cita lo recoge. Las opciones 'con autorización del director' y 'previa comunicación al Juez' no tienen apoyo en el texto, ya que la autorización del director se refiere a los medios coercitivos y no a las armas. La opción del intento de evasión tampoco, porque el apartado Cuatro prohíbe las armas sin excepción. La respuesta es única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado Tres del art. 45 dice que el uso de medidas coercitivas se dirige exclusivamente al restablecimiento de la normalidad. La cita lo contiene. Sancionar, prevenir infracciones y facilitar traslados no figuran en el texto. El 'exclusivamente' viene del texto legal y no está solo en la opción correcta como pista artificial. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado Dos del art. 45 dice que, ante la urgencia, el uso de medios coercitivos se comunica inmediatamente al director, quien lo pone en conocimiento del Juez de Vigilancia. La cita incluye toda la cadena (director y luego Juez). Los distractores (comunicar directo al Juez en 24 horas, expediente disciplinario, libro de incidencias) no figuran en el texto. La respuesta es única y clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "02",
+    "transcripcion": "agent-ace86963b2436c8dc.jsonl",
+    "respuesta_sha256": "ab9e2598075cf753dcbb384f165699afcb71d4d9fcced4c84de70ef08b09567d"
+   },
+   "registrada_el": "2026-12-07T07:51:58",
+   "intentos": [
+    {
+     "t": "2026-12-07T07:51:58",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "02",
+      "transcripcion": "agent-ace86963b2436c8dc.jsonl",
+      "respuesta_sha256": "ab9e2598075cf753dcbb384f165699afcb71d4d9fcced4c84de70ef08b09567d"
+     },
+     "respuesta": "[\n{\"question_id\":\"5.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 8.1.a) dice que 'igualmente serán objeto de publicación las decisiones de desistimiento y renuncia de los contratos', lo que respalda la opción 0. La cita contiene esa frase completa. Las exclusiones de licitadores, la revisión de precios y la cesión no aparecen en el texto, así que solo hay una respuesta correcta. La pregunta es clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 41.2 fija una duración máxima de nueve meses para el procedimiento de aprobación de normas corporativas vinculantes. La cita lo recoge íntegramente. Seis, tres y doce meses no figuran en el texto. Es un plazo concreto, material de examen válido. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 41.1 dice que las cláusulas contractuales tipo se someterán previamente al dictamen del Comité Europeo de Protección de Datos. La cita contiene ese dato. Consejo de Estado, Comisión Europea y Consejo Consultivo son distractores sin apoyo en el texto. Es un hecho distinto del plazo y de la suspensión (6.0 y 6.2), por lo que no hay duplicado.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 41.2 dice que el procedimiento queda suspendido por la remisión al Comité Europeo de Protección de Datos y continúa tras la notificación del dictamen. La cita incluye la suspensión y la continuación. Los distractores (archivo, ampliación a doce meses, resolver sin esperar al dictamen) contradicen el texto. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 48 a bis) establece diez días hábiles por fallecimiento del cónyuge, pareja de hecho o familiar de primer grado de consanguinidad. La cita lo recoge. Cinco días corresponde al apartado a), tres días a otro supuesto de fallecimiento y quince días al matrimonio. Ninguno de esos es válido para el supuesto preguntado, así que la respuesta es única. No tiene parecidas registradas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 48 a bis) fija cinco días hábiles para el fallecimiento de un familiar de segundo grado de consanguinidad en distinta localidad. La cita contiene el supuesto completo, con las dos localidades. Tres días corresponde a la misma localidad, cuatro a enfermedad grave y diez al primer grado. La parecida nueva:trebep:48:0 trata del primer grado (diez días), un hecho distinto, por lo que no es duplicado.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 48 a bis) dice que el permiso por fallecimiento puede iniciarse en cualquier momento dentro de las cuatro semanas posteriores. La cita lo recoge íntegramente. Diez días, mes natural y dos semanas no aparecen en el texto. Es un plazo concreto y distinto de la duración del permiso, sin duplicado.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 45, apartado Cuatro, prohíbe a los funcionarios usar armas de fuego en sus funciones de vigilancia. La cita lo recoge. Las opciones 'con autorización del director' y 'previa comunicación al Juez' no tienen apoyo en el texto, ya que la autorización del director se refiere a los medios coercitivos y no a las armas. La opción del intento de evasión tampoco, porque el apartado Cuatro prohíbe las armas sin excepción. La respuesta es única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado Tres del art. 45 dice que el uso de medidas coercitivas se dirige exclusivamente al restablecimiento de la normalidad. La cita lo contiene. Sancionar, prevenir infracciones y facilitar traslados no figuran en el texto. El 'exclusivamente' viene del texto legal y no está solo en la opción correcta como pista artificial. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.2\",\"verdict\":\"VALID\",\"reason\":\"El apartado Dos del art. 45 dice que, ante la urgencia, el uso de medios coercitivos se comunica inmediatamente al director, quien lo pone en conocimiento del Juez de Vigilancia. La cita incluye toda la cadena (director y luego Juez). Los distractores (comunicar directo al Juez en 24 horas, expediente disciplinario, libro de incidencias) no figuran en el texto. La respuesta es única y clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "03",
+   "ids": [
+    "9.0",
+    "10.0",
+    "10.1",
+    "11.0",
+    "12.0",
+    "13.0",
+    "13.1",
+    "14.0",
+    "14.1",
+    "14.2"
+   ],
+   "prompt_sha256": "469af3a6503eb700705cdbd64336a284222d888d5e95b56db1a5521dca360a68",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "9.0": "d00e992329618d7fb9e65617bb116b6b9b28ed497021fbad93f9c7f9e81bd031",
+    "10.0": "554bb7ca14c48751b6085b187a2d84a081c272bb17eb8da8d823317b748660ac",
+    "10.1": "3b702893b4014421ce0ae17fcc1e7c3cf2d98795c861e1a0b53375cd534f0d41",
+    "11.0": "474ea3a7bd2be98a6627fac52ef9d65ee3dd9119b7618d5a92d133f901f50f18",
+    "12.0": "64ea30d05fed0ca12cfd687f9751ca0d53a7fea87a502f93ad3c359ed05048b1",
+    "13.0": "32b8744eff80b4fdd034d03a1f9541909c991a6fbf3b2aed3f6f75f7125d4526",
+    "13.1": "59a626f870bc598a1d726dedea8d9ad4f3fc4b76ba7c2174dfb8e90c4da7f812",
+    "14.0": "61dc8119d8c042aafce8295902e588ab3349f5868160c55d22694e55310dbf51",
+    "14.1": "d2008e88684d2213605c523bdeb580d18e72a13f0eef3fd077527f7246dd9f92",
+    "14.2": "82aff4e366804da9b11958af5292dbdc3ab1d27794fa8cf0d459a460510b6df2"
+   },
+   "veredictos": [
+    {
+     "question_id": "9.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Pregunta negativa. El texto del art. 46 enumera buena conducta, espíritu de trabajo y sentido de responsabilidad, y la cita recoge los tres, por lo que se ve que las tres primeras opciones sí figuran. 'Antigüedad en el centro' no aparece, así que la opción a es la única correcta. La pregunta está bien formada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 47.Dos dice 'permisos de salida hasta de siete días como preparación para la vida en libertad'. La cita lo contiene literalmente. Las demás opciones (5, 10, 15 días) no aparecen en el texto. Es un dato de plazo útil para examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto fija 'treinta y seis o cuarenta y ocho días por año a los condenados de segundo y tercer grado, respectivamente', luego tercer grado son 48. La cita incluye la correspondencia completa. Los distractores (36, 60, 24) son incorrectos, y 36 corresponde al segundo grado, no al tercero. Es un dato cuantitativo útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 48 permite los permisos a preventivos 'con la aprobación, en cada caso, de la autoridad judicial correspondiente', y la cita lo recoge entero. Las otras opciones (reserva a penados, director y Junta de Tratamiento, seis meses en prisión preventiva) no tienen base en el texto. El artículo es de una sola frase, pero la pregunta evalúa un dato concreto (el órgano que aprueba) con distractores plausibles.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.0",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "Está respaldada: el art. 49 dice que a quien no pueda entender la información escrita se le facilita 'por otro medio adecuado', y la cita lo contiene. El problema es la claridad. La respuesta correcta es la única genérica y verosímil, mientras que los distractores son absurdos o extremos ('intérprete de oficio de forma permanente', 'se les exime de conocer las normas'). Se acierta por descarte. La pregunta se limita a repetir una frase del artículo y es poco útil como examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 50.Uno establece que las peticiones y quejas se formulan 'ante el Director o persona que lo represente', y la cita lo recoge. El Juez de Vigilancia, la Junta de Tratamiento y el Defensor del Pueblo no se mencionan como destinatarios. Se refiere a peticiones y quejas, y la 13.1 trata de recursos, así que no son el mismo dato.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 50.Dos dice que el Director 'los hará llegar a la autoridad judicial, entregando una copia sellada' al recurrente, y la cita contiene los dos elementos de la respuesta. Los distractores (resolver en diez días, remitir a la Secretaría General, archivar por defecto formal) no figuran en el texto. Evalúa un dato distinto al de 13.0.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "14.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 51.Cinco permite suspender o intervenir las comunicaciones 'motivadamente por el Director del establecimiento, dando cuenta a la autoridad judicial competente', y la cita lo reproduce entero. El jefe de servicios, la Junta de Tratamiento y el Juez de Vigilancia no aparecen. La pregunta indica expresamente el apartado 51.5, por lo que no hay ambigüedad.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "14.1",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El art. 51.Dos dice que las comunicaciones con el abogado defensor no pueden suspenderse salvo 'por orden de la autoridad judicial y en los supuestos de terrorismo', así que la opción a está respaldada. Pero el art. 51.Cinco permite que el Director suspenda o intervenga motivadamente 'las comunicaciones orales y escritas previstas en este artículo', lo que podría incluir las del abogado. Por eso 'decisión motivada del Director' es arguablemente correcta y la unicidad falla. Además, 'buen orden' aparece como restricción general en el apartado Uno. La cita, sola, haría parecer incorrecta la opción del Director aunque el apartado Cinco la ampara. Por tanto la cita no basta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": false,
+      "unica": false,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "14.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 51.Uno autoriza a comunicar 'de forma oral y escrita, en su propia lengua', y la cita contiene esa expresión. Las otras opciones (castellano obligatorio, lengua oficial de la comunidad, la que autorice el Director) contradicen o no figuran en el texto. La pregunta está bien formada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "03",
+    "transcripcion": "agent-ad5bb5621d77b1c22.jsonl",
+    "respuesta_sha256": "95a1c7af4c24dd632f665ec0ef162954fbf27e723e38a47ea67fb6d76532ff68"
+   },
+   "registrada_el": "2026-12-07T07:52:52",
+   "intentos": [
+    {
+     "t": "2026-12-07T07:52:52",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "03",
+      "transcripcion": "agent-ad5bb5621d77b1c22.jsonl",
+      "respuesta_sha256": "95a1c7af4c24dd632f665ec0ef162954fbf27e723e38a47ea67fb6d76532ff68"
+     },
+     "respuesta": "[\n{\"question_id\":\"9.0\",\"verdict\":\"VALID\",\"reason\":\"Pregunta negativa. El texto del art. 46 enumera buena conducta, espíritu de trabajo y sentido de responsabilidad, y la cita recoge los tres, por lo que se ve que las tres primeras opciones sí figuran. 'Antigüedad en el centro' no aparece, así que la opción a es la única correcta. La pregunta está bien formada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 47.Dos dice 'permisos de salida hasta de siete días como preparación para la vida en libertad'. La cita lo contiene literalmente. Las demás opciones (5, 10, 15 días) no aparecen en el texto. Es un dato de plazo útil para examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.1\",\"verdict\":\"VALID\",\"reason\":\"El texto fija 'treinta y seis o cuarenta y ocho días por año a los condenados de segundo y tercer grado, respectivamente', luego tercer grado son 48. La cita incluye la correspondencia completa. Los distractores (36, 60, 24) son incorrectos, y 36 corresponde al segundo grado, no al tercero. Es un dato cuantitativo útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 48 permite los permisos a preventivos 'con la aprobación, en cada caso, de la autoridad judicial correspondiente', y la cita lo recoge entero. Las otras opciones (reserva a penados, director y Junta de Tratamiento, seis meses en prisión preventiva) no tienen base en el texto. El artículo es de una sola frase, pero la pregunta evalúa un dato concreto (el órgano que aprueba) con distractores plausibles.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.0\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"Está respaldada: el art. 49 dice que a quien no pueda entender la información escrita se le facilita 'por otro medio adecuado', y la cita lo contiene. El problema es la claridad. La respuesta correcta es la única genérica y verosímil, mientras que los distractores son absurdos o extremos ('intérprete de oficio de forma permanente', 'se les exime de conocer las normas'). Se acierta por descarte. La pregunta se limita a repetir una frase del artículo y es poco útil como examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 50.Uno establece que las peticiones y quejas se formulan 'ante el Director o persona que lo represente', y la cita lo recoge. El Juez de Vigilancia, la Junta de Tratamiento y el Defensor del Pueblo no se mencionan como destinatarios. Se refiere a peticiones y quejas, y la 13.1 trata de recursos, así que no son el mismo dato.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 50.Dos dice que el Director 'los hará llegar a la autoridad judicial, entregando una copia sellada' al recurrente, y la cita contiene los dos elementos de la respuesta. Los distractores (resolver en diez días, remitir a la Secretaría General, archivar por defecto formal) no figuran en el texto. Evalúa un dato distinto al de 13.0.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 51.Cinco permite suspender o intervenir las comunicaciones 'motivadamente por el Director del establecimiento, dando cuenta a la autoridad judicial competente', y la cita lo reproduce entero. El jefe de servicios, la Junta de Tratamiento y el Juez de Vigilancia no aparecen. La pregunta indica expresamente el apartado 51.5, por lo que no hay ambigüedad.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.1\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El art. 51.Dos dice que las comunicaciones con el abogado defensor no pueden suspenderse salvo 'por orden de la autoridad judicial y en los supuestos de terrorismo', así que la opción a está respaldada. Pero el art. 51.Cinco permite que el Director suspenda o intervenga motivadamente 'las comunicaciones orales y escritas previstas en este artículo', lo que podría incluir las del abogado. Por eso 'decisión motivada del Director' es arguablemente correcta y la unicidad falla. Además, 'buen orden' aparece como restricción general en el apartado Uno. La cita, sola, haría parecer incorrecta la opción del Director aunque el apartado Cinco la ampara. Por tanto la cita no basta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":false,\"unica\":false,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 51.Uno autoriza a comunicar 'de forma oral y escrita, en su propia lengua', y la cita contiene esa expresión. Las otras opciones (castellano obligatorio, lengua oficial de la comunidad, la que autorice el Director) contradicen o no figuran en el texto. La pregunta está bien formada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "04",
+   "ids": [
+    "15.0",
+    "16.0",
+    "16.1",
+    "16.2",
+    "17.0",
+    "18.0",
+    "19.0",
+    "19.1",
+    "19.2",
+    "20.0"
+   ],
+   "prompt_sha256": "b85e2d71de06d73a2fd23d658e411af767298885a2ca988b26795fd6524cf781",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "15.0": "412f2591858a434b75b1e5c829ea667e03da653b4ea37907110ed120d3cfdf78",
+    "16.0": "e8d913583dba9c1f6fd3d9bffef0d861cebf773820a21e4e0148e4d195499a14",
+    "16.1": "7c31cb2d19a492a7967db0902ee87835e4c504e03958230e62bb3a9fb4e222f8",
+    "16.2": "8ec5f3341f45825f6b98feced51a958ad5fd50a010641850299ea9ef6c6d0d5b",
+    "17.0": "1da3d25a7c00ae01bb6562d71eb74944a38832dd53fb009179ceb3f63b5ba814",
+    "18.0": "4b55a60a1789715e9222c470961a79fadb79fb94236c6bd56c60564c918244ae",
+    "19.0": "987efc7ed0d1b4682e4b0b10777c582c46dc0b4d3b368592549b4113f1b8cd86",
+    "19.1": "f8a3f9b75e38173a5a9edc6f25da149f851ab35f9e2175af637677432cc61622",
+    "19.2": "b83e839cf9053a98e223c2aad49f3db344a7e3b54a144b04c7eb466b668ea90b",
+    "20.0": "a834afbdf0a7c91ce2b9c58effb74e0a6c33923ce5d5a3e3911d3ffb14fc077c"
+   },
+   "veredictos": [
+    {
+     "question_id": "15.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto y la cita enumeran los establecimientos especiales: hospitalarios, psiquiátricos y de rehabilitación social. 'Centros psiquiátricos' es correcta. Régimen abierto, preventivos y cumplimiento no aparecen como especiales en el texto. La cita contiene toda la lista, por lo que basta por sí sola. Solo hay una opción correcta y la pregunta es clara. Sin parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 5 del art. 53 dice que se abstendrán en asuntos en que tengan un interés personal, y la cita lo reproduce literalmente. Los distractores (unidad administrativa, urgencia, superiores) no aparecen en el texto. Es una pregunta clara. No hay parecidas, y los otros ítems del mismo artículo tratan apartados distintos.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 8 del art. 53 dice que actuarán según los principios de eficacia, economía y eficiencia. La cita contiene el apartado completo. Los distractores (jerarquía/descentralización, publicidad/concurrencia, mérito/capacidad) no aparecen en este artículo. La pregunta es clara y concreta, sin parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 7 del art. 53 dice que no aceptarán trato de favor ni situación de privilegio o ventaja injustificada de personas físicas o entidades privadas, y la cita lo recoge íntegro. Los distractores (obsequios de más de cien euros, invitaciones, encargos profesionales) no figuran en el texto. Es clara, sin parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "17.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 42 CE dice que el Estado orientará su política hacia el retorno de los trabajadores españoles en el extranjero. La cita es el artículo entero. Integración, regularización y representación consular no figuran en el texto. Aunque el artículo es una sola frase, el dato (retorno) es sustantivo, no una remisión trivial, y es material de examen útil. Sin parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.0",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El texto y la cita respaldan la opción (causas y garantías previstas en la propia Ley), y los distractores son incorrectos. Sin embargo, el artículo es una sola frase y la respuesta correcta se limita a repetirla ('las causas previstas en esta Ley'). Es una pregunta casi tautológica con poco valor discriminante, por lo que clara=false.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 2 del art. 6 dice que el Sistema se configura como una red de utilización pública que integra centros y servicios públicos y privados. La cita contiene ese apartado. Los distractores (organismo autónomo, servicio autonómico, red privada concertada) contradicen el texto. Es clara. En parecidas no figura ninguna para este ítem.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 3 del art. 6 dice que la integración no supone alteración alguna en el régimen jurídico de titularidad, administración, gestión y dependencia orgánica, y la cita es ese apartado completo. Las tres opciones 'Sí' lo contradicen. Es un hecho distinto del apartado 2 y del 1, y no hay parecidas listadas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Pregunta en negativo sobre el apartado 6.1. La cita contiene el apartado 1 completo, donde figuran las tres primeras opciones (garantizar condiciones básicas, cauce de colaboración, optimizar recursos). 'Financiar íntegramente las prestaciones' no aparece, por lo que es la correcta. La parecida (id nueva:ley-39-2006:6:0) trata de la configuración como red de utilización pública (apartado 2), un hecho distinto, así que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "20.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 21 LO 3/1981 exige que el superior que prohíba al funcionario responder o entrevistarse con el Defensor lo manifieste por escrito, motivado, dirigido al funcionario y al Defensor. La cita contiene todos los elementos (forma escrita, motivación y ambos destinatarios). Los distractores (verbal, Ministerio Fiscal, Consejo de Ministros) no figuran en el texto. El caso práctico es claro y sin parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "04",
+    "transcripcion": "agent-abd123a4240b778d5.jsonl",
+    "respuesta_sha256": "5295220c1fa01778ffd16a8ec82486c9a2d0858cfa892e924386440ab7f06ec3"
+   },
+   "registrada_el": "2026-12-07T07:52:39",
+   "intentos": [
+    {
+     "t": "2026-12-07T07:52:39",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "04",
+      "transcripcion": "agent-abd123a4240b778d5.jsonl",
+      "respuesta_sha256": "5295220c1fa01778ffd16a8ec82486c9a2d0858cfa892e924386440ab7f06ec3"
+     },
+     "respuesta": "[\n{\"question_id\":\"15.0\",\"verdict\":\"VALID\",\"reason\":\"El texto y la cita enumeran los establecimientos especiales: hospitalarios, psiquiátricos y de rehabilitación social. 'Centros psiquiátricos' es correcta. Régimen abierto, preventivos y cumplimiento no aparecen como especiales en el texto. La cita contiene toda la lista, por lo que basta por sí sola. Solo hay una opción correcta y la pregunta es clara. Sin parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.0\",\"verdict\":\"VALID\",\"reason\":\"El apartado 5 del art. 53 dice que se abstendrán en asuntos en que tengan un interés personal, y la cita lo reproduce literalmente. Los distractores (unidad administrativa, urgencia, superiores) no aparecen en el texto. Es una pregunta clara. No hay parecidas, y los otros ítems del mismo artículo tratan apartados distintos.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado 8 del art. 53 dice que actuarán según los principios de eficacia, economía y eficiencia. La cita contiene el apartado completo. Los distractores (jerarquía/descentralización, publicidad/concurrencia, mérito/capacidad) no aparecen en este artículo. La pregunta es clara y concreta, sin parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.2\",\"verdict\":\"VALID\",\"reason\":\"El apartado 7 del art. 53 dice que no aceptarán trato de favor ni situación de privilegio o ventaja injustificada de personas físicas o entidades privadas, y la cita lo recoge íntegro. Los distractores (obsequios de más de cien euros, invitaciones, encargos profesionales) no figuran en el texto. Es clara, sin parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"17.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 42 CE dice que el Estado orientará su política hacia el retorno de los trabajadores españoles en el extranjero. La cita es el artículo entero. Integración, regularización y representación consular no figuran en el texto. Aunque el artículo es una sola frase, el dato (retorno) es sustantivo, no una remisión trivial, y es material de examen útil. Sin parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.0\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El texto y la cita respaldan la opción (causas y garantías previstas en la propia Ley), y los distractores son incorrectos. Sin embargo, el artículo es una sola frase y la respuesta correcta se limita a repetirla ('las causas previstas en esta Ley'). Es una pregunta casi tautológica con poco valor discriminante, por lo que clara=false.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}},\n{\"question_id\":\"19.0\",\"verdict\":\"VALID\",\"reason\":\"El apartado 2 del art. 6 dice que el Sistema se configura como una red de utilización pública que integra centros y servicios públicos y privados. La cita contiene ese apartado. Los distractores (organismo autónomo, servicio autonómico, red privada concertada) contradicen el texto. Es clara. En parecidas no figura ninguna para este ítem.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"19.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado 3 del art. 6 dice que la integración no supone alteración alguna en el régimen jurídico de titularidad, administración, gestión y dependencia orgánica, y la cita es ese apartado completo. Las tres opciones 'Sí' lo contradicen. Es un hecho distinto del apartado 2 y del 1, y no hay parecidas listadas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"19.2\",\"verdict\":\"VALID\",\"reason\":\"Pregunta en negativo sobre el apartado 6.1. La cita contiene el apartado 1 completo, donde figuran las tres primeras opciones (garantizar condiciones básicas, cauce de colaboración, optimizar recursos). 'Financiar íntegramente las prestaciones' no aparece, por lo que es la correcta. La parecida (id nueva:ley-39-2006:6:0) trata de la configuración como red de utilización pública (apartado 2), un hecho distinto, así que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"20.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 21 LO 3/1981 exige que el superior que prohíba al funcionario responder o entrevistarse con el Defensor lo manifieste por escrito, motivado, dirigido al funcionario y al Defensor. La cita contiene todos los elementos (forma escrita, motivación y ambos destinatarios). Los distractores (verbal, Ministerio Fiscal, Consejo de Ministros) no figuran en el texto. El caso práctico es claro y sin parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "05",
+   "ids": [
+    "21.0",
+    "22.0",
+    "23.0",
+    "23.1",
+    "24.0",
+    "24.1"
+   ],
+   "prompt_sha256": "73d6bcafa3c667c6e54df741492cb266ca38ccba52d625f56c7223286758064c",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "21.0": "8fd1680757cefd9656931f2ec864b9301edddd8f82cd11c78965bfe67e838b3b",
+    "22.0": "c5b42354ca58ad380606818666a5ee1d129bf766973e23de602549b268c10393",
+    "23.0": "7b6475bb050f1b332e55ce5f2777694a6b419f6c4a293b2da874f93073547da2",
+    "23.1": "33627198a41695c629303a2253777db125e9f3832f36fdcb7a7b209309d48052",
+    "24.0": "f82d464e73dcb2551c8c6f6199a3c543f8b157a9f87101906a4dcec92b2e9be9",
+    "24.1": "1b3748232aca50f1f7fa3f2c2267a6d77fb662ac45d176ff2468ba2cf2183efb"
+   },
+   "veredictos": [
+    {
+     "question_id": "21.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto del art. 7 dice que las actuaciones se efectúan con el representante o interesado señalado expresamente y, en su defecto, con el que figure en primer término. La cita contiene todos los elementos necesarios. Ninguna otra opción (conjunta, mayor edad, domicilio en España) aparece en el texto. El enunciado es algo torpe ('ni interesado') pero inequívoco, y el dato es examinable.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "22.0",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El texto respalda la opción a (art. 18) y la cita lo recoge completo; las demás opciones no aparecen en el artículo. Pero el artículo es una única frase de remisión y la pregunta solo pide recordar el número del artículo remitido, sin contenido sustantivo, así que es trivial como material de examen (clara=false).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "23.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "La letra d) del art. 2 define excipiente como todo componente distinto del principio activo y del material de acondicionamiento, que es la opción a. La cita lo contiene íntegro. Las otras opciones corresponden a otras definiciones del mismo artículo (principio activo, forma galénica, materia prima), por lo que son claramente erróneas para 'excipiente'. Pregunta de definición legítima y bien formada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "23.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "La letra b) del art. 2 indica que también son medicamentos veterinarios las premezclas para piensos medicamentosos, que es la opción a, y la cita lo recoge completo. Biocidas, piensos ordinarios y productos de limpieza no se mencionan como tales en la definición. No duplica 23.0, que trata otra definición. Pregunta clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "24.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 31.1.a) autoriza a entrar libremente, sin previa notificación y en cualquier momento, en todo centro o establecimiento sujeto a la ley; la cita lo reproduce completo. Las opciones de notificación de 24 horas, límite al horario de funcionamiento y autorización judicial previa contradicen el texto. Respuesta única y pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "24.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 31.2 permite a las autoridades sanitarias ordenar la suspensión provisional, la prohibición de actividades y la clausura definitiva por requerirlo la salud colectiva o por incumplimiento de requisitos; la cita lo contiene entero. Inhabilitación, expropiación y detención no figuran en el texto. No duplica 24.0, que trata de las facultades de entrada. Pregunta clara, aunque los distractores son bastante evidentes.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "05",
+    "transcripcion": "agent-a6ac6ca5ae781fda9.jsonl",
+    "respuesta_sha256": "07ca621318dfd8ed97b7538e39add4eb0f22700aca045a25708f43d34d807510"
+   },
+   "registrada_el": "2026-12-07T07:53:05",
+   "intentos": [
+    {
+     "t": "2026-12-07T07:53:05",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "05",
+      "transcripcion": "agent-a6ac6ca5ae781fda9.jsonl",
+      "respuesta_sha256": "07ca621318dfd8ed97b7538e39add4eb0f22700aca045a25708f43d34d807510"
+     },
+     "respuesta": "[\n{\"question_id\":\"21.0\",\"verdict\":\"VALID\",\"reason\":\"El texto del art. 7 dice que las actuaciones se efectúan con el representante o interesado señalado expresamente y, en su defecto, con el que figure en primer término. La cita contiene todos los elementos necesarios. Ninguna otra opción (conjunta, mayor edad, domicilio en España) aparece en el texto. El enunciado es algo torpe ('ni interesado') pero inequívoco, y el dato es examinable.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"22.0\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El texto respalda la opción a (art. 18) y la cita lo recoge completo; las demás opciones no aparecen en el artículo. Pero el artículo es una única frase de remisión y la pregunta solo pide recordar el número del artículo remitido, sin contenido sustantivo, así que es trivial como material de examen (clara=false).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}},\n{\"question_id\":\"23.0\",\"verdict\":\"VALID\",\"reason\":\"La letra d) del art. 2 define excipiente como todo componente distinto del principio activo y del material de acondicionamiento, que es la opción a. La cita lo contiene íntegro. Las otras opciones corresponden a otras definiciones del mismo artículo (principio activo, forma galénica, materia prima), por lo que son claramente erróneas para 'excipiente'. Pregunta de definición legítima y bien formada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"23.1\",\"verdict\":\"VALID\",\"reason\":\"La letra b) del art. 2 indica que también son medicamentos veterinarios las premezclas para piensos medicamentosos, que es la opción a, y la cita lo recoge completo. Biocidas, piensos ordinarios y productos de limpieza no se mencionan como tales en la definición. No duplica 23.0, que trata otra definición. Pregunta clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"24.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 31.1.a) autoriza a entrar libremente, sin previa notificación y en cualquier momento, en todo centro o establecimiento sujeto a la ley; la cita lo reproduce completo. Las opciones de notificación de 24 horas, límite al horario de funcionamiento y autorización judicial previa contradicen el texto. Respuesta única y pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"24.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 31.2 permite a las autoridades sanitarias ordenar la suspensión provisional, la prohibición de actividades y la clausura definitiva por requerirlo la salud colectiva o por incumplimiento de requisitos; la cita lo contiene entero. Inhabilitación, expropiación y detención no figuran en el texto. No duplica 24.0, que trata de las facultades de entrada. Pregunta clara, aunque los distractores son bastante evidentes.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  }
+ ]
+}
