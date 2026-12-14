@@ -1,0 +1,962 @@
+{
+ "evaluacion": "S00060",
+ "creada_el": "2026-12-14T07:50:32",
+ "judge_policy_version": "juez-sesion-v4",
+ "policy_hash": "8c697f2934a473ea265a952f207942fe7ad4852754395c8f8db52ae75311e8bc",
+ "judge_model": "claude-sonnet (subagente de la sesión, solo lectura de su tanda)",
+ "session_id": "cse_01Auekbypq3YC2P76P1vg9Ss",
+ "preguntas": 46,
+ "tandas": [
+  {
+   "tanda": "01",
+   "ids": [
+    "0.0",
+    "0.1",
+    "1.0",
+    "2.0",
+    "3.0",
+    "3.1",
+    "4.0",
+    "4.1",
+    "4.2",
+    "5.0"
+   ],
+   "prompt_sha256": "bfdcc7c951efe06a680b4b0fe4494ec622036579b2f20dca8c147dc2dc35f242",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "0.0": "6ed70b668053222f15b85def4dcdababa0eee4a6c77a3c3adc68ae91b041c8ee",
+    "0.1": "058f3b5c79d9265dce056f0e768a7cc676af23f3d42c9cdb2becaf2f2b350a1f",
+    "1.0": "0e80eb495d5e245720bc9f7fc98a713d713300a09071ad43088b622267e59c5b",
+    "2.0": "b7be1582165504c3d31b3df95b5d41bebe245bb37da9d09381ca55efeb0a86dc",
+    "3.0": "95a437dee33f3564cad99ebbe428ff41d6459607da4a1f60ee3c63a89228a3c1",
+    "3.1": "0cf1b2aa9c19981875a0d9e8ca66acf0381d4923af2f68a88dba1089f3f581b2",
+    "4.0": "7b1da7d5e3296b69aabda768a76bacc211acdc36786a6c929d663b03a303a17c",
+    "4.1": "2be4d9b74e5fc99d08f795e5f3639f0a618595e920f50dd6a527d0cf0d1184be",
+    "4.2": "e8eaf41abdda7dd59ed54f0ae9a2eb5f1a9e662748531da04b4efa50314e67fd",
+    "5.0": "c87872b64c381f3386fd29c6a8785e4bdeb4ad8bd5f59e7052a6b99770e1551a"
+   },
+   "veredictos": [
+    {
+     "question_id": "0.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 231.1 dice que la adjudicación de un contrato de obras requiere la previa elaboración, supervisión, aprobación y replanteo del proyecto, y la cita lo recoge completo. Las otras opciones (Consejo de Ministros, licencia urbanística, informe de la Abogacía del Estado) no aparecen en el texto y no son exigidas por él. La pregunta es clara y no es trivial.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto atribuye la aprobación del proyecto al órgano de contratación, salvo que una norma jurídica atribuya la competencia a otro órgano. La cita incluye tanto la regla como la salvedad que menciona el enunciado. Las demás opciones (Consejo de Ministros, Junta Consultiva, Oficina Independiente de Regulación) no se mencionan en el texto, así que solo la opción a es correcta. La pregunta evalúa un dato distinto de 0.0 y no hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El artículo establece que, en la competencia negativa, decide el Juez o Tribunal superior y, en su caso, el Supremo. La cita reproduce la frase completa. Ninguna otra opción (Ministerio Fiscal, CGPJ, primer Juzgado) tiene respaldo en el texto. La pregunta pide quién decide, lo cual es útil en un examen, y no se limita a repetir un trámite remitido a otro artículo.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto dice que se atenderá en todo caso a la pena legalmente prevista para la persona física, aunque el procedimiento se dirija solo contra una persona jurídica. La cita contiene esa regla completa. Los distractores (multa de la persona jurídica, pena más grave del Código Penal, pena que pida el Fiscal) contradicen o no aparecen en el texto. La referencia al \"artículo anterior\" no hace falta para responder.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado Uno del art. 52 LOGP dice que el Director informará al familiar más próximo o a la persona designada en caso de defunción, enfermedad o accidente grave. La cita es literal y suficiente. Médico, Juez de Vigilancia y trabajador social no aparecen en el texto como responsables de esa información. Sus parecidas no incluyen ninguna con el mismo hecho, porque 3.1 evalúa el apartado Tres.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado Tres reconoce al interno el derecho a comunicar inmediatamente a su familia y Abogado su detención y su traslado a otro establecimiento. La cita contiene ambos elementos. Clasificación, sanciones y destino a módulo no figuran en el texto. Evalúa un hecho distinto de 3.0 y no hay parecidas listadas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 97 b) dice que se decretará el cese de la medida de seguridad en cuanto desaparezca la peligrosidad criminal del sujeto. La cita b) basta para elegir la opción a. Las otras opciones (mitad de la duración, solicitud del sujeto, propuesta de la Junta de Tratamiento) no aparecen en el texto. No hay parecidas, y el apartado b) es un hecho distinto de c) y d).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 97 c) dice que, si el sujeto evoluciona desfavorablemente tras la sustitución, se deja sin efecto la sustitución y se vuelve a aplicar la medida sustituida. La cita lo recoge íntegramente. Las demás opciones (pena de prisión, prórroga, mayor control) no figuran en el texto. La pregunta es clara y evalúa un hecho distinto de 4.0 y 4.2.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 97 d) permite suspender la ejecución por un plazo no superior al que reste hasta el máximo señalado en la sentencia. La cita contiene ese límite. Los plazos de dos y cinco años y la mitad del tiempo restante no aparecen en el texto. El enunciado, con \"plazo máximo\", es coherente con la cita y con la opción a. Es un dato específico útil en examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 15 LECrim establece el orden de preferencia cuando no consta el lugar del delito, y el 1.º es el Juez del lugar donde se descubrieron pruebas materiales del delito. La cita reproduce los cuatro números y la regla de preferencia por orden. Eso permite ver que las demás opciones (aprehensión, residencia, cualquiera con noticia) figuran, pero en los puestos 2.º, 3.º y 4.º. Solo la opción a es correcta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "01",
+    "transcripcion": "agent-a224a3afcf5731ea6.jsonl",
+    "respuesta_sha256": "930b58a3662c647b9d413dc0620b0c1ba5a124aedd156a3b55e1db3bce5355d8"
+   },
+   "registrada_el": "2026-12-14T07:51:39",
+   "intentos": [
+    {
+     "t": "2026-12-14T07:51:39",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "01",
+      "transcripcion": "agent-a224a3afcf5731ea6.jsonl",
+      "respuesta_sha256": "930b58a3662c647b9d413dc0620b0c1ba5a124aedd156a3b55e1db3bce5355d8"
+     },
+     "respuesta": "[\n{\"question_id\":\"0.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 231.1 dice que la adjudicación de un contrato de obras requiere la previa elaboración, supervisión, aprobación y replanteo del proyecto, y la cita lo recoge completo. Las otras opciones (Consejo de Ministros, licencia urbanística, informe de la Abogacía del Estado) no aparecen en el texto y no son exigidas por él. La pregunta es clara y no es trivial.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.1\",\"verdict\":\"VALID\",\"reason\":\"El texto atribuye la aprobación del proyecto al órgano de contratación, salvo que una norma jurídica atribuya la competencia a otro órgano. La cita incluye tanto la regla como la salvedad que menciona el enunciado. Las demás opciones (Consejo de Ministros, Junta Consultiva, Oficina Independiente de Regulación) no se mencionan en el texto, así que solo la opción a es correcta. La pregunta evalúa un dato distinto de 0.0 y no hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.0\",\"verdict\":\"VALID\",\"reason\":\"El artículo establece que, en la competencia negativa, decide el Juez o Tribunal superior y, en su caso, el Supremo. La cita reproduce la frase completa. Ninguna otra opción (Ministerio Fiscal, CGPJ, primer Juzgado) tiene respaldo en el texto. La pregunta pide quién decide, lo cual es útil en un examen, y no se limita a repetir un trámite remitido a otro artículo.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.0\",\"verdict\":\"VALID\",\"reason\":\"El texto dice que se atenderá en todo caso a la pena legalmente prevista para la persona física, aunque el procedimiento se dirija solo contra una persona jurídica. La cita contiene esa regla completa. Los distractores (multa de la persona jurídica, pena más grave del Código Penal, pena que pida el Fiscal) contradicen o no aparecen en el texto. La referencia al \\\"artículo anterior\\\" no hace falta para responder.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.0\",\"verdict\":\"VALID\",\"reason\":\"El apartado Uno del art. 52 LOGP dice que el Director informará al familiar más próximo o a la persona designada en caso de defunción, enfermedad o accidente grave. La cita es literal y suficiente. Médico, Juez de Vigilancia y trabajador social no aparecen en el texto como responsables de esa información. Sus parecidas no incluyen ninguna con el mismo hecho, porque 3.1 evalúa el apartado Tres.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado Tres reconoce al interno el derecho a comunicar inmediatamente a su familia y Abogado su detención y su traslado a otro establecimiento. La cita contiene ambos elementos. Clasificación, sanciones y destino a módulo no figuran en el texto. Evalúa un hecho distinto de 3.0 y no hay parecidas listadas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 97 b) dice que se decretará el cese de la medida de seguridad en cuanto desaparezca la peligrosidad criminal del sujeto. La cita b) basta para elegir la opción a. Las otras opciones (mitad de la duración, solicitud del sujeto, propuesta de la Junta de Tratamiento) no aparecen en el texto. No hay parecidas, y el apartado b) es un hecho distinto de c) y d).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 97 c) dice que, si el sujeto evoluciona desfavorablemente tras la sustitución, se deja sin efecto la sustitución y se vuelve a aplicar la medida sustituida. La cita lo recoge íntegramente. Las demás opciones (pena de prisión, prórroga, mayor control) no figuran en el texto. La pregunta es clara y evalúa un hecho distinto de 4.0 y 4.2.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 97 d) permite suspender la ejecución por un plazo no superior al que reste hasta el máximo señalado en la sentencia. La cita contiene ese límite. Los plazos de dos y cinco años y la mitad del tiempo restante no aparecen en el texto. El enunciado, con \\\"plazo máximo\\\", es coherente con la cita y con la opción a. Es un dato específico útil en examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 15 LECrim establece el orden de preferencia cuando no consta el lugar del delito, y el 1.º es el Juez del lugar donde se descubrieron pruebas materiales del delito. La cita reproduce los cuatro números y la regla de preferencia por orden. Eso permite ver que las demás opciones (aprehensión, residencia, cualquiera con noticia) figuran, pero en los puestos 2.º, 3.º y 4.º. Solo la opción a es correcta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "02",
+   "ids": [
+    "5.1",
+    "6.0",
+    "6.1",
+    "6.2",
+    "7.0",
+    "7.1",
+    "7.2",
+    "8.0",
+    "8.1",
+    "9.0"
+   ],
+   "prompt_sha256": "807d443f79fa1ddde614bd40a10ec472ca4af3e603e5bf6334442718b82c16d8",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "5.1": "b227d1c4bef90dba3077433dbad00ff51805f4434ae20ffe8a369d16d969f900",
+    "6.0": "53bda34f884ecc80299dcf4b3a18804911c27ab43973ac23e36859b59ae73278",
+    "6.1": "bf64405dec84cd674e56f1c1aba2869598b368810bb004d23dfca6b08d7a4285",
+    "6.2": "f5c611609de623e3c6b879eef8f57037719dbc74b7063f230380ebe0034c5b09",
+    "7.0": "a481d71053ab8f14697f652119fcdfd677c85798b9918462a700dafcd16f37f7",
+    "7.1": "5eab112243e09c17045470eded90d0d667040873da204d457f992bc5a3a3e463",
+    "7.2": "d01b142dadc11c357ab05748d6fb1d29713cad3383d24807b007c843610c14dc",
+    "8.0": "666cabaa52026fde57516da81f808745978074ef4877744560a31458a55d9ba0",
+    "8.1": "6eade307d035b40c344086e3ed4fdf5fb54db8d5fdd700cfbfa3177dcfb42ef7",
+    "9.0": "713f38650cf255f572d836fd097428f49b9762408e3b74ed7f8b5c52fe163ba5"
+   },
+   "veredictos": [
+    {
+     "question_id": "5.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 15 dice que, tan luego como conste el lugar del delito, el Juez o Tribunal acordará la inhibición en favor del competente. La cita recoge la frase completa y justifica la opción a. Ninguna otra opción (continuar la instrucción, cuestión de competencia ante el Supremo, remitir al Fiscal) aparece en el texto. La pregunta está bien formulada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 121.1 atribuye al Consejo de Ministros la aprobación de pliegos de cláusulas administrativas generales para la AGE y su sector público estatal. La cita incluye este apartado 1 completo. Ni el Ministro de Hacienda (que solo propone), ni la Junta Consultiva, ni cada órgano de contratación aprueban según el texto. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 121.1 exige previo dictamen del Consejo de Estado para que el Consejo de Ministros apruebe los pliegos, y la cita lo contiene. Abogacía del Estado, Intervención General y Tribunal de Cuentas no figuran en el texto. No hay parecidas. Pregunta clara y respuesta única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 121.2 exige a las CCAA y entidades locales el previo dictamen del Consejo de Estado u órgano consultivo equivalente autonómico, si lo hubiera. La cita es el apartado 2 completo. Los distractores (Junta Consultiva vinculante, Intervención autonómica, Tribunal de Cuentas en un mes) no aparecen en el texto. Respuesta única y pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 141 define las sentencias como las resoluciones que deciden definitivamente la cuestión criminal. La cita es esa frase exacta. Autos, providencias y ejecutoria se definen en el texto para otros supuestos, por lo que no son correctas. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 141 indica que revisten forma de auto las resoluciones que deciden sobre la prisión o libertad provisional. La cita reproduce toda la enumeración de los autos, incluida la prisión provisional. Providencia, sentencia y ejecutoria no encajan según el texto. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 141 dice que las providencias pueden ser sucintamente motivadas sin sujeción a requisito alguno cuando se estime conveniente. La cita incluye la fórmula de la providencia y esa salvedad. Los otros tres distractores no tienen apoyo: los antecedentes y fundamentos numerados corresponden a los autos, y el texto no condiciona la motivación a que lo pida el Fiscal ni a que se resuelva sobre competencia. Respuesta única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 81 fija un plazo de suspensión de dos a cinco años para penas privativas de libertad no superiores a dos años, y la cita lo recoge literalmente. La excepción del art. 80.5 (tres a cinco años) no afecta a la regla general que se pregunta. Los distractores no coinciden con el texto. Respuesta única y pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 81 fija de tres meses a un año para las penas leves, y la cita lo contiene. 'De dos a cinco años' es correcto para otro supuesto, pero la pregunta limita a penas leves, así que no hay ambigüedad. La parecida nueva:codigo-penal:81:0 pregunta por el plazo de las penas privativas de libertad no superiores a dos años, un dato distinto del plazo de las penas leves, por lo que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "9.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 132.1 establece que los plazos se computan desde el día en que se haya cometido la infracción punible. La cita contiene esa regla general. Las otras opciones (denuncia o querella, identificación del autor, conocimiento de la víctima) no son el criterio general. El texto solo prevé como excepciones el delito continuado, el permanente y las víctimas menores, y la denuncia o querella suspende el cómputo, no lo inicia. La pregunta dice 'con carácter general', lo que evita ambigüedad.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "02",
+    "transcripcion": "agent-a68294558d886323a.jsonl",
+    "respuesta_sha256": "868a65d7ed88a3ed4cce003cc126f3c6e07f00aed520aeb0a56820f220cbd7e7"
+   },
+   "registrada_el": "2026-12-14T07:51:39",
+   "intentos": [
+    {
+     "t": "2026-12-14T07:51:39",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "02",
+      "transcripcion": "agent-a68294558d886323a.jsonl",
+      "respuesta_sha256": "868a65d7ed88a3ed4cce003cc126f3c6e07f00aed520aeb0a56820f220cbd7e7"
+     },
+     "respuesta": "[\n{\"question_id\":\"5.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 15 dice que, tan luego como conste el lugar del delito, el Juez o Tribunal acordará la inhibición en favor del competente. La cita recoge la frase completa y justifica la opción a. Ninguna otra opción (continuar la instrucción, cuestión de competencia ante el Supremo, remitir al Fiscal) aparece en el texto. La pregunta está bien formulada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 121.1 atribuye al Consejo de Ministros la aprobación de pliegos de cláusulas administrativas generales para la AGE y su sector público estatal. La cita incluye este apartado 1 completo. Ni el Ministro de Hacienda (que solo propone), ni la Junta Consultiva, ni cada órgano de contratación aprueban según el texto. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 121.1 exige previo dictamen del Consejo de Estado para que el Consejo de Ministros apruebe los pliegos, y la cita lo contiene. Abogacía del Estado, Intervención General y Tribunal de Cuentas no figuran en el texto. No hay parecidas. Pregunta clara y respuesta única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 121.2 exige a las CCAA y entidades locales el previo dictamen del Consejo de Estado u órgano consultivo equivalente autonómico, si lo hubiera. La cita es el apartado 2 completo. Los distractores (Junta Consultiva vinculante, Intervención autonómica, Tribunal de Cuentas en un mes) no aparecen en el texto. Respuesta única y pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 141 define las sentencias como las resoluciones que deciden definitivamente la cuestión criminal. La cita es esa frase exacta. Autos, providencias y ejecutoria se definen en el texto para otros supuestos, por lo que no son correctas. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 141 indica que revisten forma de auto las resoluciones que deciden sobre la prisión o libertad provisional. La cita reproduce toda la enumeración de los autos, incluida la prisión provisional. Providencia, sentencia y ejecutoria no encajan según el texto. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 141 dice que las providencias pueden ser sucintamente motivadas sin sujeción a requisito alguno cuando se estime conveniente. La cita incluye la fórmula de la providencia y esa salvedad. Los otros tres distractores no tienen apoyo: los antecedentes y fundamentos numerados corresponden a los autos, y el texto no condiciona la motivación a que lo pida el Fiscal ni a que se resuelva sobre competencia. Respuesta única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 81 fija un plazo de suspensión de dos a cinco años para penas privativas de libertad no superiores a dos años, y la cita lo recoge literalmente. La excepción del art. 80.5 (tres a cinco años) no afecta a la regla general que se pregunta. Los distractores no coinciden con el texto. Respuesta única y pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 81 fija de tres meses a un año para las penas leves, y la cita lo contiene. 'De dos a cinco años' es correcto para otro supuesto, pero la pregunta limita a penas leves, así que no hay ambigüedad. La parecida nueva:codigo-penal:81:0 pregunta por el plazo de las penas privativas de libertad no superiores a dos años, un dato distinto del plazo de las penas leves, por lo que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"9.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 132.1 establece que los plazos se computan desde el día en que se haya cometido la infracción punible. La cita contiene esa regla general. Las otras opciones (denuncia o querella, identificación del autor, conocimiento de la víctima) no son el criterio general. El texto solo prevé como excepciones el delito continuado, el permanente y las víctimas menores, y la denuncia o querella suspende el cómputo, no lo inicia. La pregunta dice 'con carácter general', lo que evita ambigüedad.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "03",
+   "ids": [
+    "9.1",
+    "9.2",
+    "10.0",
+    "10.1",
+    "11.0",
+    "12.0",
+    "12.1",
+    "12.2",
+    "13.0",
+    "14.0"
+   ],
+   "prompt_sha256": "645e72169515825560724e260d05958766701b7152142edf66e2320b7d37785f",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "9.1": "0d0c77d0badd88765136c6f1ae4b938c9f2f106b85fde97f453165ba782eae38",
+    "9.2": "50b750a7778be19e423c2cb357b501afcf2e4b3c39c4ebc918549339a9454d4b",
+    "10.0": "05e967bdf95719bb7082c6a0c40f664ca61062491bacad2fb49c1eeb3c76a05d",
+    "10.1": "7501eb5cdb204d62932ce373f07f8e7d75bd15fd1c3196d00d5e3723b4b7e2e4",
+    "11.0": "fde37888b67f48fc1b2c1885f734b77f6742c95a36792241551357b872a6a9c2",
+    "12.0": "9ca9b9d1e462b94cf1fbcf5186489845550c28924ff2081d403d03595824230f",
+    "12.1": "c21b8cfee31f268a5f258b56efe38eca32b474a41fe606d94eb47e0f1db0380b",
+    "12.2": "40132e165d708ee10f22263b94f09b62e061f5ec3b170868b5c5cd320d23a44f",
+    "13.0": "049b80f954c4f0dda1763d71cc0e20ea79db4b7e4934d35dd0a9d8fba20fff17",
+    "14.0": "da1a57b7bb3aeeec8ee8fb45f268c05188ae699997d33ed8ec210f83cffbf88d"
+   },
+   "veredictos": [
+    {
+     "question_id": "9.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 132.1 dice que en el delito continuado los plazos se computan desde el día en que se realizó la última infracción, y la opción A lo recoge. La cita contiene la frase completa con las tres correspondencias (continuado, permanente, habitualidad). Las opciones C y D corresponden a habitualidad y delito permanente, y B no aparece en el texto, así que solo A es correcta. La parecida trata la regla general (día de comisión), que es un hecho distinto, y no hay duplicado.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "9.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto fija para los delitos contra la libertad sexual con víctima menor de 18 años el cómputo desde que la víctima cumpla 35 años, y la opción A coincide. La cita contiene ese supuesto y su regla. La opción B (mayoría de edad) es la regla del párrafo anterior, que no incluye los delitos contra la libertad sexual por la exclusión expresa. La opción C (25 años) no figura en el texto y la D es la regla general, que aquí no se aplica. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 13.c) LJCA dice que, salvo disposición expresa en contrario, la competencia por razón de la materia prevalece sobre la del órgano autor del acto. La opción A es la correcta y la cita la contiene entera. Las opciones B, C y D no son la atribución que prevalece, y la cuantía no aparece en el texto. La pregunta es clara y no hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 13.b) dice que la competencia para conocer de recursos contra actos administrativos incluye la inactividad y las actuaciones constitutivas de vía de hecho, y la opción A lo recoge. La cita es literalmente ese apartado. Los distractores (contratos privados, responsabilidad penal, conflictos de jurisdicción) no aparecen en el texto. La pregunta es clara y no hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 34 LEF atribuye al Jurado de Expropiación la decisión ejecutoria sobre el justo precio a la vista de las hojas de aprecio, y la opción A coincide. La cita es el artículo completo, así que es suficiente. Ninguno de los otros órganos aparece en el texto. El artículo es de una sola frase, pero la pregunta pide identificar un órgano concreto y no remite al artículo anterior, por lo que no la considero trivial. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 14.1 regla primera dice que con carácter general es competente el órgano de la circunscripción donde tenga su sede el órgano que dictó el acto, y la opción A lo recoge. La cita contiene esa regla con la expresión 'con carácter general'. El domicilio del demandante (B) solo opera por elección en la regla segunda, que es una excepción. El interés afectado (D) corresponde a los inmuebles de la regla tercera. La notificación (C) no aparece en el texto. Por tanto, solo A es correcta. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Una sanción disciplinaria a un funcionario es materia de personal y sanciones. La regla segunda da al demandante la elección entre su domicilio y la sede del órgano autor del acto. La limitación territorial del segundo párrafo solo afecta a las Comunidades Autónomas y entidades locales, y aquí el órgano es de la AGE, así que A es correcta. La cita contiene la regla de elección completa. B excluye la elección, C y D no figuran en el texto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "La regla tercera del art. 14.1 atribuye la competencia al órgano de la circunscripción donde radiquen los inmuebles afectados cuando se impugnen planes de ordenación urbana. La opción A coincide y la cita contiene la regla y el supuesto. El domicilio del recurrente (B) es un criterio de la regla segunda, que no aplica a este caso, y C y D no figuran en el texto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 15 bis LECrim dice que, en los delitos de competencia del Juez de Violencia sobre la Mujer, la competencia territorial viene determinada por el domicilio de la víctima. La opción A coincide y la cita contiene esa regla. El lugar de comisión de los hechos (B) solo se menciona para la orden de protección y las medidas urgentes del art. 13, no para la competencia territorial, así que no es correcta. C y D no figuran en el texto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "14.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 26.2.c) LO 3/2007 impone a las estructuras de gestión cultural promover la presencia equilibrada de mujeres y hombres en la oferta artística y cultural pública, y la opción A lo recoge. La cita es ese apartado literal. Las opciones B, C y D (porcentaje fijo para autoras, gratuidad, premios exclusivos) no aparecen en el texto. El apartado b) habla de ayudas económicas a la creación, no de premios ni de reservas. La pregunta es clara y no hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "03",
+    "transcripcion": "agent-a97de11b09788c668.jsonl",
+    "respuesta_sha256": "2c0304f6ccdd3d3af99fd7d26e20bcac5ab3e0163f47f0b0b88a697e846344b4"
+   },
+   "registrada_el": "2026-12-14T07:52:28",
+   "intentos": [
+    {
+     "t": "2026-12-14T07:52:28",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "03",
+      "transcripcion": "agent-a97de11b09788c668.jsonl",
+      "respuesta_sha256": "2c0304f6ccdd3d3af99fd7d26e20bcac5ab3e0163f47f0b0b88a697e846344b4"
+     },
+     "respuesta": "[\n{\"question_id\":\"9.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 132.1 dice que en el delito continuado los plazos se computan desde el día en que se realizó la última infracción, y la opción A lo recoge. La cita contiene la frase completa con las tres correspondencias (continuado, permanente, habitualidad). Las opciones C y D corresponden a habitualidad y delito permanente, y B no aparece en el texto, así que solo A es correcta. La parecida trata la regla general (día de comisión), que es un hecho distinto, y no hay duplicado.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"9.2\",\"verdict\":\"VALID\",\"reason\":\"El texto fija para los delitos contra la libertad sexual con víctima menor de 18 años el cómputo desde que la víctima cumpla 35 años, y la opción A coincide. La cita contiene ese supuesto y su regla. La opción B (mayoría de edad) es la regla del párrafo anterior, que no incluye los delitos contra la libertad sexual por la exclusión expresa. La opción C (25 años) no figura en el texto y la D es la regla general, que aquí no se aplica. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 13.c) LJCA dice que, salvo disposición expresa en contrario, la competencia por razón de la materia prevalece sobre la del órgano autor del acto. La opción A es la correcta y la cita la contiene entera. Las opciones B, C y D no son la atribución que prevalece, y la cuantía no aparece en el texto. La pregunta es clara y no hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 13.b) dice que la competencia para conocer de recursos contra actos administrativos incluye la inactividad y las actuaciones constitutivas de vía de hecho, y la opción A lo recoge. La cita es literalmente ese apartado. Los distractores (contratos privados, responsabilidad penal, conflictos de jurisdicción) no aparecen en el texto. La pregunta es clara y no hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 34 LEF atribuye al Jurado de Expropiación la decisión ejecutoria sobre el justo precio a la vista de las hojas de aprecio, y la opción A coincide. La cita es el artículo completo, así que es suficiente. Ninguno de los otros órganos aparece en el texto. El artículo es de una sola frase, pero la pregunta pide identificar un órgano concreto y no remite al artículo anterior, por lo que no la considero trivial. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 14.1 regla primera dice que con carácter general es competente el órgano de la circunscripción donde tenga su sede el órgano que dictó el acto, y la opción A lo recoge. La cita contiene esa regla con la expresión 'con carácter general'. El domicilio del demandante (B) solo opera por elección en la regla segunda, que es una excepción. El interés afectado (D) corresponde a los inmuebles de la regla tercera. La notificación (C) no aparece en el texto. Por tanto, solo A es correcta. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.1\",\"verdict\":\"VALID\",\"reason\":\"Una sanción disciplinaria a un funcionario es materia de personal y sanciones. La regla segunda da al demandante la elección entre su domicilio y la sede del órgano autor del acto. La limitación territorial del segundo párrafo solo afecta a las Comunidades Autónomas y entidades locales, y aquí el órgano es de la AGE, así que A es correcta. La cita contiene la regla de elección completa. B excluye la elección, C y D no figuran en el texto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.2\",\"verdict\":\"VALID\",\"reason\":\"La regla tercera del art. 14.1 atribuye la competencia al órgano de la circunscripción donde radiquen los inmuebles afectados cuando se impugnen planes de ordenación urbana. La opción A coincide y la cita contiene la regla y el supuesto. El domicilio del recurrente (B) es un criterio de la regla segunda, que no aplica a este caso, y C y D no figuran en el texto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 15 bis LECrim dice que, en los delitos de competencia del Juez de Violencia sobre la Mujer, la competencia territorial viene determinada por el domicilio de la víctima. La opción A coincide y la cita contiene esa regla. El lugar de comisión de los hechos (B) solo se menciona para la orden de protección y las medidas urgentes del art. 13, no para la competencia territorial, así que no es correcta. C y D no figuran en el texto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 26.2.c) LO 3/2007 impone a las estructuras de gestión cultural promover la presencia equilibrada de mujeres y hombres en la oferta artística y cultural pública, y la opción A lo recoge. La cita es ese apartado literal. Las opciones B, C y D (porcentaje fijo para autoras, gratuidad, premios exclusivos) no aparecen en el texto. El apartado b) habla de ayudas económicas a la creación, no de premios ni de reservas. La pregunta es clara y no hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "04",
+   "ids": [
+    "14.1",
+    "15.0",
+    "15.1",
+    "16.0",
+    "16.1",
+    "16.2",
+    "17.0",
+    "17.1",
+    "18.0",
+    "18.1"
+   ],
+   "prompt_sha256": "a2005b70006302a194834740999633e83e03e909ade1875aa8cd6428cb86f186",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "14.1": "eb7ccbd4fbf907e2fb6a75bf37169ec6e07ba2ee705850c4a3727abe2288e514",
+    "15.0": "01639cadff1a501246651b4c88e18c47deca78083b20406b9ef64254d941554c",
+    "15.1": "209d0d6712873269fd67bb702c27b48c793075a8ab4b444979f4b0a2122722bc",
+    "16.0": "5396e363bf7e4b789c6b73cb3cfca5710a84b8bc9bf415d833e021a1c49bf51e",
+    "16.1": "319081d7d84fbe218fcb95d7d1b784b4cf41129ee78047dc11bf4ff376bbef51",
+    "16.2": "b25fd5e4991c6aee36c86d3c355e9aeb27560ade97f8deb05d6bb38352d2e950",
+    "17.0": "80586d479c9041e714e1af8561bff48bfef4d54079ea980027b2d17eddc91480",
+    "17.1": "94bb93c9f43306592b1534361274bc21c2d67fb0dbeccc3616498e0c94e016bd",
+    "18.0": "7b0123dce8f18b39cb751def414fe95750c21005019d3856da3dd5a96462da5c",
+    "18.1": "4df1d8f24e64e5ef0c3cecb5cd12bb243fa9548aaf7246c86961a8f887b51310"
+   },
+   "veredictos": [
+    {
+     "question_id": "14.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 26.2.b) dice que las políticas activas de ayuda a la creación artística de autoría femenina se traducen en incentivos de naturaleza económica, y eso respalda la opción A. La cita reproduce literalmente ese apartado, así que basta por sí sola. Fiscal, honorífica y laboral no aparecen en el texto, de modo que la respuesta es única. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 19, 6.º, fija para el procesado y la parte civil el plazo de tres días siguientes a la comunicación de la causa para calificación, lo que respalda la opción A. La cita contiene todos los elementos: sujetos, plazo y momento inicial. Cinco días, diez días desde el auto de procesamiento y 'cualquier momento' no figuran en el texto. Es una pregunta de plazo, útil para examen, y está bien formulada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.1",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El art. 19, 4.º, dice que el Ministerio Fiscal puede promover competencia 'en cualquier estado de la causa', y la cita lo recoge, por lo que está respaldada y la cita es suficiente. Pero la opción B, 'Durante la instrucción del sumario', queda comprendida en 'cualquier estado de la causa'. La opción C, 'antes de calificar', también es compatible con esa regla. El texto atribuye la expresión 'durante el sumario' a los Jueces de instrucción, no al Fiscal, y eso puede confundir al opositor. Esa ambigüedad hace dudosa la unicidad.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": false,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 26.2.a) exige informe previo del Delegado de Economía y Hacienda para las adjudicaciones a favor de la AGE, lo que respalda la opción A. La cita lo reproduce literalmente. La Abogacía del Estado, la Intervención General y la Dirección General del Patrimonio no aparecen como órgano informante. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 26.3 dice que, a falta de previsiones específicas, en las adjudicaciones a favor de organismos públicos la adjudicación debe autorizarla el presidente o director del organismo. La cita incluye ese apartado completo. El Delegado de Economía y Hacienda informa en las adjudicaciones a la AGE, no autoriza las de los organismos. El Ministro y el Consejo de Ministros no se mencionan. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 26.2.c) establece que la Delegación de Economía y Hacienda dispone lo necesario para identificar los bienes adjudicados y tasarlos pericialmente, y la cita lo recoge. El artículo cubre adjudicaciones judiciales o administrativas, por lo que el supuesto judicial del enunciado encaja. Ni el órgano judicial, ni la DG del Patrimonio, ni el Ministerio aparecen en esa función. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "17.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Pregunta en negativo. El art. 22.1 enumera tres sistemas: a) autoliquidación, b) liquidación directa por la TGSS y c) liquidación simplificada. La cita los recoge los tres, así que permite ver que las opciones A, B y C sí figuran en el texto. La 'liquidación provisional por la Inspección de Trabajo' no existe en el artículo, por lo que D es la única respuesta. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "17.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 22.1.b) dice que no se liquidan cuotas por el sistema de liquidación directa respecto de trabajadores que no figuren en alta en el período, aunque el responsable haya facilitado sus datos. La cita lo reproduce. Las opciones B, C y D contradicen el texto o inventan condiciones, como un recargo o una autorización de la Inspección. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 49.1.a) del TREBEP concede a la madre biológica y al progenitor diferente de la madre biológica, cada uno, un permiso por nacimiento de veinte semanas, y la cita lo recoge. El enunciado habla de 'cada uno de los progenitores', es decir, el caso de dos progenitores, así que las treinta y cuatro semanas de monoparentalidad no compiten con la respuesta. Dieciséis, dieciocho y veinticuatro semanas no aparecen. La pregunta es útil para examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 49.1.a) dice que, en el supuesto de monoparentalidad por existir una única persona progenitora, el permiso por nacimiento es de treinta y cuatro semanas. La cita lo reproduce literalmente. El enunciado plantea una única progenitora, y las veinte semanas de la opción B corresponden al caso de dos progenitores. Veintiséis y cuarenta semanas no figuran en el texto. El supuesto práctico es claro.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "04",
+    "transcripcion": "agent-a66fcfe62b9be9724.jsonl",
+    "respuesta_sha256": "a240fcbb60fefa18acd2f6d1a5baa59744d1321e0a6356d0679a00a087d27df7"
+   },
+   "registrada_el": "2026-12-14T07:52:40",
+   "intentos": [
+    {
+     "t": "2026-12-14T07:52:40",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "04",
+      "transcripcion": "agent-a66fcfe62b9be9724.jsonl",
+      "respuesta_sha256": "a240fcbb60fefa18acd2f6d1a5baa59744d1321e0a6356d0679a00a087d27df7"
+     },
+     "respuesta": "[{\"question_id\":\"14.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 26.2.b) dice que las políticas activas de ayuda a la creación artística de autoría femenina se traducen en incentivos de naturaleza económica, y eso respalda la opción A. La cita reproduce literalmente ese apartado, así que basta por sí sola. Fiscal, honorífica y laboral no aparecen en el texto, de modo que la respuesta es única. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 19, 6.º, fija para el procesado y la parte civil el plazo de tres días siguientes a la comunicación de la causa para calificación, lo que respalda la opción A. La cita contiene todos los elementos: sujetos, plazo y momento inicial. Cinco días, diez días desde el auto de procesamiento y 'cualquier momento' no figuran en el texto. Es una pregunta de plazo, útil para examen, y está bien formulada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.1\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El art. 19, 4.º, dice que el Ministerio Fiscal puede promover competencia 'en cualquier estado de la causa', y la cita lo recoge, por lo que está respaldada y la cita es suficiente. Pero la opción B, 'Durante la instrucción del sumario', queda comprendida en 'cualquier estado de la causa'. La opción C, 'antes de calificar', también es compatible con esa regla. El texto atribuye la expresión 'durante el sumario' a los Jueces de instrucción, no al Fiscal, y eso puede confundir al opositor. Esa ambigüedad hace dudosa la unicidad.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":false,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 26.2.a) exige informe previo del Delegado de Economía y Hacienda para las adjudicaciones a favor de la AGE, lo que respalda la opción A. La cita lo reproduce literalmente. La Abogacía del Estado, la Intervención General y la Dirección General del Patrimonio no aparecen como órgano informante. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 26.3 dice que, a falta de previsiones específicas, en las adjudicaciones a favor de organismos públicos la adjudicación debe autorizarla el presidente o director del organismo. La cita incluye ese apartado completo. El Delegado de Economía y Hacienda informa en las adjudicaciones a la AGE, no autoriza las de los organismos. El Ministro y el Consejo de Ministros no se mencionan. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 26.2.c) establece que la Delegación de Economía y Hacienda dispone lo necesario para identificar los bienes adjudicados y tasarlos pericialmente, y la cita lo recoge. El artículo cubre adjudicaciones judiciales o administrativas, por lo que el supuesto judicial del enunciado encaja. Ni el órgano judicial, ni la DG del Patrimonio, ni el Ministerio aparecen en esa función. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"17.0\",\"verdict\":\"VALID\",\"reason\":\"Pregunta en negativo. El art. 22.1 enumera tres sistemas: a) autoliquidación, b) liquidación directa por la TGSS y c) liquidación simplificada. La cita los recoge los tres, así que permite ver que las opciones A, B y C sí figuran en el texto. La 'liquidación provisional por la Inspección de Trabajo' no existe en el artículo, por lo que D es la única respuesta. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"17.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 22.1.b) dice que no se liquidan cuotas por el sistema de liquidación directa respecto de trabajadores que no figuren en alta en el período, aunque el responsable haya facilitado sus datos. La cita lo reproduce. Las opciones B, C y D contradicen el texto o inventan condiciones, como un recargo o una autorización de la Inspección. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 49.1.a) del TREBEP concede a la madre biológica y al progenitor diferente de la madre biológica, cada uno, un permiso por nacimiento de veinte semanas, y la cita lo recoge. El enunciado habla de 'cada uno de los progenitores', es decir, el caso de dos progenitores, así que las treinta y cuatro semanas de monoparentalidad no compiten con la respuesta. Dieciséis, dieciocho y veinticuatro semanas no aparecen. La pregunta es útil para examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 49.1.a) dice que, en el supuesto de monoparentalidad por existir una única persona progenitora, el permiso por nacimiento es de treinta y cuatro semanas. La cita lo reproduce literalmente. El enunciado plantea una única progenitora, y las veinte semanas de la opción B corresponden al caso de dos progenitores. Veintiséis y cuarenta semanas no figuran en el texto. El supuesto práctico es claro.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "05",
+   "ids": [
+    "18.2",
+    "19.0",
+    "19.1",
+    "20.0",
+    "21.0",
+    "22.0"
+   ],
+   "prompt_sha256": "4b857318ed7f3d780de4265bc2e1475f985c4350d9ae6bd28084317f4eb68540",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "18.2": "9b09b92334bcd125da7c882e2d417a2d5b949934177ad3382c6d72bcaf0d743b",
+    "19.0": "c9c11094d5c9e3147179f9a724d29befad963ac8f4d6b1fe2d37f957040690b2",
+    "19.1": "4e04ce3ac7eca34062dfb444f8db6b683f15d6476c28018bb7ebfe6181830fdc",
+    "20.0": "47cd3da9192be354c4a6bd73443467e1d82fc42b3070f4d79e6a091b25354d3c",
+    "21.0": "b7f8032d0cb9c138d8e415c25ede1b0a240906c6f70447577815e65a02ab9663",
+    "22.0": "14ae4a27dc56e29c79ed00d136c7553dc955388f6a0c7b379797bb1fa761e6ef"
+   },
+   "veredictos": [
+    {
+     "question_id": "18.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El texto del art. 49.1.a) dice que el descanso obligatorio son seis semanas ininterrumpidas inmediatamente posteriores al parto, y el apartado 2.ª lo repite. La cita contiene ese dato completo. Las otras opciones (4, 8, 10 semanas) no aparecen como el descanso obligatorio en el texto. Es una cuestión de plazo, apta para examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Pregunta en negativo. La cita reproduce íntegramente la lista del art. 35.1. Ahí figuran la identificación de las partes (a), el precio cierto o el modo de determinarlo (f) y las condiciones de pago (i). La cuenta bancaria del contratista no aparece en ninguna letra, así que la opción 3 es la única que no figura. La cita permite comprobar las tres opciones que sí figuran.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 35.1.e) dice que, si la enumeración está jerarquizada y salvo error manifiesto, el orden pactado determina la prevalencia en caso de contradicciones entre documentos. La cita lo recoge completo. Las otras opciones (entrada en vigor, orden de firma, órgano interpretador) no figuran en el texto. La pregunta es clara. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "20.0",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El art. 39 es una sola frase y dice que la estructura de los PGE y sus anexos la determina el Ministerio de Hacienda. La opción correcta está respaldada y la cita es suficiente. Es única, porque las demás opciones (Cortes, Consejo de Ministros, Intervención General) no se atribuyen esa función en el texto. Sin embargo, la pregunta se limita a reformular una única frase del artículo, lo que según el criterio la hace trivial para examen (clara=false).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "21.0",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El art. 34.2 dice que el contenido de los actos será determinado y adecuado a los fines de aquéllos, y la cita lo contiene. Es única, porque los distractores (informe jurídico previo, publicación, notificación personal) no aparecen como requisito del contenido. El artículo tiene solo dos frases breves y la opción correcta repite literalmente una de ellas. Los distractores son claramente ajenos, lo que hace la pregunta trivial y poco discriminante (clara=false).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "22.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 36.2 dice que, cuando el órgano ejerce su competencia de forma verbal, la constancia escrita, si es necesaria, la efectúa y firma el titular del órgano inferior o funcionario que la reciba oralmente. La cita contiene ese elemento completo (quién la efectúa y firma). Las otras opciones (el titular que dictó el acto, el secretario del órgano colegiado superior, el interesado) no son lo que establece el texto. La pregunta es clara y exige distinguir entre los sujetos posibles.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "05",
+    "transcripcion": "agent-a9d05f70d2627dda2.jsonl",
+    "respuesta_sha256": "e252e449c4861e6f307acee17a7adcfa127815f8593c558dc55660e648c4cd52"
+   },
+   "registrada_el": "2026-12-14T07:52:54",
+   "intentos": [
+    {
+     "t": "2026-12-14T07:52:54",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "05",
+      "transcripcion": "agent-a9d05f70d2627dda2.jsonl",
+      "respuesta_sha256": "e252e449c4861e6f307acee17a7adcfa127815f8593c558dc55660e648c4cd52"
+     },
+     "respuesta": "[{\"question_id\":\"18.2\",\"verdict\":\"VALID\",\"reason\":\"El texto del art. 49.1.a) dice que el descanso obligatorio son seis semanas ininterrumpidas inmediatamente posteriores al parto, y el apartado 2.ª lo repite. La cita contiene ese dato completo. Las otras opciones (4, 8, 10 semanas) no aparecen como el descanso obligatorio en el texto. Es una cuestión de plazo, apta para examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},{\"question_id\":\"19.0\",\"verdict\":\"VALID\",\"reason\":\"Pregunta en negativo. La cita reproduce íntegramente la lista del art. 35.1. Ahí figuran la identificación de las partes (a), el precio cierto o el modo de determinarlo (f) y las condiciones de pago (i). La cuenta bancaria del contratista no aparece en ninguna letra, así que la opción 3 es la única que no figura. La cita permite comprobar las tres opciones que sí figuran.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},{\"question_id\":\"19.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 35.1.e) dice que, si la enumeración está jerarquizada y salvo error manifiesto, el orden pactado determina la prevalencia en caso de contradicciones entre documentos. La cita lo recoge completo. Las otras opciones (entrada en vigor, orden de firma, órgano interpretador) no figuran en el texto. La pregunta es clara. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},{\"question_id\":\"20.0\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El art. 39 es una sola frase y dice que la estructura de los PGE y sus anexos la determina el Ministerio de Hacienda. La opción correcta está respaldada y la cita es suficiente. Es única, porque las demás opciones (Cortes, Consejo de Ministros, Intervención General) no se atribuyen esa función en el texto. Sin embargo, la pregunta se limita a reformular una única frase del artículo, lo que según el criterio la hace trivial para examen (clara=false).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}},{\"question_id\":\"21.0\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El art. 34.2 dice que el contenido de los actos será determinado y adecuado a los fines de aquéllos, y la cita lo contiene. Es única, porque los distractores (informe jurídico previo, publicación, notificación personal) no aparecen como requisito del contenido. El artículo tiene solo dos frases breves y la opción correcta repite literalmente una de ellas. Los distractores son claramente ajenos, lo que hace la pregunta trivial y poco discriminante (clara=false).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}},{\"question_id\":\"22.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 36.2 dice que, cuando el órgano ejerce su competencia de forma verbal, la constancia escrita, si es necesaria, la efectúa y firma el titular del órgano inferior o funcionario que la reciba oralmente. La cita contiene ese elemento completo (quién la efectúa y firma). Las otras opciones (el titular que dictó el acto, el secretario del órgano colegiado superior, el interesado) no son lo que establece el texto. La pregunta es clara y exige distinguir entre los sujetos posibles.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  }
+ ]
+}

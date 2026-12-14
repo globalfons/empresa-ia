@@ -291,7 +291,7 @@ const fmtFecha = (f) => (f ? f.split("-").reverse().join("/") : "");
 const sinAcentos = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const pctOp = (o) => Math.round((100 * o.temasCubiertos) / Math.max(1, o.cobertura.temas_legislativos));
 // Nombres cortos para títulos (como se buscan); el nombre oficial completo sigue en el h1 y en el cuerpo
-const OP_CORTO = { "mossos-esquadra": "Mossos d'Esquadra", "iipp-enfermeros": "Enfermeros de Prisiones", "guardia-civil-cabos-guardias": "Guardia Civil Cabos y Guardias", "policia-nacional-escala-basica": "Policía Nacional Escala Básica", "policia-nacional-escala-ejecutiva": "Policía Nacional Escala Ejecutiva", "age-administrativo-c1": "Administrativo del Estado", "age-auxiliar-administrativo-c2": "Auxiliar Administrativo del Estado", "age-gestion-a2": "Gestión Civil del Estado" };
+const OP_CORTO = { "mossos-esquadra": "Mossos d'Esquadra", "iipp-enfermeros": "Enfermeros de Prisiones", "iipp-tecnicos-juristas": "Técnicos de Prisiones (Juristas)", "guardia-civil-cabos-guardias": "Guardia Civil Cabos y Guardias", "policia-nacional-escala-basica": "Policía Nacional Escala Básica", "policia-nacional-escala-ejecutiva": "Policía Nacional Escala Ejecutiva", "age-administrativo-c1": "Administrativo del Estado", "age-auxiliar-administrativo-c2": "Auxiliar Administrativo del Estado", "age-gestion-a2": "Gestión Civil del Estado" };
 const opCorto = (o) => OP_CORTO[o.id] || o.nombre.replace(/\s*\([^)]*\)/g, "").replace(/^Cuerpo (General )?/, "").replace(/,/g, "");
 // Llamada a la acción y «seguir» de la ficha: «Preparar Mossos», «Seguir Mossos d'Esquadra 46/26» (convocatoria del perfil)
 const ctaOp = (o) => `Preparar ${o.id === "mossos-esquadra" ? "Mossos" : opCorto(o)}`;
