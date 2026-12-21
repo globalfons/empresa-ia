@@ -5264,6 +5264,1280 @@
   }
  },
  {
+  "id": "iipp-cuerpo-especial",
+  "nombre": "Cuerpo Especial de Instituciones Penitenciarias",
+  "categoria": "prisiones",
+  "organismo": "Ministerio del Interior · Secretaría General de Instituciones Penitenciarias",
+  "administracion": "AGE",
+  "ambito": "estatal",
+  "territorio": "España",
+  "grupo": "A2",
+  "estado": "activa",
+  "actualizado": "2026-12-21",
+  "fuentes": {
+   "convocatoria": {
+    "tipo": "BOE",
+    "id": "BOE-A-2026-26508",
+    "titulo": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Especial de Instituciones Penitenciarias (BOE-A-2026-26508)",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26508",
+    "fecha_publicacion": "2026-12-18",
+    "texto": "catalogo/fuentes/BOE-A-2026-26508.txt"
+   }
+  },
+  "oficial": {
+   "plazas": {
+    "valor": 126,
+    "fuente": "convocatoria",
+    "cita": "se convoca proceso selectivo para cubrir 126 plazas del Cuerpo Especial de Instituciones Penitenciarias, Subgrupo A2, (Código 0913) por el sistema de acceso libre."
+   },
+   "titulacion": {
+    "valor": "Ingeniero Técnico, Diplomado Universitario, Arquitecto Técnico o Grado",
+    "fuente": "convocatoria",
+    "cita": "3.7 Las personas aspirantes deberán estar en posesión del título de Ingeniero Técnico, Diplomado Universitario, Arquitecto Técnico o Grado"
+   },
+   "requisitos": [
+    {
+     "valor": "Nacionalidad española",
+     "fuente": "convocatoria",
+     "cita": "3.2 Nacionalidad: Las personas aspirantes deberán tener la nacionalidad española."
+    },
+    {
+     "valor": "Capacidad funcional para el desempeño de las tareas",
+     "fuente": "convocatoria",
+     "cita": "3.3 Capacidad: Poseer la capacidad funcional para el desempeño de las tareas."
+    },
+    {
+     "valor": "Tener cumplidos 16 años y no exceder la edad de jubilación forzosa",
+     "fuente": "convocatoria",
+     "cita": "3.4 Edad: Tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa."
+    },
+    {
+     "valor": "No haber sido separado del servicio ni estar inhabilitado",
+     "fuente": "convocatoria",
+     "cita": "3.5 Habilitación: No haber sido separado/a mediante expediente disciplinario del servicio de cualquiera de las Administraciones públicas"
+    }
+   ],
+   "plazo_solicitudes": {
+    "valor": "20 días hábiles desde el día siguiente a la publicación en el BOE",
+    "fuente": "convocatoria",
+    "cita": "4.6 Las personas interesadas dispondrán de un plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado»."
+   },
+   "pruebas": [
+    {
+     "valor": "Primer ejercicio: cuestionario de 150 preguntas con cuatro respuestas",
+     "fuente": "convocatoria",
+     "cita": "Consistirá en contestar por escrito a un cuestionario de 150 preguntas con cuatro respuestas múltiples, siendo una sola la correcta, teniendo todas ellas el mismo valor"
+    },
+    {
+     "valor": "Duración máxima del primer ejercicio: 2 h 30 min",
+     "fuente": "convocatoria",
+     "cita": "La duración máxima de este ejercicio será de dos horas y treinta minutos."
+    },
+    {
+     "valor": "Cada error descuenta un tercio; en blanco no penaliza",
+     "fuente": "convocatoria",
+     "cita": "Las contestaciones erróneas se penalizarán con un tercio del valor de una contestación y las contestaciones en blanco no penalizarán."
+    }
+   ]
+  },
+  "examen": {
+   "oficial": {
+    "preguntas": 150,
+    "minutos": 150,
+    "penalizacion": 0.3333333333333333
+   },
+   "simulacro": {
+    "preguntas": 150,
+    "minutos": 150,
+    "opciones": 4,
+    "penalizacion": 0.3333333333333333,
+    "origen": "oficial",
+    "nota": "Mismo número de preguntas, tiempo y penalización que el primer ejercicio oficial."
+   },
+   "estructura": [
+    {
+     "parte": "Primer ejercicio · cuestionario",
+     "preguntas": 150,
+     "minutos": 150,
+     "en_simulacro": true,
+     "cita": "Consistirá en contestar por escrito a un cuestionario de 150 preguntas con cuatro respuestas múltiples, siendo una sola la correcta, teniendo todas ellas el mismo valor",
+     "fuente": "convocatoria"
+    },
+    {
+     "parte": "Segundo ejercicio · desarrollo por escrito de tres temas",
+     "en_simulacro": false,
+     "motivo": "Es un ejercicio de desarrollo por escrito, no tipo test.",
+     "cita": "Consistirá en contestar por escrito a tres temas para lo que se dispondrá de cuatro horas",
+     "fuente": "convocatoria"
+    },
+    {
+     "parte": "Tercer ejercicio · supuesto práctico",
+     "en_simulacro": false,
+     "motivo": "Supuesto práctico de desarrollo, no tipo test.",
+     "cita": "Consistirá en la elaboración durante un tiempo máximo de tres horas, de la respuesta a un supuesto práctico",
+     "fuente": "convocatoria"
+    }
+   ]
+  },
+  "temario": [
+   {
+    "codigo": "1.1",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 1,
+    "titulo": "La Constitución Española de 1978: Características, estructura, principios y valores fundamentales. Derechos fundamentales. Garantías y suspensión. El Tribunal Constitucional. El recurso de amparo. El Defensor del Pueblo.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-1978-31229"
+    ],
+    "asignacion": {
+     "BOE-A-1978-31229": "revisada"
+    }
+   },
+   {
+    "codigo": "1.2",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 2,
+    "titulo": "La Corona. Funciones del Rey en la Constitución. El refrendo. Las Cortes Generales. Las Cámaras. La elaboración de las leyes. Sanción y promulgación de las leyes. El referéndum.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1978-31229"
+    ],
+    "asignacion": {
+     "BOE-A-1978-31229": "revisada"
+    }
+   },
+   {
+    "codigo": "1.3",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 3,
+    "titulo": "El poder judicial. El Consejo General del Poder Judicial. El Tribunal Supremo. El Ministerio Fiscal.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1985-12666"
+    ],
+    "asignacion": {
+     "BOE-A-1985-12666": "revisada"
+    }
+   },
+   {
+    "codigo": "1.4",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 4,
+    "titulo": "El Gobierno: organización y competencias. La Administración General del Estado. Principios de organización y funcionamiento. Órganos Superiores y Directivos. Los Servicios comunes de los Ministerios.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1997-25336",
+     "BOE-A-2015-10566"
+    ],
+    "asignacion": {
+     "BOE-A-1997-25336": "revisada",
+     "BOE-A-2015-10566": "revisada"
+    }
+   },
+   {
+    "codigo": "1.5",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 5,
+    "titulo": "Las Comunidades Autónomas. Los Estatutos de Autonomía. Organización política y administrativa. La potestad legislativa de las Comunidades Autónomas. Órganos territoriales de la Administración del Estado. Los Delegados del Gobierno. Los Subdelegados del Gobierno. Los Directores Insulares. La Administración del Estado en el exterior.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.6",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 6,
+    "titulo": "El Ministerio del Interior: estructura orgánica. La Secretaría General de Instituciones Penitenciarias: organización y competencias. La Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo: organización y competencias.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2024-3793"
+    ],
+    "asignacion": {
+     "BOE-A-2024-3793": "revisada"
+    }
+   },
+   {
+    "codigo": "1.7",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 7,
+    "titulo": "La Unión Europea. El Derecho originario: los tratados constitutivos. El Derecho derivado: rasgos principales de los Reglamentos, Directivas y Decisiones. Procedimiento de transposición de las Directivas Comunitarias al sistema jurídico español.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.8",
+    "bloque": "Primera parte · I. Organización del Estado y Unión Europea",
+    "tema": 8,
+    "titulo": "El Parlamento Europeo. El Consejo Europeo, El Consejo de la Unión Europea. La Comisión Europea. El Tribunal de Justicia de la Unión Europea.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.9",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 9,
+    "titulo": "La regulación supranacional en materia penitenciaria. Cooperación jurídica internacional. La orden europea de detención y entrega. Organismos de vigilancia y control. La Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea. Traslado de personas condenadas. Expulsión administrativa con autorización judicial. Extradición. Derecho de asilo y condición de refugiado.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2014-12029"
+    ],
+    "asignacion": {
+     "BOE-A-2014-12029": "revisada"
+    }
+   },
+   {
+    "codigo": "1.10",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 10,
+    "titulo": "El Derecho Penitenciario: Concepto, contenido y fuentes. La normativa penitenciaria vigente. La relación jurídica penitenciaria: naturaleza y fundamento. Derechos de los internos: Clases y límites. Sistema de protección y régimen de garantías. Deberes de los internos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.11",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 11,
+    "titulo": "Prestaciones de la Administración Penitenciaria. Asistencia sanitaria. Higiene y alimentación. Asistencia religiosa. Acción Social Penitenciaria. Protección de datos de carácter personal relativa a los ficheros penitenciarios.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.12",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 12,
+    "titulo": "Los Establecimientos Penitenciarios. Concepto y tipos. Dependencias y servicios. El Establecimiento Polivalente. El principio celular. Habitabilidad. El ingreso en un Establecimiento Penitenciario: Sus formas. Ingresos de internas con hijos menores. Trámites de ingreso. Supuestos de incomunicación. La separación interior.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.13",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 13,
+    "titulo": "Conducciones y traslados. Competencias. Cumplimentación de las órdenes de autoridades judiciales y gubernativas. Desplazamientos a hospitales no penitenciarios. Medios y formas de la conducción. Tránsitos e incidencias.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.14",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 14,
+    "titulo": "Comunicaciones y visitas. Reglas generales. Comunicaciones orales. Comunicaciones íntimas, familiares y de convivencia. Comunicaciones escritas. Comunicaciones telefónicas. La intervención de comunicaciones orales y escritas. Comunicaciones con Abogados, Procuradores y otras Autoridades y profesionales. Recepción de paquetes y encargos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.15",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 15,
+    "titulo": "Información, quejas y recursos. Plazos de resolución y valor del silencio administrativo. Participación de los internos en las actividades del establecimiento. Participación y colaboración de las Organizaciones no Gubernamentales.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.16",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 16,
+    "titulo": "Régimen penitenciario: concepto, fines y tipos. Limitaciones regimentales y medidas de protección personal. Régimen ordinario. Régimen de preventivos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.17",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 17,
+    "titulo": "Clasificación en grados y régimen de salidas. Elementos y actividades del tratamiento. Procedimientos para la adopción y formalización de las diferentes decisiones de tratamiento. Programas de intervención. El Principio de flexibilidad. La Central Penitenciaria de Observación.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.18",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 18,
+    "titulo": "Régimen abierto. Establecimientos y criterios de destino. Objetivos y principios del régimen abierto. Modalidades de vida y restricciones. Salidas de fin de semana. Régimen cerrado. Aplicación y características. Modalidades de régimen cerrado. Traslado de penados a departamentos de régimen cerrado.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.19",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 19,
+    "titulo": "Formas especiales de ejecución. Centros de Inserción Social. Unidades dependientes. Establecimientos o departamentos mixtos. Departamento para jóvenes. Unidades de madres. Unidades Extrapenitenciarias. Establecimientos o Unidades Psiquiátricas Penitenciarias.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.20",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 20,
+    "titulo": "El Tratamiento Penitenciario: Concepto, fines y principios inspiradores. La separación interior. La clasificación en grados. El principio de individualización científica. La observación del interno: El papel de los funcionarios de servicio interior. Modelos de intervención y los programas de tratamiento.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.21",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 21,
+    "titulo": "Elementos y programas de tratamiento. La formación, la cultura y el deporte como elementos de los diferentes programas de tratamiento. La necesaria colaboración régimen-tratamiento para la ejecución de los programas. El trabajo con grupos: organización. Actividades. El trabajo del educador en los grupos.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.22",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 22,
+    "titulo": "Los permisos de salida: Concepto, naturaleza y clases. Permisos ordinarios y extraordinarios: su compatibilidad. El informe del Equipo Técnico. Suspensión y revocación. Procedimiento de concesión.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.23",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 23,
+    "titulo": "Los beneficios penitenciarios: Concepto, naturaleza y clases. Finalidad. Procedimiento de concesión. El adelantamiento de la libertad condicional. El indulto particular. La redención de penas por el trabajo en el Derecho transitorio. Libertad y excarcelación. Libertad de los detenidos y presos. Libertad de los penados: Distintos supuestos. Certificación y ayuda a la excarcelación.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.24",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 24,
+    "titulo": "Suspensión de la ejecución del resto de la pena de prisión y concesión de la libertad condicional: Concepto, naturaleza, requisitos de concesión y cómputo de plazos. Revocación. El expediente de libertad condicional. Libertades condicionales especiales: en la prisión permanente revisable, en los primarios, para los extranjeros, enfermos y septuagenarios. Control y ayudas al liberado. Revocación.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.25",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 25,
+    "titulo": "El control de la actividad penitenciaria por el Juez de Vigilancia: Normativa vigente. Atribución de competencias. Cuestiones procesales. Los recursos contra sus resoluciones. La Sección de Vigilancia Penitenciaria del Tribunal Central de Instancia.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.26",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 26,
+    "titulo": "El modelo organizativo penitenciario: estructura y régimen jurídico. Órganos colegiados: Composición y funciones. Órganos unipersonales: Director, Subdirectores, Administrador, Jefes de Servicios. Atribuciones.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.27",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 27,
+    "titulo": "Funciones generales atribuidas al personal dependiente de Instituciones Penitenciarias en relación con los diferentes puestos de trabajo en los Establecimientos Penitenciarios y otras unidades dependientes de los mismos. Especial referencia al Cuerpo Especial de Instituciones Penitenciarias.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.28",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 28,
+    "titulo": "La oficina de servicio interior. Redacción de partes disciplinarios, de recuento y otros. Realización de trámites relativos a las unidades de servicios de: Acceso, rastrillo, comunicaciones y visitas, ingresos y salidas, recepción y salida de paquetes y encargos. La oficina de identificación: Obtención y clasificación de los dactilogramas.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.29",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 29,
+    "titulo": "Régimen disciplinario. Faltas. Procedimiento sancionador. Fases. Ejecución y cumplimiento de las sanciones. Medidas cautelares. Suspensión de sanciones. Prescripción y cancelación. Recompensas. Trámites.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1979-23708"
+    ],
+    "asignacion": {
+     "BOE-A-1979-23708": "revisada"
+    }
+   },
+   {
+    "codigo": "1.30",
+    "bloque": "Primera parte · II. Derecho Penitenciario",
+    "tema": 30,
+    "titulo": "El régimen administrativo de los Establecimientos Penitenciarios. Gestión de la seguridad del Centro: Organización y criterios generales. Registros, recuentos, cacheos, control de vehículos, incidentes regimentales, aplicación de medios coercitivos, objetos retenidos. Fichero FIES, tipos, normativa aplicable y jurisprudencia. Control de grupos en prisión. Control de internos con incompatibilidad entre sí.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "1.31",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 31,
+    "titulo": "El Derecho Penal. Concepto, contenido y fuentes. El poder punitivo del Estado. Concepto y límites. El Código Penal Español de 1995 y sus reformas: Estructura y contenido. Los principios informadores del Derecho Penal; en especial, los principios de legalidad, intervención mínima y non bis in ídem. La ley penal en el tiempo y en el espacio. La interpretación en Derecho Penal.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.32",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 32,
+    "titulo": "La teoría jurídica del delito. Sistema causalista y finalista. El concepto jurídico de delito en el Derecho Penal español. Clases de delitos. Sujetos del delito. La acción. Causalidad e imputación objetiva. Los supuestos de ausencia de acción.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.33",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 33,
+    "titulo": "El dolo. Los elementos subjetivos del tipo. La teoría del error en el Derecho Penal. La antijuridicidad y tipo. Estructura, clases y formulación de los tipos. Exclusión de la tipicidad y causas de justificación. Relevancia del consentimiento.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.34",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 34,
+    "titulo": "Culpabilidad y su fundamento. La responsabilidad por el resultado y el principio de culpabilidad. Causas de inimputabilidad. Causas de exculpación. La punibilidad y las causas que la excluyen. Las circunstancias modificativas de la responsabilidad criminal.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.35",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 35,
+    "titulo": "El delito imprudente. El delito de omisión. Formas de ejecución. Autoría y participación criminal. Concurso de leyes y delitos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.36",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 36,
+    "titulo": "Las penas: Concepto y fines. Sus clases y efectos. Las penas privativas de libertad y su desarrollo histórico. Especial referencia a la pena de prisión permanente revisable.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.37",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 37,
+    "titulo": "Acumulación de condenas. El requisito de la conexidad, su problemática. Efectos jurídico-penitenciarios del quebrantamiento de condena.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.38",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 38,
+    "titulo": "Las penas privativas de derechos. De la responsabilidad civil derivada de los delitos. La responsabilidad criminal y sus efectos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.39",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 39,
+    "titulo": "Las medidas de seguridad: Clases y aplicación. Medidas de seguridad competencia de la Administración Penitenciaria. Extinción de la responsabilidad criminal.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.40",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 40,
+    "titulo": "El homicidio y sus formas. Aborto. Las lesiones: Concepto y clases. Delitos vinculados a la violencia de género y doméstica. Delitos relativos a la manipulación genética.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.41",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 41,
+    "titulo": "Delitos contra la libertad: Detenciones ilegales y secuestros. Amenazas. Coacciones. Torturas y otros delitos contra la integridad moral.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.42",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 42,
+    "titulo": "Delitos contra la libertad sexual. De las agresiones sexuales. De las agresiones sexuales a menores de dieciséis años. Acoso sexual. De los delitos de exhibicionismo y provocación sexual. Delitos relativos a la prostitución, explotación sexual y corrupción de menores.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.43",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 43,
+    "titulo": "Omisión del deber de socorro. Delitos contra la intimidad, el derecho a la propia imagen y la inviolabilidad de domicilio. Descubrimiento y revelación de secretos. Allanamiento de morada y de otros lugares protegidos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.44",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 44,
+    "titulo": "Delitos contra el patrimonio y contra el orden socioeconómico (1): Robo con fuerza en las cosas. Robo con violencia o intimidación en las personas. Hurto. Defraudaciones. Estafas. De la administración desleal y otras defraudaciones. Los daños. La receptación y conductas afines.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.45",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 45,
+    "titulo": "Delitos contra el honor: calumnia e injuria. Las falsedades: Falsificación de documentos públicos y oficiales. La usurpación de funciones públicas y el intrusismo.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.46",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 46,
+    "titulo": "Delitos contra la salud pública. Delitos contra la seguridad vial.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.47",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 47,
+    "titulo": "Delitos contra la Administración Pública. La prevaricación. El abandono de destino y la omisión del deber de perseguir determinados delitos. De la desobediencia y denegación de auxilio. De la infidelidad en la custodia de documentos y de la violación de secretos. Del cohecho. Tráfico de influencias. La malversación. Negociaciones y actividades prohibidas a los funcionarios públicos y de los abusos en el ejercicio de su función.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.48",
+    "bloque": "Primera parte · III. Derecho Penal",
+    "tema": 48,
+    "titulo": "Delitos contra la Administración de Justicia. Especial referencia al quebrantamiento de condena. Delitos contra las Instituciones del Estado y la división de poderes. Especial referencia a la usurpación de atribuciones. Delitos relativos al ejercicio de los derechos fundamentales y libertades públicas. De los delitos cometidos por los funcionarios públicos contra las garantías constitucionales en especial los cometidos en el ámbito penitenciario.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-25444"
+    ],
+    "asignacion": {
+     "BOE-A-1995-25444": "revisada"
+    }
+   },
+   {
+    "codigo": "1.49",
+    "bloque": "Primera parte · IV. Derecho Procesal",
+    "tema": 49,
+    "titulo": "La jurisdicción penal. El proceso penal: Concepto, objeto y tipos. Las partes en el proceso penal. Los actos procesales con especial referencia a las medidas cautelares que suponen privación de libertad y a las resoluciones judiciales.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1882-6036"
+    ],
+    "asignacion": {
+     "BOE-A-1882-6036": "revisada"
+    }
+   },
+   {
+    "codigo": "1.50",
+    "bloque": "Primera parte · IV. Derecho Procesal",
+    "tema": 50,
+    "titulo": "El denominado procedimiento ordinario: Principios fundamentales, ámbito de aplicación y fases. El procedimiento abreviado. Procedimiento especial de respeto a los derechos fundamentales. Procedimiento «Habeas Corpus». Procedimientos de los Juzgados de violencia sobre la mujer.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1882-6036"
+    ],
+    "asignacion": {
+     "BOE-A-1882-6036": "revisada"
+    }
+   },
+   {
+    "codigo": "1.51",
+    "bloque": "Primera parte · IV. Derecho Procesal",
+    "tema": 51,
+    "titulo": "Teoría general de los recursos. Los recursos de reforma, apelación, súplica, queja, casación, revisión y amparo. Jurisprudencia constitucional en materia penitenciaria. El Tribunal Europeo de Derechos Humanos.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.1",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 1,
+    "titulo": "La oficina de gestión penitenciaria: Organización. El expediente personal del interno: Estructura y documentos. Archivos y criterios de ordenación. Trámites administrativos. Sentencia y liquidación de condena: cálculos y fechas de cumplimiento. Especial referencia al SIP.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.2",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 2,
+    "titulo": "Organización y procedimiento de gestión de los Departamentos de Trabajo Social de los Establecimientos Penitenciarios. Redes generales y específicas de recursos para atención de casos. Los Servicios de gestión de Penas y Medidas Alternativas. Organización y procedimientos de gestión. Los expedientes administrativos en penas y medidas alternativas.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.3",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 3,
+    "titulo": "La pena de localización permanente. La pena de trabajos en beneficio de la comunidad. Regulación. Procedimientos de gestión. Las formas sustitutivas de la ejecución penal: las suspensiones y sustituciones de condenas de penas privativas de libertad y revocación. Requisitos. Reglas de conducta. Ejecución de los programas impuestos. Régimen del cumplimiento.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.4",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 4,
+    "titulo": "Régimen económico y administrativo de los centros penitenciarios. Principios generales. Régimen patrimonial. Cuentas presupuestarias y extrapresupuestarias en un Centro Penitenciario. La Junta Económico-Administrativa: acuerdos y recursos. Gestión de los servicios de economato y alimentación. Gestión del vestuario, equipo y utensilio de los internos. Objetos de valor. Peculio de los internos.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.5",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 5,
+    "titulo": "La relación laboral especial penitenciaria. Real Decreto 782/2001, de 6 de julio. Las contingencias cubiertas por la Seguridad Social en los casos de penas de trabajos en beneficio de la comunidad. Normativa de referencia. Los distintos tipos de trabajo en el medio penitenciario.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.6",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 6,
+    "titulo": "Especialidades de la gestión de los servicios de alimentación y economato bajo la fórmula de taller productivo. Extinción y suspensión de la relación laboral. La Entidad Pública Estatal de Trabajo Penitenciario y Formación para el Empleo: Gestión de nóminas y seguridad social de los internos trabajadores.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.7",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 7,
+    "titulo": "El itinerario formativo del interno: la Formación Profesional Laboral, las acciones de Inserción Laboral y los programas de Acompañamiento. Especial referencia al Programa EPYCO. Los Planes Anuales de formación.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.8",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 8,
+    "titulo": "Régimen económico-financiero de la Entidad Estatal del Derecho Público Trabajo Penitenciario y Formación para el Empleo (TPFE). Los Presupuestos de Explotación y de Capital de la Entidad (TPFP). Organización de la Tesorería de la Entidad. La Contabilidad de la Entidad: Principios generales. Las cuentas anuales de la Entidad. Referencia a las Normas Internas de contratación.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.9",
+    "bloque": "Segunda parte · I. Gestión Penitenciaria",
+    "tema": 9,
+    "titulo": "La vigilancia electrónica: Cámaras CCTV y Video-sensores. El efecto Doppler en la vigilancia electrónica. Barreras microondas y de cortina de infrarrojos. Pasivo Infra Rojo (PIR) de una o varias tecnologías. Detectores de cable: de tensión, microfónico, fibra óptica. Sensores bajo el suelo. Sistemas contra incendios. Detectores iónicos, ópticos, térmicos, termovelocimétricos. Los rociadores (sprinkler) de líquido y de gas. Las Bocas de Incendio Equipadas (BIE). Tipos de extintores. Operaciones de revisión, mantenimiento y documentación.",
+    "tipo": "no_legislativo",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.10",
+    "bloque": "Segunda parte · II. Políticas Públicas",
+    "tema": 10,
+    "titulo": "Políticas sociales de igualdad de género y no discriminación. Políticas contra la violencia de género. Políticas de integración de las personas con discapacidad. Normativa vigente. Régimen jurídico de la Dependencia. La Administración electrónica según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2015-10565"
+    ],
+    "asignacion": {
+     "BOE-A-2015-10565": "revisada"
+    }
+   },
+   {
+    "codigo": "2.11",
+    "bloque": "Segunda parte · II. Políticas Públicas",
+    "tema": 11,
+    "titulo": "La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. El Consejo de Transparencia y Buen Gobierno: funciones. La Oficina de Transparencia y Acceso a la Información. El Portal de Transparencia. Las Unidades de Información y Transparencia (UIT).",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2013-12887"
+    ],
+    "asignacion": {
+     "BOE-A-2013-12887": "revisada"
+    }
+   },
+   {
+    "codigo": "2.12",
+    "bloque": "Segunda parte · II. Políticas Públicas",
+    "tema": 12,
+    "titulo": "La protección de datos personales. Régimen jurídico. La Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. La figura del Delegado de Protección de Datos en las Administraciones Públicas. La Agencia Española de Protección de Datos.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2018-16673"
+    ],
+    "asignacion": {
+     "BOE-A-2018-16673": "revisada"
+    }
+   },
+   {
+    "codigo": "2.13",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 13,
+    "titulo": "Régimen jurídico del personal al servicio de las Administraciones Públicas. El Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público. Clases de personal al servicio de la Administración Pública.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2015-11719"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11719": "revisada"
+    }
+   },
+   {
+    "codigo": "2.14",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 14,
+    "titulo": "Derechos y deberes de los empleados públicos. Código de conducta. Incompatibilidades: Ideas generales. El personal de Instituciones Penitenciarias: los diferentes cuerpos de funcionarios.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2015-11719"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11719": "revisada"
+    }
+   },
+   {
+    "codigo": "2.15",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 15,
+    "titulo": "El acceso al empleo público: principios rectores y requisitos generales. La Oferta de Empleo Público como instrumento de planificación de los recursos humanos. Procesos selectivos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2015-11719"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11719": "revisada"
+    }
+   },
+   {
+    "codigo": "2.16",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 16,
+    "titulo": "La adquisición y pérdida de la condición de funcionario público. La provisión de puestos de trabajo y la movilidad regulada en el Real Decreto Legislativo 5/2015, de 30 de octubre. Procedimientos de concurso y libre designación. Otras formas de provisión.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2015-11719"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11719": "revisada"
+    }
+   },
+   {
+    "codigo": "2.17",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 17,
+    "titulo": "Situaciones administrativas de los funcionarios. Servicio activo, servicios especiales, servicio en otras Administraciones Públicas. Excedencias. Suspensión de funciones.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2015-11719"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11719": "revisada"
+    }
+   },
+   {
+    "codigo": "2.18",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 18,
+    "titulo": "Retribuciones de los funcionarios públicos. Nóminas: Estructuras y normas de confección. Altas y bajas, su justificación. Ingresos en formalización. Devengo y liquidación de derechos económicos. Especial referencia a la evaluación del desempeño. Indemnizaciones por razón del servicio.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.19",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 19,
+    "titulo": "Régimen disciplinario. Faltas y sanciones. Procedimiento sancionador. Responsabilidad civil, penal y administrativa de los funcionarios públicos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2015-11719"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11719": "revisada"
+    }
+   },
+   {
+    "codigo": "2.20",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 20,
+    "titulo": "La Seguridad Social. Evolución. Caracteres generales del sistema español. El régimen general y los regímenes especiales. El Régimen de Seguridad Social de los funcionarios públicos. Clases Pasivas. Mutualismo Administrativo.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2015-11724"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11724": "revisada"
+    }
+   },
+   {
+    "codigo": "2.21",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 21,
+    "titulo": "El personal laboral de las Administraciones Públicas: Régimen jurídico. El IV Convenio Único de Personal Laboral de la Administración General del Estado: estructura y contenido.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "2.22",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 22,
+    "titulo": "La libertad sindical. Derecho a la negociación colectiva, representación y participación institucional en el TREBEP. El derecho de reunión. El derecho de huelga y su ejercicio en el ámbito de las Administraciones Públicas. Servicios Públicos esenciales. Los conflictos colectivos y su negociación.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2015-11719"
+    ],
+    "asignacion": {
+     "BOE-A-2015-11719": "revisada"
+    }
+   },
+   {
+    "codigo": "2.23",
+    "bloque": "Segunda parte · III. Administración de Recursos Humanos",
+    "tema": 23,
+    "titulo": "Conceptos básicos sobre seguridad y salud en el trabajo: trabajo y salud. Daños derivados del trabajo: accidente laboral y enfermedad profesional. Marco normativo básico en materia de prevención de riesgos laborales: derechos y deberes. Riesgos generales: la carga de trabajo, la fatiga y la insatisfacción laboral. Planes de emergencia y evacuación. Control de la salud de los trabajadores.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1995-24292"
+    ],
+    "asignacion": {
+     "BOE-A-1995-24292": "revisada"
+    }
+   },
+   {
+    "codigo": "3.1",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 1,
+    "titulo": "Las fuentes del Derecho Administrativo. Concepto. Clases de fuentes. La jerarquía de las fuentes. La Ley. Tipos de leyes. Reserva de ley. Disposiciones del Gobierno con fuerza de ley: Decreto-ley y Decreto-legislativo.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "3.2",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 2,
+    "titulo": "El reglamento: Concepto y justificación. Clases y límites. Los principios generales del derecho. Los Tratados Internacionales.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "3.3",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 3,
+    "titulo": "El acto administrativo: Concepto, elementos y clasificación. Eficacia y validez de los actos administrativos. Motivación y notificación. Los derechos de los ciudadanos en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo común de las Administraciones Públicas.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2015-10565"
+    ],
+    "asignacion": {
+     "BOE-A-2015-10565": "revisada"
+    }
+   },
+   {
+    "codigo": "3.4",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 4,
+    "titulo": "El procedimiento administrativo: concepto, naturaleza y caracterización. Procedimiento Administrativo común y su alcance. Iniciación, ordenación, instrucción y finalización. La obligación de resolver. El silencio administrativo.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2015-10565"
+    ],
+    "asignacion": {
+     "BOE-A-2015-10565": "revisada"
+    }
+   },
+   {
+    "codigo": "3.5",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 5,
+    "titulo": "La revisión de los actos en vía administrativa. Revisión, anulación y revocación. Los recursos administrativos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2015-10565"
+    ],
+    "asignacion": {
+     "BOE-A-2015-10565": "revisada"
+    }
+   },
+   {
+    "codigo": "3.6",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 6,
+    "titulo": "La responsabilidad patrimonial de las Administraciones Públicas a tenor de lo dispuesto en la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas y de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2015-10565",
+     "BOE-A-2015-10566"
+    ],
+    "asignacion": {
+     "BOE-A-2015-10565": "revisada",
+     "BOE-A-2015-10566": "revisada"
+    }
+   },
+   {
+    "codigo": "3.7",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 7,
+    "titulo": "Ley de Contratos del Sector Público: Objeto y ámbito de aplicación. Contratos del Sector Público: Delimitación de los tipos contractuales y umbrales. Disposiciones Generales sobre la contratación del sector público.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2017-12902"
+    ],
+    "asignacion": {
+     "BOE-A-2017-12902": "revisada"
+    }
+   },
+   {
+    "codigo": "3.8",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 8,
+    "titulo": "Partes en el contrato administrativo. Objeto, presupuesto base de licitación, valor estimado, precio del contrato y su revisión. Garantías exigibles en los contratos celebrados con las Administraciones Publicas.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2017-12902"
+    ],
+    "asignacion": {
+     "BOE-A-2017-12902": "revisada"
+    }
+   },
+   {
+    "codigo": "3.9",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 9,
+    "titulo": "Preparación de los contratos de las Administraciones Públicas. Adjudicación de los contratos de las Administraciones Públicas con especial referencia al procedimiento abierto, procedimiento restringido y procedimientos con negociación.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2017-12902"
+    ],
+    "asignacion": {
+     "BOE-A-2017-12902": "revisada"
+    }
+   },
+   {
+    "codigo": "3.10",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 10,
+    "titulo": "Efectos, cumplimiento y extinción de los contratos administrativos. Distintos tipos de contratos de las Administraciones Publicas en especial: Contratos de obras, contratos de servicios, contratos de concesión de servicios y contratos de suministros.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2017-12902"
+    ],
+    "asignacion": {
+     "BOE-A-2017-12902": "revisada"
+    }
+   },
+   {
+    "codigo": "3.11",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 11,
+    "titulo": "Procedimientos y formas de la actividad administrativa. La actividad de limitación, arbitral, de servicio público y de fomento. Formas de gestión de los servicios públicos. Ayudas y subvenciones públicas.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2003-20977"
+    ],
+    "asignacion": {
+     "BOE-A-2003-20977": "revisada"
+    }
+   },
+   {
+    "codigo": "3.12",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 12,
+    "titulo": "El régimen patrimonial de las Administraciones Públicas. El dominio público, características y prerrogativas. La expropiación forzosa: Concepto, naturaleza y elementos. Procedimiento general de expropiación. Garantías jurisdiccionales. Idea general de los procedimientos especiales.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2003-20254",
+     "BOE-A-1954-15431"
+    ],
+    "asignacion": {
+     "BOE-A-2003-20254": "revisada",
+     "BOE-A-1954-15431": "revisada"
+    }
+   },
+   {
+    "codigo": "3.13",
+    "bloque": "Tercera parte · I. Derecho Administrativo",
+    "tema": 13,
+    "titulo": "La jurisdicción contencioso-administrativa. Extensión. Órganos y competencias. El recurso contencioso-administrativo: Las partes, capacidad, legitimación y postulación. Actos impugnables. Procedimiento ordinario y abreviado. Las medidas cautelares.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-1998-16718"
+    ],
+    "asignacion": {
+     "BOE-A-1998-16718": "revisada"
+    }
+   },
+   {
+    "codigo": "3.14",
+    "bloque": "Tercera parte · II. Gestión Financiera",
+    "tema": 14,
+    "titulo": "El presupuesto. Concepto y clases. La Ley General Presupuestaria: principios generales y estructura. Las leyes de estabilidad presupuestaria. Las leyes de Presupuestos Generales del Estado. Contenido.",
+    "tipo": "legislativo",
+    "normas": [
+     "BOE-A-2003-21614"
+    ],
+    "asignacion": {
+     "BOE-A-2003-21614": "revisada"
+    }
+   },
+   {
+    "codigo": "3.15",
+    "bloque": "Tercera parte · II. Gestión Financiera",
+    "tema": 15,
+    "titulo": "El presupuesto del Estado. Principios de programación y gestión presupuestaria. Contenido, elaboración y estructura. Desglose de aplicaciones presupuestarias. Gastos plurianuales y tramitación anticipada. La prórroga presupuestaria.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2003-21614"
+    ],
+    "asignacion": {
+     "BOE-A-2003-21614": "revisada"
+    }
+   },
+   {
+    "codigo": "3.16",
+    "bloque": "Tercera parte · II. Gestión Financiera",
+    "tema": 16,
+    "titulo": "Modificaciones presupuestarias. Modificaciones de los créditos iniciales. Transferencias de crédito. Créditos extraordinarios. Suplementos de créditos. Ampliaciones de créditos. Incorporaciones de créditos. Generaciones de créditos.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2003-21614"
+    ],
+    "asignacion": {
+     "BOE-A-2003-21614": "revisada"
+    }
+   },
+   {
+    "codigo": "3.17",
+    "bloque": "Tercera parte · II. Gestión Financiera",
+    "tema": 17,
+    "titulo": "Procedimiento administrativo de ejecución del presupuesto del gasto. Ordenación del gasto y ordenación del pago. Órganos competentes. Fases del procedimiento y su relación con la actividad administrativa. Especial referencia a la contratación administrativa y la gestión de subvenciones. Documentos contables que intervienen en la ejecución de los gastos y de los pagos. El Tesoro Público. Gestión de la Tesorería del Estado.",
+    "tipo": "legislativo_generico",
+    "normas": [
+     "BOE-A-2003-21614"
+    ],
+    "asignacion": {
+     "BOE-A-2003-21614": "revisada"
+    }
+   },
+   {
+    "codigo": "3.18",
+    "bloque": "Tercera parte · II. Gestión Financiera",
+    "tema": 18,
+    "titulo": "Control del gasto público en España. La Intervención General de la Administración del Estado. Función interventora, control financiero permanente y auditoria público. El Tribunal de Cuentas.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "3.19",
+    "bloque": "Tercera parte · II. Gestión Financiera",
+    "tema": 19,
+    "titulo": "Gastos para la compra de bienes y servicios. Gastos de inversión. Gastos de transferencias: Corrientes y de capital. Anticipos de caja fija. Pagos «a justificar». Justificación de libramientos.",
+    "tipo": "legislativo_generico",
+    "normas": [],
+    "asignacion": {}
+   },
+   {
+    "codigo": "3.20",
+    "bloque": "Tercera parte · II. Gestión Financiera",
+    "tema": 20,
+    "titulo": "Contabilidad pública. Concepto. El Plan General de Contabilidad Pública: fines, objetivos, ámbito de aplicación y características. La Cuenta General del Estado.",
+    "tipo": "no_legislativo",
+    "normas": [],
+    "asignacion": {}
+   }
+  ],
+  "notas": "La numeración de temas se reinicia en la segunda y en la tercera parte del programa, como en el anexo I.",
+  "vigilancia": {
+   "secciones": [
+    "2A",
+    "2B"
+   ],
+   "grupos": [
+    [
+     "Cuerpo Especial de Instituciones Penitenciarias"
+    ]
+   ],
+   "nota": "Se guarda una publicación del BOE si su título contiene todos los términos de alguno de los grupos. Es de «tu convocatoria» si es la propia convocatoria o su título cita convocatoria_ref; si no, es del mismo cuerpo (otros procesos).",
+   "convocatoria_ref": [
+    "Resolución de 16 de diciembre de 2026"
+   ]
+  },
+  "estado_nota": "Convocatoria publicada en el BOE de 18 de diciembre de 2026; plazo de solicitudes de 20 días hábiles.",
+  "pendientes": [
+   {
+    "campo": "temas_sin_norma_en_base",
+    "motivo": "Varios temas no tienen norma incorporada en TestLey (Reglamento Penitenciario, Real Decreto 782/2001, Tratados de la UE, normativa de contabilidad pública) o son de contenido técnico."
+   },
+   {
+    "campo": "fechas_examen",
+    "motivo": "El lugar, la fecha y la hora del primer ejercicio se publicarán con la lista provisional de admitidos."
+   }
+  ],
+  "temario_tipo": "oficial_publicado",
+  "verificacion": "parcial",
+  "categoria_nombre": "Instituciones Penitenciarias",
+  "convocatoria": {
+   "referencia": "Resolución de 16 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Especial de Instituciones Penitenciarias (BOE-A-2026-26508)",
+   "fecha_publicacion": "2026-12-18",
+   "url_oficial": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26508",
+   "estado": "activa",
+   "anexo": "ANEXO I",
+   "plazas": 126,
+   "turno": "libre"
+  },
+  "fuente_temario": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26508",
+  "verificado": "2026-12-21",
+  "cobertura": {
+   "temas_total": 94,
+   "temas_legislativos": 92,
+   "temas_no_legislativos": 2,
+   "pct_legislativo_cubierto": 69.6
+  }
+ },
+ {
   "id": "iipp-tecnicos-juristas",
   "nombre": "Cuerpo Superior de Técnicos de Instituciones Penitenciarias · Especialidad de Juristas",
   "categoria": "prisiones",

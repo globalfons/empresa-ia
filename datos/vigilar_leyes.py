@@ -78,7 +78,9 @@ def revisar(slug, boe_id, meta, fetch=http, hoy=None):
     for q in qs:
         if q["art"] not in afectados or q.get("verification_status") in ("DEPRECATED", "OUTDATED"): continue
         if norm(q["cita"]) in limpio(por_n[q["art"]]["texto"]):
-            q.update(verification_status="REVIEW_REQUIRED", motivo="el artículo cambió; la cita sigue en el texto vigente", estado_desde=hoy); nrev += 1
+            # Las de la fábrica vuelven al juez (como en fabrica/auditoria_calidad.py); el resto queda en revisión humana. Ninguna se sirve.
+            estado = "REVIEW_REQUIRED_REEVALUATION" if str(q.get("generador", "")).startswith("fabrica") else "REVIEW_REQUIRED"
+            q.update(verification_status=estado, motivo="el artículo cambió; la cita sigue en el texto vigente", estado_desde=hoy); nrev += 1
         else:
             q.update(verification_status="OUTDATED", motivo="el artículo cambió y la cita ya no está en el texto vigente", estado_desde=hoy); nout += 1
     json.dump(qs, open(fq, "w"), ensure_ascii=False, indent=1)

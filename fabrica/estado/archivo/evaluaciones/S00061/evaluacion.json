@@ -1,0 +1,882 @@
+{
+ "evaluacion": "S00061",
+ "creada_el": "2026-12-21T07:50:49",
+ "judge_policy_version": "juez-sesion-v4",
+ "policy_hash": "8c697f2934a473ea265a952f207942fe7ad4852754395c8f8db52ae75311e8bc",
+ "judge_model": "claude-sonnet (subagente de la sesión, solo lectura de su tanda)",
+ "session_id": "cse_01Auekbypq3YC2P76P1vg9Ss",
+ "preguntas": 41,
+ "tandas": [
+  {
+   "tanda": "01",
+   "ids": [
+    "0.0",
+    "0.1",
+    "0.2",
+    "1.0",
+    "2.0",
+    "2.1",
+    "2.2",
+    "3.0",
+    "3.1",
+    "3.2"
+   ],
+   "prompt_sha256": "ffd237c2b43898810aedbca7e67d4dc5aafc7bbc8777a905b3d650a2a150e934",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "0.0": "310293274c5638a75bc3ca96fb73f68f529253700e58a3e7eee226b28546cfb8",
+    "0.1": "bb93b4a8843f3e26c93f8f488209e9ac6954e9fee662db2c9da3bf193a858744",
+    "0.2": "a89d17d155047c0cdfde8c4c0edbf1c1fc3a78346ecf73a570637d47e81713a2",
+    "1.0": "d51668ed49480bc06eca7864edf9f6486e9393c4f73c207b9698109b9811ad53",
+    "2.0": "3c021df8bee47824033df2e459f7c491f5160dd3d7b048aded1ad9ff559bac8f",
+    "2.1": "20fb026b65bbee0b197c9d8c8ffd8442abfa6a9e37ae6f6f7a759e4fcfd383e4",
+    "2.2": "cfbd9b1f5c26c56b2b22af0a5f139bb0822ecd8048e91f44cdfc7faa7dcaceb0",
+    "3.0": "94a50015365d83f9cd2cea29f653501bc68e7d019e0ecbd1539418d0dff39fe7",
+    "3.1": "3df1bb8325d1b061919224e6e8bb98b4b6598068aa46e38f939d862b4551d623",
+    "3.2": "9664f5c475ec697375328a599e03d282c4229ac1c9e591708d639d0b1c5dacfd"
+   },
+   "veredictos": [
+    {
+     "question_id": "0.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 122.1 dice que los pliegos se aprueban previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación. La opción A lo recoge y la cita contiene todo lo necesario. Las opciones B, C y D (después de adjudicar, en la formalización, tras recibir ofertas) contradicen el texto. La salvedad 'o de no existir esta, antes de su adjudicación' no convierte en correcta ninguna otra opción. La pregunta es clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 122.1 permite modificar el pliego solo por error material, de hecho o aritmético, y en otro caso hay retroacción. La cita incluye ambos elementos. Las demás opciones (cambio de criterio, petición de un licitador, variación del presupuesto inferior al 10 %) no figuran en el texto como causas válidas. Aviso: el hecho que comprueba coincide en gran parte con el de 0.2, que no figura en 'parecidas', por lo que no se marca duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Un cambio de criterio sobre la solvencia no es error material, de hecho o aritmético, así que según el art. 122.1 la modificación conlleva la retroacción de actuaciones. La cita contiene ambos elementos. Las demás opciones (nulidad del contrato, suspensión por un mes, ninguna consecuencia si se publica) no están en el texto. Comprueba el mismo hecho que 0.1, pero no hay id en 'parecidas', así que no se marca duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 123 exige informe previo de la Junta Consultiva de Contratación Pública del Estado para que el Consejo de Ministros establezca los pliegos de prescripciones técnicas generales, y la cita lo recoge completo. Consejo de Estado, Abogacía General del Estado e Intervención General no aparecen en el texto. Es una pregunta sobre un órgano concreto y por tanto útil, no una mera reformulación trivial.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 53.1.e) reconoce el derecho a formular alegaciones y aportar documentos en cualquier fase del procedimiento anterior al trámite de audiencia. La cita contiene el límite temporal exacto. Las demás opciones (hasta la resolución, diez días desde el inicio, hasta la propuesta de resolución) son incompatibles con el texto. La pregunta es clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 53.1.c) establece que, si excepcionalmente hay que presentar un documento original, se tiene derecho a una copia autenticada. La cita lo recoge íntegro. Las demás opciones (devolución en cinco días, indemnización, sustitución por copia simple) no figuran en el texto. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 53.1.b) reconoce el derecho a identificar a las autoridades y al personal bajo cuya responsabilidad se tramitan los procedimientos. La cita contiene el derecho completo. Elegirlos, sustituirlos o recusarlos sin causa no se reconocen en el texto. Las opciones son claras y no se delatan por su redacción.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 48.3 CP dice que la prohibición de comunicarse impide establecer contacto escrito, verbal o visual por cualquier medio, y la cita lo contiene. Las demás opciones corresponden a otras prohibiciones: aproximarse (art. 48.2) y residir o acudir (art. 48.1), por lo que no son correctas para esta pregunta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 48.2 CP dice que, con la prohibición de aproximarse, queda en suspenso el régimen de visitas, comunicación y estancia respecto de los hijos hasta el total cumplimiento de la pena. La cita lo recoge completo. Mantenerse, extinguirse o reducirse a la mitad no figuran en el texto. La pregunta es clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 48.4 CP atribuye al juez o tribunal la facultad de acordar el control de estas medidas por medios electrónicos, y la cita lo contiene. La Administración penitenciaria, el Ministerio Fiscal y las Fuerzas y Cuerpos de Seguridad no tienen esa facultad en el texto. La pregunta es clara y la respuesta es única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "01",
+    "transcripcion": "agent-a7ebc534062e63486.jsonl",
+    "respuesta_sha256": "96b84dc8d2ffae87b9828fb90cb2bc8e3be75e32f6e2ea14f6c301d77a48e807"
+   },
+   "registrada_el": "2026-12-21T07:51:57",
+   "intentos": [
+    {
+     "t": "2026-12-21T07:51:57",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "01",
+      "transcripcion": "agent-a7ebc534062e63486.jsonl",
+      "respuesta_sha256": "96b84dc8d2ffae87b9828fb90cb2bc8e3be75e32f6e2ea14f6c301d77a48e807"
+     },
+     "respuesta": "[\n{\"question_id\":\"0.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 122.1 dice que los pliegos se aprueban previamente a la autorización del gasto o conjuntamente con ella, y siempre antes de la licitación. La opción A lo recoge y la cita contiene todo lo necesario. Las opciones B, C y D (después de adjudicar, en la formalización, tras recibir ofertas) contradicen el texto. La salvedad 'o de no existir esta, antes de su adjudicación' no convierte en correcta ninguna otra opción. La pregunta es clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 122.1 permite modificar el pliego solo por error material, de hecho o aritmético, y en otro caso hay retroacción. La cita incluye ambos elementos. Las demás opciones (cambio de criterio, petición de un licitador, variación del presupuesto inferior al 10 %) no figuran en el texto como causas válidas. Aviso: el hecho que comprueba coincide en gran parte con el de 0.2, que no figura en 'parecidas', por lo que no se marca duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.2\",\"verdict\":\"VALID\",\"reason\":\"Un cambio de criterio sobre la solvencia no es error material, de hecho o aritmético, así que según el art. 122.1 la modificación conlleva la retroacción de actuaciones. La cita contiene ambos elementos. Las demás opciones (nulidad del contrato, suspensión por un mes, ninguna consecuencia si se publica) no están en el texto. Comprueba el mismo hecho que 0.1, pero no hay id en 'parecidas', así que no se marca duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 123 exige informe previo de la Junta Consultiva de Contratación Pública del Estado para que el Consejo de Ministros establezca los pliegos de prescripciones técnicas generales, y la cita lo recoge completo. Consejo de Estado, Abogacía General del Estado e Intervención General no aparecen en el texto. Es una pregunta sobre un órgano concreto y por tanto útil, no una mera reformulación trivial.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 53.1.e) reconoce el derecho a formular alegaciones y aportar documentos en cualquier fase del procedimiento anterior al trámite de audiencia. La cita contiene el límite temporal exacto. Las demás opciones (hasta la resolución, diez días desde el inicio, hasta la propuesta de resolución) son incompatibles con el texto. La pregunta es clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 53.1.c) establece que, si excepcionalmente hay que presentar un documento original, se tiene derecho a una copia autenticada. La cita lo recoge íntegro. Las demás opciones (devolución en cinco días, indemnización, sustitución por copia simple) no figuran en el texto. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 53.1.b) reconoce el derecho a identificar a las autoridades y al personal bajo cuya responsabilidad se tramitan los procedimientos. La cita contiene el derecho completo. Elegirlos, sustituirlos o recusarlos sin causa no se reconocen en el texto. Las opciones son claras y no se delatan por su redacción.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 48.3 CP dice que la prohibición de comunicarse impide establecer contacto escrito, verbal o visual por cualquier medio, y la cita lo contiene. Las demás opciones corresponden a otras prohibiciones: aproximarse (art. 48.2) y residir o acudir (art. 48.1), por lo que no son correctas para esta pregunta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 48.2 CP dice que, con la prohibición de aproximarse, queda en suspenso el régimen de visitas, comunicación y estancia respecto de los hijos hasta el total cumplimiento de la pena. La cita lo recoge completo. Mantenerse, extinguirse o reducirse a la mitad no figuran en el texto. La pregunta es clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 48.4 CP atribuye al juez o tribunal la facultad de acordar el control de estas medidas por medios electrónicos, y la cita lo contiene. La Administración penitenciaria, el Ministerio Fiscal y las Fuerzas y Cuerpos de Seguridad no tienen esa facultad en el texto. La pregunta es clara y la respuesta es única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "02",
+   "ids": [
+    "4.0",
+    "4.1",
+    "5.0",
+    "5.1",
+    "5.2",
+    "6.0",
+    "6.1",
+    "7.0",
+    "8.0",
+    "8.1"
+   ],
+   "prompt_sha256": "06d169263afbfa341a931bfdac175deb24449da53a610b2d19d0810dce61d870",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "4.0": "ec3d3eec16291021db6f6062a0260cf782b7394fc51687d6ef9cb4875461062d",
+    "4.1": "94ecbb077869c4e53828b4d03200ed39d0739f24529359c97a0a25a8db9bfea8",
+    "5.0": "001087986661585c6925d2d84d11ebbcce9bbd119835ad3c5153c7a3941e30db",
+    "5.1": "336d62f9cc17fb841ef2ceed97b09df19c18ddb0cc41907ff609d8030c82b634",
+    "5.2": "9056761f31ab3e48c96004b76409ded0ccb2d3ce733dff914d08072e6a058554",
+    "6.0": "f26c24a8e7f60b6380e284e94326b29fb5dd96c49238bda70671e4810266bba5",
+    "6.1": "20e5d2957c625cb1c791e1535848a74fcea4f9cccea20a5b11ccc80d18e5cd91",
+    "7.0": "29a2f77acb4ad74f5cf2828cae88445999d31b6f94cbda16599835fc84c0ccb2",
+    "8.0": "a9b1107269cc27ae47f64dc00a2fc85d5b6a4724c2c8b90dac4fbd3d8118a7ac",
+    "8.1": "443822c4500c9e37d80a5158486b5ff107f968aaf0fdefc4143c6ef5f7392657"
+   },
+   "veredictos": [
+    {
+     "question_id": "4.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 3.1.e).2.º dice literalmente 'más de un 50 por ciento' del patrimonio aportado o cedido con carácter permanente por el sector público. La cita contiene el porcentaje y el requisito de permanencia. Los distractores (25, 75, 33) no aparecen en el texto. La pregunta es clara y es material útil de examen, por ser un porcentaje concreto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "La letra f) del art. 3.1 incluye expresamente a las Mutuas colaboradoras con la Seguridad Social, y la cita la reproduce. Las comunidades de propietarios y las cooperativas de viviendas no figuran en la lista. Las sociedades mercantiles solo entran si el sector público participa en más del 50 por 100 (letra h), y la opción dice 'de capital privado', así que no es correcta. La respuesta es única y la pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 33.1 permite denegar la ejecución cuando el imputado no haya comparecido en el juicio, y la cita lo recoge. La opción coincide con la regla general; las excepciones ('a menos que...') no hacen incorrecta la respuesta. Ninguno de los distractores (pena inferior a un año, nacionalidad española, falta de traducción) figura como causa de denegación en el texto. La pregunta es clara y no regala la respuesta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.1",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "Es una pregunta en negativo. Según el texto, la opción 'designó abogado y fue efectivamente defendido' es la circunstancia b) que impide denegar, así que está respaldada y es única. Sin embargo, la cita solo incluye las circunstancias a) y b), no la c). La opción 'no se le informó de su derecho a un nuevo juicio' remite a la circunstancia c), que la cita no contiene, y por eso no se puede comprobar solo con la cita que esa opción sí permite denegar. En preguntas negativas la cita debe contener los elementos que muestren que las demás opciones aparecen en el texto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": false,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 33.2 excluye de la causa de denegación por incomparecencia, entre otras, a la orden europea de investigación, y la cita completa del apartado 2 lo recoge. Las sentencias condenatorias firmes, el decomiso y la libertad vigilada no figuran en las exclusiones. La libertad vigilada no es una medida alternativa a la prisión provisional según el texto. La respuesta es única y la pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 7.3 exige real decreto acordado en Consejo de Ministros, con previa audiencia del Consejo de Estado en pleno, para transigir sobre los derechos de la Hacienda Pública estatal. 'Oído' equivale a 'previa audiencia'. La cita contiene todos los elementos (real decreto, Consejo de Ministros, Consejo de Estado en pleno). Los distractores (orden ministerial, Delegado de Economía y Hacienda, IGAE) no figuran en el texto. No se repite en las parecidas, porque la parecida con el mismo enunciado es esta misma pregunta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 7.2 dice que no se concederán condonaciones sino 'en los casos y formas que determinen las leyes', y la cita lo recoge. Los distractores (resolución del Ministro, insolvencia temporal, acuerdo del Consejo de Ministros) no tienen apoyo en el texto. La parecida de la LGP art. 7 trata de la transacción (apartado 3), que es un hecho distinto, así que no es duplicada. La respuesta es única y la pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 54.2 considera ampliables los créditos de los Presupuestos de la Seguridad Social 'en la cuantía resultante de las obligaciones que se reconozcan y liquiden'. La cita contiene esa fórmula y el opening del apartado. Las demás opciones (10 por ciento, autorización del Consejo de Ministros, remanente) no son la cuantía que fija el texto. Las otras opciones sobre el remanente aparecen solo como forma de financiación (apartado 3), no como cuantía. La pregunta es clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 23.2 supedita la eficacia de la concesión del aplazamiento al ingreso de las cuotas no aplazables en el plazo máximo de un mes desde su notificación. La cita reproduce la regla completa, con las cuotas no aplazables y el plazo. Los plazos de quince días, dos meses y diez días no figuran en el texto. La pregunta es clara y útil por tratarse de un plazo concreto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 23.2 excluye del aplazamiento las cuotas de aportación de los trabajadores y las de accidente de trabajo y enfermedad profesional. La opción correcta combina ambos elementos y la cita los contiene. Los distractores (desempleo y formación profesional, contingencias comunes de la empresa y recargos, autónomos y Régimen del Mar) no figuran como exclusión. De hecho el apartado 3 incluye los recargos en el aplazamiento. La pregunta es clara y la respuesta es única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "02",
+    "transcripcion": "agent-a7015de69c446c316.jsonl",
+    "respuesta_sha256": "c473af13fe3d288bc7498e859569e2e0d19214735dbb972c776ad1578db1245c"
+   },
+   "registrada_el": "2026-12-21T07:51:57",
+   "intentos": [
+    {
+     "t": "2026-12-21T07:51:57",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "02",
+      "transcripcion": "agent-a7015de69c446c316.jsonl",
+      "respuesta_sha256": "c473af13fe3d288bc7498e859569e2e0d19214735dbb972c776ad1578db1245c"
+     },
+     "respuesta": "[\n{\"question_id\":\"4.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 3.1.e).2.º dice literalmente 'más de un 50 por ciento' del patrimonio aportado o cedido con carácter permanente por el sector público. La cita contiene el porcentaje y el requisito de permanencia. Los distractores (25, 75, 33) no aparecen en el texto. La pregunta es clara y es material útil de examen, por ser un porcentaje concreto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.1\",\"verdict\":\"VALID\",\"reason\":\"La letra f) del art. 3.1 incluye expresamente a las Mutuas colaboradoras con la Seguridad Social, y la cita la reproduce. Las comunidades de propietarios y las cooperativas de viviendas no figuran en la lista. Las sociedades mercantiles solo entran si el sector público participa en más del 50 por 100 (letra h), y la opción dice 'de capital privado', así que no es correcta. La respuesta es única y la pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 33.1 permite denegar la ejecución cuando el imputado no haya comparecido en el juicio, y la cita lo recoge. La opción coincide con la regla general; las excepciones ('a menos que...') no hacen incorrecta la respuesta. Ninguno de los distractores (pena inferior a un año, nacionalidad española, falta de traducción) figura como causa de denegación en el texto. La pregunta es clara y no regala la respuesta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.1\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"Es una pregunta en negativo. Según el texto, la opción 'designó abogado y fue efectivamente defendido' es la circunstancia b) que impide denegar, así que está respaldada y es única. Sin embargo, la cita solo incluye las circunstancias a) y b), no la c). La opción 'no se le informó de su derecho a un nuevo juicio' remite a la circunstancia c), que la cita no contiene, y por eso no se puede comprobar solo con la cita que esa opción sí permite denegar. En preguntas negativas la cita debe contener los elementos que muestren que las demás opciones aparecen en el texto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":false,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 33.2 excluye de la causa de denegación por incomparecencia, entre otras, a la orden europea de investigación, y la cita completa del apartado 2 lo recoge. Las sentencias condenatorias firmes, el decomiso y la libertad vigilada no figuran en las exclusiones. La libertad vigilada no es una medida alternativa a la prisión provisional según el texto. La respuesta es única y la pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 7.3 exige real decreto acordado en Consejo de Ministros, con previa audiencia del Consejo de Estado en pleno, para transigir sobre los derechos de la Hacienda Pública estatal. 'Oído' equivale a 'previa audiencia'. La cita contiene todos los elementos (real decreto, Consejo de Ministros, Consejo de Estado en pleno). Los distractores (orden ministerial, Delegado de Economía y Hacienda, IGAE) no figuran en el texto. No se repite en las parecidas, porque la parecida con el mismo enunciado es esta misma pregunta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 7.2 dice que no se concederán condonaciones sino 'en los casos y formas que determinen las leyes', y la cita lo recoge. Los distractores (resolución del Ministro, insolvencia temporal, acuerdo del Consejo de Ministros) no tienen apoyo en el texto. La parecida de la LGP art. 7 trata de la transacción (apartado 3), que es un hecho distinto, así que no es duplicada. La respuesta es única y la pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 54.2 considera ampliables los créditos de los Presupuestos de la Seguridad Social 'en la cuantía resultante de las obligaciones que se reconozcan y liquiden'. La cita contiene esa fórmula y el opening del apartado. Las demás opciones (10 por ciento, autorización del Consejo de Ministros, remanente) no son la cuantía que fija el texto. Las otras opciones sobre el remanente aparecen solo como forma de financiación (apartado 3), no como cuantía. La pregunta es clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 23.2 supedita la eficacia de la concesión del aplazamiento al ingreso de las cuotas no aplazables en el plazo máximo de un mes desde su notificación. La cita reproduce la regla completa, con las cuotas no aplazables y el plazo. Los plazos de quince días, dos meses y diez días no figuran en el texto. La pregunta es clara y útil por tratarse de un plazo concreto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 23.2 excluye del aplazamiento las cuotas de aportación de los trabajadores y las de accidente de trabajo y enfermedad profesional. La opción correcta combina ambos elementos y la cita los contiene. Los distractores (desempleo y formación profesional, contingencias comunes de la empresa y recargos, autónomos y Régimen del Mar) no figuran como exclusión. De hecho el apartado 3 incluye los recargos en el aplazamiento. La pregunta es clara y la respuesta es única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "03",
+   "ids": [
+    "8.2",
+    "9.0",
+    "9.1",
+    "10.0",
+    "10.1",
+    "11.0",
+    "12.0",
+    "13.0",
+    "13.1",
+    "14.0"
+   ],
+   "prompt_sha256": "e97fe35839d116859de87feced411902b7886480ecbadcbd262ffee999b42951",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "8.2": "36a239b1ea5e2facf678bcdd3652ba393d7d577827ec55f4c0d4fdb39d2905c9",
+    "9.0": "5c324f10776bc65107636c7b9319565a1ee4b0c8026ce14001d16fa51c190bd6",
+    "9.1": "189ac6b0ecb99d831a0b1db6b8d0d7731082727e8ecb72eb927a2247d48f8fb2",
+    "10.0": "f579fbcb9ac103190162725389eee7ed4d09adc9f9cbd974435e8fbe424f8352",
+    "10.1": "fe04a3b127742eb8e9fc7f2b3823459db1bdf2198f1bb5a7c198d92c2ed0a49c",
+    "11.0": "b5b0f808ea3ac691c797dbd6882d1329417095603e009d021d22e85baffdc088",
+    "12.0": "40213aef97f1c8a2a5968b3eec51026da0101539c292a2e38e88f43b1c903fef",
+    "13.0": "d6ae2412a3381bd70603d9e59fe80bac8130ed931c5fa212a8ee2ffab9121002",
+    "13.1": "dc8869d5bfe3a359c0c452c975cf7e66e89e4afd1b80ebb9475a9afbf3654b43",
+    "14.0": "562362d3331b46fa909f6c2274846c842e070670b18ae4573271cff218f0df47"
+   },
+   "veredictos": [
+    {
+     "question_id": "8.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 23.5 dice expresamente que el interés se incrementa en dos puntos si el deudor es eximido de garantías por causas extraordinarias. La cita contiene la frase completa y el texto lo confirma. Las otras opciones (reducir, suprimir, un punto) contradicen el texto. Pregunta clara y sin parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "9.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 15.3 LJCA establece que para el despacho ordinario basta el que presida y dos Magistrados, y la cita lo recoge íntegro. Los distractores (cuatro, tres, todos) corresponden a otros supuestos del apartado 2 o no figuran, y no son correctos para el despacho ordinario. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "9.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 15.2.a) exige para casación y revisión el que presida y todos los que componen la Sección, y la cita incluye a) y b), con lo que se ve que 'cuatro' es para los demás casos. Las otras opciones no son correctas según el texto. No es duplicada de 9.0, que trata el apartado 3 (no figura en parecidas).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 3.1 LGSub enumera AGE, entidades de la Administración local y Administración de las CCAA, y la cita contiene los tres elementos. Las demás opciones excluyen alguna de ellas y son incorrectas. Es una definición legal útil para examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 3.2 dice que las aportaciones gratuitas deben tener relación directa con el objeto de la actividad contenido en la norma de creación o estatutos; la cita lo contiene completo (la referencia a los entes de derecho privado está en la pregunta y el texto). Los distractores no figuran en el texto. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 37.1 Ley 39/2015 prohíbe que las resoluciones particulares vulneren una disposición general aunque procedan de órgano de igual o superior jerarquía; la cita lo contiene entero. Las otras tres opciones contradicen el texto. Es un contenido sustantivo, no trivial.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.0",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El texto (artículo de una sola frase) respalda la opción: se aplican los principios de la Ley para resolver dudas y lagunas, y la cita lo recoge. Pero el artículo es una única frase y la opción correcta solo la reformula; además las distractoras (Código Civil, acuerdo de partes, Junta Consultiva) son poco plausibles, con lo que la pregunta es de utilidad limitada (clara=false).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.0",
+     "verdict_juez": "REJECTED",
+     "verdict": "REJECTED",
+     "reason": "El art. 8 ter.5 atribuye a la Subdirección General de Resiliencia y Recuperación la gestión de subvenciones y ayudas estatales en materia de protección civil, y la cita lo contiene, por lo que la respuesta es correcta. Sin embargo, la pregunta 13.1 de esta misma tanda tiene como parecida a una con el mismo enunciado y respuesta exactos (id nueva:rd-207-2024:8ter:0), así que 13.0 es duplicada de ese id.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": "nueva:rd-207-2024:8ter:0"
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.1",
+     "verdict_juez": "VALID",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El art. 8 ter.1 dice que la DG asume las competencias de la secretaría general salvo las relacionadas con el ámbito tecnológico; la cita contiene la excepción completa. Las otras opciones (formación, planificación, recuperación) se atribuyen a subdirecciones de la DG en los apartados 3-5, por lo que no son excepciones. La parecida (subvenciones a la SG de Resiliencia) trata un hecho distinto (apartado 5), no es duplicada. Nota menor: la cita sola no muestra que formación, planificación y recuperación sí corresponden a la DG, pero basta para identificar la excepción.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": false,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": false
+    },
+    {
+     "question_id": "14.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 15.1 (segundo párrafo) dice que para datos de salud el acceso solo se autoriza con consentimiento expreso del afectado o si lo ampara una norma con rango de ley; la cita lo recoge íntegro con ambos requisitos. Los distractores son incorrectos: el 'por escrito sin otra alternativa' corresponde a ideología/religión, y la ponderación del apartado 3 solo aplica cuando no hay datos especialmente protegidos. Pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "03",
+    "transcripcion": "agent-a7fb80047fe5b47eb.jsonl",
+    "respuesta_sha256": "a7f99b3eb007a6cf2a6f3026972836aedf610daa6e132b5bda989f629a872403"
+   },
+   "registrada_el": "2026-12-21T07:53:07",
+   "intentos": [
+    {
+     "t": "2026-12-21T07:53:07",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "03",
+      "transcripcion": "agent-a7fb80047fe5b47eb.jsonl",
+      "respuesta_sha256": "a7f99b3eb007a6cf2a6f3026972836aedf610daa6e132b5bda989f629a872403"
+     },
+     "respuesta": "[\n{\"question_id\":\"8.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 23.5 dice expresamente que el interés se incrementa en dos puntos si el deudor es eximido de garantías por causas extraordinarias. La cita contiene la frase completa y el texto lo confirma. Las otras opciones (reducir, suprimir, un punto) contradicen el texto. Pregunta clara y sin parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"9.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 15.3 LJCA establece que para el despacho ordinario basta el que presida y dos Magistrados, y la cita lo recoge íntegro. Los distractores (cuatro, tres, todos) corresponden a otros supuestos del apartado 2 o no figuran, y no son correctos para el despacho ordinario. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"9.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 15.2.a) exige para casación y revisión el que presida y todos los que componen la Sección, y la cita incluye a) y b), con lo que se ve que 'cuatro' es para los demás casos. Las otras opciones no son correctas según el texto. No es duplicada de 9.0, que trata el apartado 3 (no figura en parecidas).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 3.1 LGSub enumera AGE, entidades de la Administración local y Administración de las CCAA, y la cita contiene los tres elementos. Las demás opciones excluyen alguna de ellas y son incorrectas. Es una definición legal útil para examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 3.2 dice que las aportaciones gratuitas deben tener relación directa con el objeto de la actividad contenido en la norma de creación o estatutos; la cita lo contiene completo (la referencia a los entes de derecho privado está en la pregunta y el texto). Los distractores no figuran en el texto. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 37.1 Ley 39/2015 prohíbe que las resoluciones particulares vulneren una disposición general aunque procedan de órgano de igual o superior jerarquía; la cita lo contiene entero. Las otras tres opciones contradicen el texto. Es un contenido sustantivo, no trivial.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.0\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El texto (artículo de una sola frase) respalda la opción: se aplican los principios de la Ley para resolver dudas y lagunas, y la cita lo recoge. Pero el artículo es una única frase y la opción correcta solo la reformula; además las distractoras (Código Civil, acuerdo de partes, Junta Consultiva) son poco plausibles, con lo que la pregunta es de utilidad limitada (clara=false).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.0\",\"verdict\":\"REJECTED\",\"reason\":\"El art. 8 ter.5 atribuye a la Subdirección General de Resiliencia y Recuperación la gestión de subvenciones y ayudas estatales en materia de protección civil, y la cita lo contiene, por lo que la respuesta es correcta. Sin embargo, la pregunta 13.1 de esta misma tanda tiene como parecida a una con el mismo enunciado y respuesta exactos (id nueva:rd-207-2024:8ter:0), así que 13.0 es duplicada de ese id.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"nueva:rd-207-2024:8ter:0\"}},\n{\"question_id\":\"13.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 8 ter.1 dice que la DG asume las competencias de la secretaría general salvo las relacionadas con el ámbito tecnológico; la cita contiene la excepción completa. Las otras opciones (formación, planificación, recuperación) se atribuyen a subdirecciones de la DG en los apartados 3-5, por lo que no son excepciones. La parecida (subvenciones a la SG de Resiliencia) trata un hecho distinto (apartado 5), no es duplicada. Nota menor: la cita sola no muestra que formación, planificación y recuperación sí corresponden a la DG, pero basta para identificar la excepción.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":false,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 15.1 (segundo párrafo) dice que para datos de salud el acceso solo se autoriza con consentimiento expreso del afectado o si lo ampara una norma con rango de ley; la cita lo recoge íntegro con ambos requisitos. Los distractores son incorrectos: el 'por escrito sin otra alternativa' corresponde a ideología/religión, y la ponderación del apartado 3 solo aplica cuando no hay datos especialmente protegidos. Pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "04",
+   "ids": [
+    "14.1",
+    "15.0",
+    "15.1",
+    "16.0",
+    "17.0",
+    "17.1",
+    "18.0",
+    "18.1",
+    "19.0",
+    "19.1"
+   ],
+   "prompt_sha256": "6a41750c4be8d1975861511b10a7c54acd36ad70fe19f5770c79303028920825",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "14.1": "e914634ce501bdd3c6ac757f1add96f5df957274587b9c287fc1f9287a54ca73",
+    "15.0": "501ba54997074ef7aafa51eb85b7e2186d4f666cd16f26cecb6216256888c62c",
+    "15.1": "8733dd04a0e421e91f1d6644f826f276fcddb42444e6b28be645aa7e1e90665d",
+    "16.0": "82d906ced662820240eab3a14bfa79e30937294ab6eb267e76a253fc4dd1a5d2",
+    "17.0": "c94ab873009b24492d789f9904024fdd533cd324edb0e5b69cb0ef708b78c193",
+    "17.1": "a1cb0192528d6fecd5be244e4c28a339939f319dee20c810c9780b6107ab48e2",
+    "18.0": "e7d06362f570594a55b7279f8ecc6521f8404097d8529aa693d4765cac599496",
+    "18.1": "55231e2d2ceeaf8907774f6835a652d13da44658c7d699625ef79ab6e1021a48",
+    "19.0": "0825e048bd8a2ae45d2cd155f536169e9d975c41f949480dd60df82adcb2869d",
+    "19.1": "1866afab322b0b1a4dd910e521183c9884d938d2108128047a6c0868df5b48e8"
+   },
+   "veredictos": [
+    {
+     "question_id": "14.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 2 del art. 15 dice que, con carácter general, se concederá el acceso a datos meramente identificativos salvo que prevalezca la protección de datos u otros derechos. La opción A lo recoge. La cita contiene la regla y la salvedad completas. Las demás opciones (denegar salvo consentimiento, autorización del Consejo, denegar a empleados públicos) contradicen el texto. La pregunta es clara y no regala la respuesta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 17.1 LOPJ obliga a todas las personas y entidades públicas y privadas a colaborar con Jueces y Tribunales. La cita lo contiene literalmente. Las demás opciones son subconjuntos restrictivos que no describen el alcance total. Hay una única respuesta correcta.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 17.1 establece que la colaboración se presta con las excepciones que establezcan la Constitución y las leyes. La cita incluye esa expresión. Las otras opciones (CGPJ, secreto profesional de colegio, orden ministerial) no aparecen en el texto. Los dos ítems del art. 17 prueban datos distintos (quién colabora y qué excepciones), por lo que no son duplicados.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 53 LOGP indica que los locales anejos para visitas familiares o de allegados íntimos son para los internos que no puedan obtener permisos de salida. La cita contiene el elemento completo. Las demás opciones (tercer grado, preventivos, extranjeros) no aparecen en el texto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "17.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 55.Uno LOGP dice que la instrucción en la escuela se dirige en especial a los analfabetos y jóvenes. La cita lo recoge íntegramente. Los distractores (extranjeros y mayores, preventivos, larga condena) no figuran en el texto. Es un dato específico y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "17.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 55.Tres LOGP indica que quienes no puedan seguir los cursos en el exterior estudien por correspondencia, radio o televisión. La cita contiene todo el elemento. Los distractores (permisos para examinarse, tutores privados, traslado) no figuran en el texto. Evalúa un apartado distinto del 17.0, por lo que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 20 LECrim, apartado 2.º, atribuye a la Audiencia de lo criminal la resolución de las cuestiones de competencia entre Jueces de instrucción de una misma circunscripción. La cita contiene la lista completa. Los distractores (Audiencia territorial en pleno, Supremo, Juez decano) corresponden a otros supuestos del artículo o no figuran en él, y no son correctos para este caso.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "18.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El párrafo final del art. 20 establece que, sin superior inmediato común, decide el que lo sea en el orden jerárquico y, a falta de éste, el Tribunal Supremo. La cita lo contiene literalmente. Los distractores no aparecen en el texto. Es un supuesto distinto del de 18.0, por lo que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 42.1 LO 3/2018 dice que el procedimiento tendrá una duración máxima de seis meses. La cita incluye esa frase. Los distractores (nueve meses, tres meses, un año) no figuran en el texto. Es un dato específico de plazo y útil como material de examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "19.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 42.2 establece que la remisión del expediente al Comité Europeo de Protección de Datos suspende el procedimiento hasta que se notifique el dictamen. La cita lo recoge completo. Los distractores (archivo y reinicio, ampliación automática a nueve meses, concesión provisional) no figuran en el texto. Prueba un hecho distinto del plazo de 19.0, por lo que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "04",
+    "transcripcion": "agent-a0940c526cfb4b776.jsonl",
+    "respuesta_sha256": "0e22e5c00ad11d48ae3eb0721c111231f2e44901cc393b40d4dc8eaa4afb4b25"
+   },
+   "registrada_el": "2026-12-21T07:52:54",
+   "intentos": [
+    {
+     "t": "2026-12-21T07:52:54",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "04",
+      "transcripcion": "agent-a0940c526cfb4b776.jsonl",
+      "respuesta_sha256": "0e22e5c00ad11d48ae3eb0721c111231f2e44901cc393b40d4dc8eaa4afb4b25"
+     },
+     "respuesta": "[\n{\"question_id\":\"14.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado 2 del art. 15 dice que, con carácter general, se concederá el acceso a datos meramente identificativos salvo que prevalezca la protección de datos u otros derechos. La opción A lo recoge. La cita contiene la regla y la salvedad completas. Las demás opciones (denegar salvo consentimiento, autorización del Consejo, denegar a empleados públicos) contradicen el texto. La pregunta es clara y no regala la respuesta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 17.1 LOPJ obliga a todas las personas y entidades públicas y privadas a colaborar con Jueces y Tribunales. La cita lo contiene literalmente. Las demás opciones son subconjuntos restrictivos que no describen el alcance total. Hay una única respuesta correcta.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 17.1 establece que la colaboración se presta con las excepciones que establezcan la Constitución y las leyes. La cita incluye esa expresión. Las otras opciones (CGPJ, secreto profesional de colegio, orden ministerial) no aparecen en el texto. Los dos ítems del art. 17 prueban datos distintos (quién colabora y qué excepciones), por lo que no son duplicados.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 53 LOGP indica que los locales anejos para visitas familiares o de allegados íntimos son para los internos que no puedan obtener permisos de salida. La cita contiene el elemento completo. Las demás opciones (tercer grado, preventivos, extranjeros) no aparecen en el texto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"17.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 55.Uno LOGP dice que la instrucción en la escuela se dirige en especial a los analfabetos y jóvenes. La cita lo recoge íntegramente. Los distractores (extranjeros y mayores, preventivos, larga condena) no figuran en el texto. Es un dato específico y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"17.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 55.Tres LOGP indica que quienes no puedan seguir los cursos en el exterior estudien por correspondencia, radio o televisión. La cita contiene todo el elemento. Los distractores (permisos para examinarse, tutores privados, traslado) no figuran en el texto. Evalúa un apartado distinto del 17.0, por lo que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 20 LECrim, apartado 2.º, atribuye a la Audiencia de lo criminal la resolución de las cuestiones de competencia entre Jueces de instrucción de una misma circunscripción. La cita contiene la lista completa. Los distractores (Audiencia territorial en pleno, Supremo, Juez decano) corresponden a otros supuestos del artículo o no figuran en él, y no son correctos para este caso.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"18.1\",\"verdict\":\"VALID\",\"reason\":\"El párrafo final del art. 20 establece que, sin superior inmediato común, decide el que lo sea en el orden jerárquico y, a falta de éste, el Tribunal Supremo. La cita lo contiene literalmente. Los distractores no aparecen en el texto. Es un supuesto distinto del de 18.0, por lo que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"19.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 42.1 LO 3/2018 dice que el procedimiento tendrá una duración máxima de seis meses. La cita incluye esa frase. Los distractores (nueve meses, tres meses, un año) no figuran en el texto. Es un dato específico de plazo y útil como material de examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"19.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 42.2 establece que la remisión del expediente al Comité Europeo de Protección de Datos suspende el procedimiento hasta que se notifique el dictamen. La cita lo recoge completo. Los distractores (archivo y reinicio, ampliación automática a nueve meses, concesión provisional) no figuran en el texto. Prueba un hecho distinto del plazo de 19.0, por lo que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "05",
+   "ids": [
+    "20.0"
+   ],
+   "prompt_sha256": "90a7bced7fb2f1d96d292da0ee3e2dcd72eed78d6c8f33fb2da35f50afc2f1f4",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "20.0": "e52fd1aec0924f9d0af594c21668e06adb006ce7ca436eac7869d7060be9f3d6"
+   },
+   "veredictos": [
+    {
+     "question_id": "20.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 57.4 dice que los extranjeros con residencia legal en España podrán acceder a las Administraciones Públicas como personal laboral, en igualdad de condiciones que los españoles. Eso respalda la opción A. La cita contiene el apartado 4 completo, así que basta por sí sola para elegir A. La B es incorrecta porque el acceso como funcionario (apartados 1-3) se reserva a nacionales de la UE y sus familiares, y a los extranjeros con residencia legal solo les alcanza el apartado 4 (personal laboral). La C (personal eventual) y la D (interinos sin requisito de nacionalidad) no aparecen en el texto. La pregunta es clara, no es trivial y ninguna otra opción es defendible. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "05",
+    "transcripcion": "agent-aa795d24f050b59c4.jsonl",
+    "respuesta_sha256": "618bda469c8737fea27fe0390043aa761852dd1ca5c769b8054485a793548611"
+   },
+   "registrada_el": "2026-12-21T07:53:13",
+   "intentos": [
+    {
+     "t": "2026-12-21T07:53:13",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "05",
+      "transcripcion": "agent-aa795d24f050b59c4.jsonl",
+      "respuesta_sha256": "618bda469c8737fea27fe0390043aa761852dd1ca5c769b8054485a793548611"
+     },
+     "respuesta": "[{\"question_id\":\"20.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 57.4 dice que los extranjeros con residencia legal en España podrán acceder a las Administraciones Públicas como personal laboral, en igualdad de condiciones que los españoles. Eso respalda la opción A. La cita contiene el apartado 4 completo, así que basta por sí sola para elegir A. La B es incorrecta porque el acceso como funcionario (apartados 1-3) se reserva a nacionales de la UE y sus familiares, y a los extranjeros con residencia legal solo les alcanza el apartado 4 (personal laboral). La C (personal eventual) y la D (interinos sin requisito de nacionalidad) no aparecen en el texto. La pregunta es clara, no es trivial y ninguna otra opción es defendible. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  }
+ ]
+}
