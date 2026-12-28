@@ -1,0 +1,898 @@
+{
+ "evaluacion": "S00062",
+ "creada_el": "2026-12-28T07:52:28",
+ "judge_policy_version": "juez-sesion-v4",
+ "policy_hash": "8c697f2934a473ea265a952f207942fe7ad4852754395c8f8db52ae75311e8bc",
+ "judge_model": "claude-sonnet (subagente de la sesión, solo lectura de su tanda)",
+ "session_id": "cse_01Auekbypq3YC2P76P1vg9Ss",
+ "preguntas": 42,
+ "tandas": [
+  {
+   "tanda": "01",
+   "ids": [
+    "0.0",
+    "0.1",
+    "0.2",
+    "1.0",
+    "1.1",
+    "1.2",
+    "2.0",
+    "2.1",
+    "2.2",
+    "3.0"
+   ],
+   "prompt_sha256": "b33dcfae81d0a41a032a552fd6e81dd585ae20f1474023a3bc633dd60a36bb3f",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "0.0": "9aec9a8245a62c88f92e22a18254486bddbc65e000835877f522f3c7bd53016c",
+    "0.1": "65d58f5a53ce51fae1183f8ce0ddaf8a01d86058b91349dc9bacbf94fe6edabf",
+    "0.2": "8e1315bd3152261002a41a88bf2773598e5ca911e14defc3b87faaac143cbad6",
+    "1.0": "59a154c2cc8d8f5d9a2c848ef555dea572f548d8c44633565884c2e2f4b023e6",
+    "1.1": "5f1cd82fa88a090ce5aca28c880f5174424d3c79f385acba3bffae0d26eb71d4",
+    "1.2": "7b0b06cf11a0c01c986b03e161953fac7bd62cb51f84f69efce37f090ec59ad3",
+    "2.0": "1efcbf56bfd6827e43d22accf921372211261bb1f8f351edabbb43d28be0caee",
+    "2.1": "93ac3453c8ed301938ceed07c92974f3b77c7c8589167177a2efd86577281606",
+    "2.2": "674f8df7d0f721b4e3b448787f56e66c6e488e80a25a29dd28f8c3d76d0766f8",
+    "3.0": "913d4c516dca96115fd2ad349bcbc07f95a5e75d488511ae29e0d7b20ee45e14"
+   },
+   "veredictos": [
+    {
+     "question_id": "0.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 1.1 dice que el Reglamento regula la ejecución de las penas y medidas de seguridad privativas de libertad y el régimen de detenidos a disposición judicial y presos preventivos. La opción A lo recoge y la cita contiene todos esos elementos. Las demás opciones (Juzgados de Vigilancia, régimen disciplinario de funcionarios, indultos) no aparecen en el texto. Es única y la pregunta es clara, sin pistas en las opciones.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 1.3 dice literalmente que el Reglamento se aplica con carácter supletorio a los establecimientos penitenciarios militares. La cita contiene la frase completa. Las otras opciones (directo, no se aplica, materia disciplinaria) contradicen el texto o no aparecen en él. Pregunta clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "0.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 1.2 establece la aplicación supletoria de los Títulos XI y XII en lo organizativo para las CCAA con competencias de ejecución penitenciaria. La cita contiene ese apartado con el elemento clave (supletoria, cuestiones organizativas). Las opciones directa, no se aplican y la aprobación por Parlamento no tienen apoyo en el texto. Es un hecho distinto del de 0.1 (CCAA frente a establecimientos militares) y no hay duplicado en parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 163.1 destina los CIS al cumplimiento de penas privativas de libertad en régimen abierto y de arresto de fin de semana. La opción A lo recoge con una redacción algo elíptica pero inequívoca, y la cita contiene todos los elementos. Las demás opciones (régimen cerrado, preventivos, enfermos mentales) no figuran en el texto. Es única y es material de examen útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 163.1 añade que los CIS se dedican al seguimiento de los liberados condicionales que tengan adscritos. La cita es esa frase y basta para elegir la opción A. Los internos de primer grado, los menores y los detenidos no aparecen en el artículo. El enunciado es algo torpe (\"las penas que cumplen o siguen\") pero se entiende y no es ambiguo.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "1.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 163.2 fija como objeto esencial potenciar las capacidades de inserción social positiva de los internados, y la cita lo contiene. Las alternativas (control y seguridad, custodia, trabajo productivo) no figuran como objeto esencial en el texto. Pregunta clara y única.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 99.4 dice que los jóvenes menores de veintiún años solo pueden ser trasladados a departamentos de adultos con autorización de la Junta de Tratamiento. La cita contiene la edad y la autorización. Las otras edades (18, 25, 23) son claramente incorrectas según el texto, así que la respuesta es única. Se trata de un dato concreto, útil para examen.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 99.1 enumera sexo, edad y antecedentes delictivos y, para los penados, las exigencias del tratamiento. La opción A los recoge y la cita los contiene todos. Los distractores (nacionalidad, religión, duración de condena, etc.) no aparecen en el texto. Es única y clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "2.2",
+     "verdict_juez": "REVIEW_REQUIRED",
+     "verdict": "REVIEW_REQUIRED",
+     "reason": "El art. 99.3 respalda la opción A: excepcionalmente, con consentimiento de ambos y cumpliendo los requisitos del Capítulo III del Título VII. La cita es completa y la respuesta es única. El problema es de claridad: los distractores usan fórmulas absolutas que los delatan (\"no admite excepción alguna\", \"sin necesidad de requisitos\"), mientras que la correcta es la única matizada y larga. Conviene reformular las opciones.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": false,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 154.2 dice que los límites anuales de 36 y 48 días se distribuyen, como regla general, en los dos semestres naturales, con hasta 18 y 24 días respectivamente en cada uno. La opción A lo recoge y la cita contiene el apartado completo, con los límites anuales y el reparto semestral. Las demás opciones (trimestres, libremente, un permiso por mes) contradicen el texto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "01",
+    "transcripcion": "agent-a3f53348a8ea3f86a.jsonl",
+    "respuesta_sha256": "3bc8e695aa5f29eb22bcd5a99babe7875e1ef4009187bf88137bf9cbb560f5e7"
+   },
+   "registrada_el": "2026-12-28T07:53:57",
+   "intentos": [
+    {
+     "t": "2026-12-28T07:53:57",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "01",
+      "transcripcion": "agent-a3f53348a8ea3f86a.jsonl",
+      "respuesta_sha256": "3bc8e695aa5f29eb22bcd5a99babe7875e1ef4009187bf88137bf9cbb560f5e7"
+     },
+     "respuesta": "[\n{\"question_id\":\"0.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 1.1 dice que el Reglamento regula la ejecución de las penas y medidas de seguridad privativas de libertad y el régimen de detenidos a disposición judicial y presos preventivos. La opción A lo recoge y la cita contiene todos esos elementos. Las demás opciones (Juzgados de Vigilancia, régimen disciplinario de funcionarios, indultos) no aparecen en el texto. Es única y la pregunta es clara, sin pistas en las opciones.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 1.3 dice literalmente que el Reglamento se aplica con carácter supletorio a los establecimientos penitenciarios militares. La cita contiene la frase completa. Las otras opciones (directo, no se aplica, materia disciplinaria) contradicen el texto o no aparecen en él. Pregunta clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"0.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 1.2 establece la aplicación supletoria de los Títulos XI y XII en lo organizativo para las CCAA con competencias de ejecución penitenciaria. La cita contiene ese apartado con el elemento clave (supletoria, cuestiones organizativas). Las opciones directa, no se aplican y la aprobación por Parlamento no tienen apoyo en el texto. Es un hecho distinto del de 0.1 (CCAA frente a establecimientos militares) y no hay duplicado en parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 163.1 destina los CIS al cumplimiento de penas privativas de libertad en régimen abierto y de arresto de fin de semana. La opción A lo recoge con una redacción algo elíptica pero inequívoca, y la cita contiene todos los elementos. Las demás opciones (régimen cerrado, preventivos, enfermos mentales) no figuran en el texto. Es única y es material de examen útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 163.1 añade que los CIS se dedican al seguimiento de los liberados condicionales que tengan adscritos. La cita es esa frase y basta para elegir la opción A. Los internos de primer grado, los menores y los detenidos no aparecen en el artículo. El enunciado es algo torpe (\\\"las penas que cumplen o siguen\\\") pero se entiende y no es ambiguo.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"1.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 163.2 fija como objeto esencial potenciar las capacidades de inserción social positiva de los internados, y la cita lo contiene. Las alternativas (control y seguridad, custodia, trabajo productivo) no figuran como objeto esencial en el texto. Pregunta clara y única.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 99.4 dice que los jóvenes menores de veintiún años solo pueden ser trasladados a departamentos de adultos con autorización de la Junta de Tratamiento. La cita contiene la edad y la autorización. Las otras edades (18, 25, 23) son claramente incorrectas según el texto, así que la respuesta es única. Se trata de un dato concreto, útil para examen.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 99.1 enumera sexo, edad y antecedentes delictivos y, para los penados, las exigencias del tratamiento. La opción A los recoge y la cita los contiene todos. Los distractores (nacionalidad, religión, duración de condena, etc.) no aparecen en el texto. Es única y clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"2.2\",\"verdict\":\"REVIEW_REQUIRED\",\"reason\":\"El art. 99.3 respalda la opción A: excepcionalmente, con consentimiento de ambos y cumpliendo los requisitos del Capítulo III del Título VII. La cita es completa y la respuesta es única. El problema es de claridad: los distractores usan fórmulas absolutas que los delatan (\\\"no admite excepción alguna\\\", \\\"sin necesidad de requisitos\\\"), mientras que la correcta es la única matizada y larga. Conviene reformular las opciones.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":false,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 154.2 dice que los límites anuales de 36 y 48 días se distribuyen, como regla general, en los dos semestres naturales, con hasta 18 y 24 días respectivamente en cada uno. La opción A lo recoge y la cita contiene el apartado completo, con los límites anuales y el reparto semestral. Las demás opciones (trimestres, libremente, un permiso por mes) contradicen el texto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "02",
+   "ids": [
+    "3.1",
+    "3.2",
+    "4.0",
+    "4.1",
+    "5.0",
+    "6.0",
+    "6.1",
+    "6.2",
+    "7.0",
+    "7.1"
+   ],
+   "prompt_sha256": "b085dd1aa53f52fba76cde811129fc863ed7996313d1e3b003df34ac7f7b0972",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "3.1": "07e38a84d8c6f1bb44b42a26170fd405b9519359fd676f25ac66325f1c544957",
+    "3.2": "a2bf22ccdb5180b55080e9a8c0e7305a7f4d182e16dc8521c7be783f16ff6d17",
+    "4.0": "37394ce92cd6c8fe9005da8fb5a8e909b9d47351e024098bffecae7ef6df43cd",
+    "4.1": "221d002e0292e91296b733eae6fe75412e5322f841e76dad1825ff878b7038b2",
+    "5.0": "3836a5376ca7e278b16f2bedb986e7f432f4ba5f930001b0d19c6b06dfe38cd9",
+    "6.0": "c2fddaf67cc684aa47a244d5e8e96bb4b3b24242a65bb0dd0652f3221c7e0446",
+    "6.1": "04b94cd4e0a390bfffab32874acdf061f607794a3d96e50ad2f8a1ae618ae662",
+    "6.2": "1bc85c82405e51dba17f74cf652332014694c844a1b997534d94442ab54853d3",
+    "7.0": "94aee05ccbe17f518a021a23f40d1ef6a575bc68dd690d4bee879e2470872a38",
+    "7.1": "c8c95b4265da32eb0bba695c926d27a7788d6b2021907359e222eaf117c06fde"
+   },
+   "veredictos": [
+    {
+     "question_id": "3.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 154.1 dice que los permisos ordinarios se conceden 'previo informe preceptivo del Equipo Técnico'. La cita contiene ese elemento completo. Ninguno de los otros órganos (Juez de Vigilancia, Consejo de Dirección, servicio médico) aparece como informe preceptivo en el texto. La pregunta es clara y útil, y no tiene parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "3.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 154.3 excluye del cómputo las salidas de fin de semana del régimen abierto, las salidas programadas del art. 114 y los permisos extraordinarios. La opción a lo reproduce fielmente y la cita es el apartado 3 íntegro. Las otras opciones (computan, un día por salida, más de 48 horas) no tienen apoyo en el texto. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 124 dice que los pliegos 'solo podrán ser modificados con posterioridad por error material, de hecho o aritmético', y que en otro caso hay retroacción de actuaciones. La cita contiene ambos elementos. Las otras tres causas (cambio de criterio, petición de licitador, variación de precio) no figuran en el texto. No es duplicada: el tema de 4.1 es distinto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "4.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 124 atribuye la aprobación al órgano de contratación, 'con anterioridad a la autorización del gasto o conjuntamente con ella'. La cita incluye sujeto y momento. Los distractores (Consejo de Ministros, Junta Consultiva, mesa de contratación) son claramente erróneos según el texto. Evalúa un hecho distinto del de 4.0 (quién y cuándo, frente a causas de modificación).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "5.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 125.1.b define la especificación técnica en suministros y servicios como 'aquella especificación que figure en un documento en la que se definan las características exigidas de un producto o de un servicio'. La cita recoge esa definición completa y la opción a la reproduce. Los distractores (cláusulas económicas, empresas inscritas, informe de supervisión) no coinciden con el texto. La definición es un contenido de temario válido, no trivial.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 55.1 dice que 'el órgano competente podrá abrir un período de información o actuaciones previas'. La cita es el apartado 1 completo. El interesado, el Ministerio Fiscal y el instructor ya designado no aparecen en el texto con esa facultad. No hay parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 55.2 dice que las actuaciones previas las realizan los órganos con funciones de investigación, averiguación e inspección en la materia. La cita contiene ese elemento. El texto añade una regla subsidiaria: en su defecto, la persona u órgano que determine el órgano competente para iniciar o resolver. Esa regla no hace correcta ninguna otra opción, porque el órgano resolutor solo designa y no realiza las actuaciones. Instructor y Ministerio Fiscal no figuran en el texto. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "6.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 55.2 orienta las actuaciones previas sancionadoras a determinar los hechos, las personas responsables y las circunstancias relevantes. La cita es esa frase íntegra y la opción a la resume correctamente. Fijar la cuantía, obtener la conformidad y practicar la prueba del presunto responsable no figuran en el texto. No coincide con 6.0 ni con 6.1, que preguntan por quién abre y quién realiza las actuaciones.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 49 dice que la duración diaria de los trabajos en beneficio de la comunidad 'no podrá exceder de ocho horas'. La cita lo contiene. Las demás cifras (seis, cuatro, diez) no coinciden con el texto. Es un dato numérico útil para examen y no tiene parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "7.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 49, condición 1.ª, dice que la ejecución se desarrolla 'bajo el control del Juez de Vigilancia Penitenciaria', y la cita lo recoge. Los demás sujetos (Juez sentenciador, Ministerio Fiscal, servicios sociales municipales) no tienen ese control en el texto. La parecida nueva:codigo-penal:49:0 pregunta por la duración diaria máxima, un hecho distinto del órgano que controla la ejecución, así que no es duplicada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "02",
+    "transcripcion": "agent-ad86b22b183b007a3.jsonl",
+    "respuesta_sha256": "1489c8e7c67a82d88b50287a69d9fab4f35fa7436006868a32c258561518ceb3"
+   },
+   "registrada_el": "2026-12-28T07:53:57",
+   "intentos": [
+    {
+     "t": "2026-12-28T07:53:57",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "02",
+      "transcripcion": "agent-ad86b22b183b007a3.jsonl",
+      "respuesta_sha256": "1489c8e7c67a82d88b50287a69d9fab4f35fa7436006868a32c258561518ceb3"
+     },
+     "respuesta": "[\n{\"question_id\":\"3.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 154.1 dice que los permisos ordinarios se conceden 'previo informe preceptivo del Equipo Técnico'. La cita contiene ese elemento completo. Ninguno de los otros órganos (Juez de Vigilancia, Consejo de Dirección, servicio médico) aparece como informe preceptivo en el texto. La pregunta es clara y útil, y no tiene parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"3.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 154.3 excluye del cómputo las salidas de fin de semana del régimen abierto, las salidas programadas del art. 114 y los permisos extraordinarios. La opción a lo reproduce fielmente y la cita es el apartado 3 íntegro. Las otras opciones (computan, un día por salida, más de 48 horas) no tienen apoyo en el texto. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 124 dice que los pliegos 'solo podrán ser modificados con posterioridad por error material, de hecho o aritmético', y que en otro caso hay retroacción de actuaciones. La cita contiene ambos elementos. Las otras tres causas (cambio de criterio, petición de licitador, variación de precio) no figuran en el texto. No es duplicada: el tema de 4.1 es distinto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"4.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 124 atribuye la aprobación al órgano de contratación, 'con anterioridad a la autorización del gasto o conjuntamente con ella'. La cita incluye sujeto y momento. Los distractores (Consejo de Ministros, Junta Consultiva, mesa de contratación) son claramente erróneos según el texto. Evalúa un hecho distinto del de 4.0 (quién y cuándo, frente a causas de modificación).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"5.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 125.1.b define la especificación técnica en suministros y servicios como 'aquella especificación que figure en un documento en la que se definan las características exigidas de un producto o de un servicio'. La cita recoge esa definición completa y la opción a la reproduce. Los distractores (cláusulas económicas, empresas inscritas, informe de supervisión) no coinciden con el texto. La definición es un contenido de temario válido, no trivial.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 55.1 dice que 'el órgano competente podrá abrir un período de información o actuaciones previas'. La cita es el apartado 1 completo. El interesado, el Ministerio Fiscal y el instructor ya designado no aparecen en el texto con esa facultad. No hay parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 55.2 dice que las actuaciones previas las realizan los órganos con funciones de investigación, averiguación e inspección en la materia. La cita contiene ese elemento. El texto añade una regla subsidiaria: en su defecto, la persona u órgano que determine el órgano competente para iniciar o resolver. Esa regla no hace correcta ninguna otra opción, porque el órgano resolutor solo designa y no realiza las actuaciones. Instructor y Ministerio Fiscal no figuran en el texto. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"6.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 55.2 orienta las actuaciones previas sancionadoras a determinar los hechos, las personas responsables y las circunstancias relevantes. La cita es esa frase íntegra y la opción a la resume correctamente. Fijar la cuantía, obtener la conformidad y practicar la prueba del presunto responsable no figuran en el texto. No coincide con 6.0 ni con 6.1, que preguntan por quién abre y quién realiza las actuaciones.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 49 dice que la duración diaria de los trabajos en beneficio de la comunidad 'no podrá exceder de ocho horas'. La cita lo contiene. Las demás cifras (seis, cuatro, diez) no coinciden con el texto. Es un dato numérico útil para examen y no tiene parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"7.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 49, condición 1.ª, dice que la ejecución se desarrolla 'bajo el control del Juez de Vigilancia Penitenciaria', y la cita lo recoge. Los demás sujetos (Juez sentenciador, Ministerio Fiscal, servicios sociales municipales) no tienen ese control en el texto. La parecida nueva:codigo-penal:49:0 pregunta por la duración diaria máxima, un hecho distinto del órgano que controla la ejecución, así que no es duplicada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "03",
+   "ids": [
+    "7.2",
+    "8.0",
+    "8.1",
+    "8.2",
+    "9.0",
+    "9.1",
+    "10.0",
+    "11.0",
+    "11.1",
+    "11.2"
+   ],
+   "prompt_sha256": "9a7788b121b7a089761458d6125fe78ba4f00f295bf093c4ea96bc14c21fc2d1",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "7.2": "1d9ca0122ab4692a5b152e848819e46039b83bc29ca7f94de223f43bdb97d14f",
+    "8.0": "c89ce3b70d5ac24dcdf624cc3443e55067e506d963dfe4ba5b63d2301eccdd13",
+    "8.1": "d5550444892dbd9a29840d1f57fbc31b58bf0bab868da7b330496cafaa84d06a",
+    "8.2": "865b6366544ac174a6d1ba0b23c4deecbe10bb8ed3bd5658192d33dd5721b5aa",
+    "9.0": "58917bdba3c7e128d69d39ccaff68bf1b054201d3de4869c607cb17e15e018f7",
+    "9.1": "a45cab259b27f940bd64c35dd8905e2daa48357d9a14ad09a7116aa444f91be1",
+    "10.0": "40a17e02a7a9c24b95767d160bb0cdcb3c80c82f52c95b808d0530f0f2046e3b",
+    "11.0": "870e6a2039ce2d4199a126d4eec6976a94494a36f01e586891ac91c82d112390",
+    "11.1": "ebc51455706ac94d0442ee19ea261d343afd17ad25a4ce351785a9b67e0075f8",
+    "11.2": "bb8789a549aed134912f49b3c0fa58bf4eb68755d21db924cf351e08fec1af95"
+   },
+   "veredictos": [
+    {
+     "question_id": "7.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 49 dice que los trabajos en beneficio de la comunidad 'no podrán imponerse sin el consentimiento de la persona condenada'; la opción 0 lo recoge y la cita lo contiene íntegro. Las opciones 1-3 (delito leve, motivación judicial, sustitución de multa) son condiciones que el texto no recoge y contradicen la regla de consentimiento. Pregunta clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 155.3 exige autorización expresa del Juez de Vigilancia para internos de primer grado; la cita es el apartado 3 completo. Director, Junta de Tratamiento y Centro Directivo no aparecen como autorizantes en este caso (el Centro Directivo solo en la prolongación para tercer grado, otro supuesto). Pregunta concreta y clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 155.4 fija permisos de hasta doce horas para consulta ambulatoria de penados de segundo o tercer grado; la cita contiene ese dato. 'Dos días' es el distractor tomado del ingreso hospitalario, no de la consulta ambulatoria, por lo que no es válido. Seis y veinticuatro horas no figuran. Pregunta de plazo útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "8.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 155.4 atribuye al Centro Directivo la autorización de la prolongación para tercer grado y al Juez de Vigilancia para segundo grado; la cita incluye ambos elementos, por lo que el distractor 'Juez de Vigilancia' se descarta con la propia cita. Director y Junta no figuran. Respuesta única y pregunta clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "9.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "Pregunta NO: el art. 36 enumera las letras a) a g); identidad y nacionalidad (a), naturaleza y tipificación (d) y pena o escala (f) aparecen, mientras que el domicilio de la víctima no figura en ninguna letra. La cita reproduce la lista completa, por lo que permite ver que las otras tres sí aparecen. Única respuesta correcta y pregunta útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "9.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 36 dice que la orden se documenta 'en el formulario que figura en el anexo I'; la cita lo contiene. Los anexos II y III y el formulario del Ministerio no se mencionan en el texto. Es un dato concreto de la norma, no una fórmula trivial de aprobación.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "10.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 2 señala como fin primordial la reeducación y reinserción social de los sentenciados; la cita lo recoge y la opción 0 coincide. Castigo proporcional, intimidación y reparación económica no figuran en el texto. La pregunta es clara; el fin primordial es contenido central de temario, no una frase trivial.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 100.1 asigna el segundo grado al régimen ordinario (primero más estricto, tercero abierto); la cita contiene la correspondencia completa. Las opciones abierto, cerrado y preventivos no corresponden al segundo grado según el texto. Pregunta clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 100.2 dice que el Equipo Técnico puede proponer a la Junta de Tratamiento el modelo combinado; la cita recoge ese sujeto. Director, Juez de Vigilancia (que solo aprueba después) y el penado no proponen según el texto. Respuesta única y pregunta clara. Aunque es del mismo artículo que 11.2, comprueba un hecho distinto (quién propone frente a qué se requiere).",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "11.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 100.2 dice que la medida 'necesitará de la ulterior aprobación del Juez de Vigilancia correspondiente, sin perjuicio de su inmediata ejecutividad'; la opción 0 lo reproduce y la cita lo contiene entero. Los distractores (Centro Directivo previo, Ministerio Fiscal, Consejo de Dirección) no figuran en el texto. Pregunta clara y bien formada.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "03",
+    "transcripcion": "agent-a9b70fc14780da1d6.jsonl",
+    "respuesta_sha256": "6305ad06ab4011ada464a8fb6a2f598f46661b42e83ff824268b366cc731fd5c"
+   },
+   "registrada_el": "2026-12-28T07:54:38",
+   "intentos": [
+    {
+     "t": "2026-12-28T07:54:38",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "03",
+      "transcripcion": "agent-a9b70fc14780da1d6.jsonl",
+      "respuesta_sha256": "6305ad06ab4011ada464a8fb6a2f598f46661b42e83ff824268b366cc731fd5c"
+     },
+     "respuesta": "[\n{\"question_id\":\"7.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 49 dice que los trabajos en beneficio de la comunidad 'no podrán imponerse sin el consentimiento de la persona condenada'; la opción 0 lo recoge y la cita lo contiene íntegro. Las opciones 1-3 (delito leve, motivación judicial, sustitución de multa) son condiciones que el texto no recoge y contradicen la regla de consentimiento. Pregunta clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 155.3 exige autorización expresa del Juez de Vigilancia para internos de primer grado; la cita es el apartado 3 completo. Director, Junta de Tratamiento y Centro Directivo no aparecen como autorizantes en este caso (el Centro Directivo solo en la prolongación para tercer grado, otro supuesto). Pregunta concreta y clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 155.4 fija permisos de hasta doce horas para consulta ambulatoria de penados de segundo o tercer grado; la cita contiene ese dato. 'Dos días' es el distractor tomado del ingreso hospitalario, no de la consulta ambulatoria, por lo que no es válido. Seis y veinticuatro horas no figuran. Pregunta de plazo útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"8.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 155.4 atribuye al Centro Directivo la autorización de la prolongación para tercer grado y al Juez de Vigilancia para segundo grado; la cita incluye ambos elementos, por lo que el distractor 'Juez de Vigilancia' se descarta con la propia cita. Director y Junta no figuran. Respuesta única y pregunta clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"9.0\",\"verdict\":\"VALID\",\"reason\":\"Pregunta NO: el art. 36 enumera las letras a) a g); identidad y nacionalidad (a), naturaleza y tipificación (d) y pena o escala (f) aparecen, mientras que el domicilio de la víctima no figura en ninguna letra. La cita reproduce la lista completa, por lo que permite ver que las otras tres sí aparecen. Única respuesta correcta y pregunta útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"9.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 36 dice que la orden se documenta 'en el formulario que figura en el anexo I'; la cita lo contiene. Los anexos II y III y el formulario del Ministerio no se mencionan en el texto. Es un dato concreto de la norma, no una fórmula trivial de aprobación.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"10.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 2 señala como fin primordial la reeducación y reinserción social de los sentenciados; la cita lo recoge y la opción 0 coincide. Castigo proporcional, intimidación y reparación económica no figuran en el texto. La pregunta es clara; el fin primordial es contenido central de temario, no una frase trivial.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 100.1 asigna el segundo grado al régimen ordinario (primero más estricto, tercero abierto); la cita contiene la correspondencia completa. Las opciones abierto, cerrado y preventivos no corresponden al segundo grado según el texto. Pregunta clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 100.2 dice que el Equipo Técnico puede proponer a la Junta de Tratamiento el modelo combinado; la cita recoge ese sujeto. Director, Juez de Vigilancia (que solo aprueba después) y el penado no proponen según el texto. Respuesta única y pregunta clara. Aunque es del mismo artículo que 11.2, comprueba un hecho distinto (quién propone frente a qué se requiere).\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"11.2\",\"verdict\":\"VALID\",\"reason\":\"El art. 100.2 dice que la medida 'necesitará de la ulterior aprobación del Juez de Vigilancia correspondiente, sin perjuicio de su inmediata ejecutividad'; la opción 0 lo reproduce y la cita lo contiene entero. Los distractores (Centro Directivo previo, Ministerio Fiscal, Consejo de Dirección) no figuran en el texto. Pregunta clara y bien formada.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "04",
+   "ids": [
+    "12.0",
+    "12.1",
+    "12.2",
+    "13.0",
+    "13.1",
+    "14.0",
+    "15.0",
+    "15.1",
+    "16.0",
+    "16.1"
+   ],
+   "prompt_sha256": "d23302ea0cc6fe458246fd7d95c0fd8c638ceef92481c8a8c26780335012487a",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "12.0": "815f4f5bce23be50fc00fb5d33c00276ab5a5efee7314955cfbdcef0d4f09874",
+    "12.1": "9271e5019c35577a6ba4e5da83055eeab0dcf75fb2cf3832d16e81a24ae8a85c",
+    "12.2": "9d246ecba559ff3985512496258f4d58abad1675813fcd8b6e39af274e97b3a1",
+    "13.0": "74af3fe812e58d8c263e7f06845f95cd9644da4e9079167afe86b8b63185e735",
+    "13.1": "101d7cecacba488af7ffef62d22a93f82084aa6cc460560a1d391b4cd1c47a09",
+    "14.0": "9d02b70a783fbc238c5441dc9ef81c219e27d8e66354a741362c262d2d9bcbd8",
+    "15.0": "4795de4f690ee02919d6d2afcf7dd1b91c9ff736b2fd80a5e56b45c7d202def9",
+    "15.1": "b492f4d4990069baffb834fad57b2d2dabb9f7d99c81bf18a9a6c6fe40a72b35",
+    "16.0": "387f71be2776d551d5e526ecd80872129fd5bf705a7f4da4b71343f0990a6b7c",
+    "16.1": "38b5e525dfcef285e66591a638def08e8c50cd115e87bd9d5481927c40e2ae68"
+   },
+   "veredictos": [
+    {
+     "question_id": "12.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 5 del art. 3 dice literalmente que los órganos directivos pueden dirigir la actividad de sus órganos dependientes mediante circulares, instrucciones y órdenes de servicio. La cita contiene todo lo necesario. Los distractores (reales decretos, autos, acuerdos de la Junta de Tratamiento) no aparecen en el texto. Es una pregunta clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 4 del art. 3 permite a los presos preventivos acceder a esas actividades en las mismas condiciones que los penados, en cuanto sea compatible con su situación procesal. La opción correcta recoge la condición y la igualdad, y la cita las contiene ambas. Los distractores (reserva a penados clasificados, autorización del juez, horario separado) los contradice el texto. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "12.2",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 2 dice que los derechos de los internos solo pueden restringirse cuando lo dispongan las leyes. La cita basta. Los distractores (Director, buen orden, Equipo Técnico) no tienen apoyo en el texto y quedan descartados por el 'sólo'. Es una pregunta clara y útil sobre un principio básico.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 9.2 LGP da preferencia a la AGE cuando los organismos autónomos concurren con ella, y la cita lo recoge íntegramente. Los distractores (organismos autónomos, prorrata, antigüedad) son incorrectos. La prorrata se aplica a otro supuesto, el de la AGE frente a la Seguridad Social, y no a este. Hay una cierta posibilidad de confusión con ese otro supuesto, pero la pregunta es inequívoca.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "13.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 9.2 LGP, última frase, dice que los créditos de la AGE y los de cuotas de la Seguridad Social se imputan a prorrata de su respectivo importe. La cita reproduce esa frase completa. Los demás distractores (preferencia de una u otra, antigüedad) son incorrectos. La pregunta es distinta de 13.0 porque trata otro supuesto.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "14.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 5.1 LCSP excluye los convenios incluidos en el ámbito del art. 346 TFUE concluidos en el sector de la defensa y la seguridad, y la cita lo recoge. Los distractores (organizaciones internacionales de defensa, cuantía inferior a un millón, comunidades autónomas) no aparecen como exclusión en el texto. La pregunta dice 'convenios', como el apartado 1, y no 'contratos'. Los apartados 2 y 4 hablan de otros supuestos de exclusión, pero ninguna opción los menciona. Es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 57.2 LGP dice que la financiación solo puede hacerse con cargo al remanente de tesorería no aplicado del ejercicio anterior o con mayores ingresos, y la cita contiene ambos elementos. Los distractores (Fondo de Contingencia, bajas por anulación, endeudamiento) quedan excluidos por el 'únicamente'. Es una pregunta clara y útil.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "15.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 57.4 LGP dice que el Ministro de Empleo y Seguridad Social remite a las Cortes el informe trimestral, y la cita lo contiene. Los distractores (Ministro de Hacienda, Intervención General, Tesorería General) no aparecen en ese apartado. Es una pregunta sobre un órgano concreto y es útil, y la respuesta es única. Se nota una posible desactualización de la denominación ministerial, pero el texto es la única fuente.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 25 LGSS dice que, si el apremio administrativo concurre con otros procedimientos de ejecución singular, es preferente aquel en el que primero se hubiera efectuado el embargo. La cita contiene la regla completa. Los distractores (apremio de la TGSS, judicial, mayor cuantía) contradicen el texto. La pregunta es clara.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "16.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El art. 25 LGSS dice que, en caso de concurso, los créditos de cuotas y demás créditos de la Seguridad Social quedan sometidos a la legislación concursal, y la cita lo recoge íntegro. Los distractores (Código Civil sin excepción, decisión de la TGSS, apremio en todo caso) contradicen el texto. La pregunta es clara y se centra en un supuesto distinto del de 16.0.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "04",
+    "transcripcion": "agent-a4a89c08675eef965.jsonl",
+    "respuesta_sha256": "3805604e430d7fd9bcf1224602304d5526713ec5b363223cd430c38b429f4928"
+   },
+   "registrada_el": "2026-12-28T07:54:44",
+   "intentos": [
+    {
+     "t": "2026-12-28T07:54:44",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "04",
+      "transcripcion": "agent-a4a89c08675eef965.jsonl",
+      "respuesta_sha256": "3805604e430d7fd9bcf1224602304d5526713ec5b363223cd430c38b429f4928"
+     },
+     "respuesta": "[\n{\"question_id\":\"12.0\",\"verdict\":\"VALID\",\"reason\":\"El apartado 5 del art. 3 dice literalmente que los órganos directivos pueden dirigir la actividad de sus órganos dependientes mediante circulares, instrucciones y órdenes de servicio. La cita contiene todo lo necesario. Los distractores (reales decretos, autos, acuerdos de la Junta de Tratamiento) no aparecen en el texto. Es una pregunta clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado 4 del art. 3 permite a los presos preventivos acceder a esas actividades en las mismas condiciones que los penados, en cuanto sea compatible con su situación procesal. La opción correcta recoge la condición y la igualdad, y la cita las contiene ambas. Los distractores (reserva a penados clasificados, autorización del juez, horario separado) los contradice el texto. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"12.2\",\"verdict\":\"VALID\",\"reason\":\"El apartado 2 dice que los derechos de los internos solo pueden restringirse cuando lo dispongan las leyes. La cita basta. Los distractores (Director, buen orden, Equipo Técnico) no tienen apoyo en el texto y quedan descartados por el 'sólo'. Es una pregunta clara y útil sobre un principio básico.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 9.2 LGP da preferencia a la AGE cuando los organismos autónomos concurren con ella, y la cita lo recoge íntegramente. Los distractores (organismos autónomos, prorrata, antigüedad) son incorrectos. La prorrata se aplica a otro supuesto, el de la AGE frente a la Seguridad Social, y no a este. Hay una cierta posibilidad de confusión con ese otro supuesto, pero la pregunta es inequívoca.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"13.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 9.2 LGP, última frase, dice que los créditos de la AGE y los de cuotas de la Seguridad Social se imputan a prorrata de su respectivo importe. La cita reproduce esa frase completa. Los demás distractores (preferencia de una u otra, antigüedad) son incorrectos. La pregunta es distinta de 13.0 porque trata otro supuesto.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"14.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 5.1 LCSP excluye los convenios incluidos en el ámbito del art. 346 TFUE concluidos en el sector de la defensa y la seguridad, y la cita lo recoge. Los distractores (organizaciones internacionales de defensa, cuantía inferior a un millón, comunidades autónomas) no aparecen como exclusión en el texto. La pregunta dice 'convenios', como el apartado 1, y no 'contratos'. Los apartados 2 y 4 hablan de otros supuestos de exclusión, pero ninguna opción los menciona. Es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 57.2 LGP dice que la financiación solo puede hacerse con cargo al remanente de tesorería no aplicado del ejercicio anterior o con mayores ingresos, y la cita contiene ambos elementos. Los distractores (Fondo de Contingencia, bajas por anulación, endeudamiento) quedan excluidos por el 'únicamente'. Es una pregunta clara y útil.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"15.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 57.4 LGP dice que el Ministro de Empleo y Seguridad Social remite a las Cortes el informe trimestral, y la cita lo contiene. Los distractores (Ministro de Hacienda, Intervención General, Tesorería General) no aparecen en ese apartado. Es una pregunta sobre un órgano concreto y es útil, y la respuesta es única. Se nota una posible desactualización de la denominación ministerial, pero el texto es la única fuente.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.0\",\"verdict\":\"VALID\",\"reason\":\"El art. 25 LGSS dice que, si el apremio administrativo concurre con otros procedimientos de ejecución singular, es preferente aquel en el que primero se hubiera efectuado el embargo. La cita contiene la regla completa. Los distractores (apremio de la TGSS, judicial, mayor cuantía) contradicen el texto. La pregunta es clara.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},\n{\"question_id\":\"16.1\",\"verdict\":\"VALID\",\"reason\":\"El art. 25 LGSS dice que, en caso de concurso, los créditos de cuotas y demás créditos de la Seguridad Social quedan sometidos a la legislación concursal, y la cita lo recoge íntegro. Los distractores (Código Civil sin excepción, decisión de la TGSS, apremio en todo caso) contradicen el texto. La pregunta es clara y se centra en un supuesto distinto del de 16.0.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}\n]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  },
+  {
+   "tanda": "05",
+   "ids": [
+    "17.0",
+    "17.1"
+   ],
+   "prompt_sha256": "75b61c324ac1037696ab84578adbb23345200fd17de8c7a4b08e5ff0e3bd57e0",
+   "estado": "ACEPTADA",
+   "huellas": {
+    "17.0": "f4097cca329a2c54f360e8fec98e936a47cb7e62b347be81947902a001e172fe",
+    "17.1": "21cd71dc67cc7bb3d8ae92da8a6147e80d3fd82f667228e91f8814399be5e947"
+   },
+   "veredictos": [
+    {
+     "question_id": "17.0",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 2 del art. 16 dice literalmente que las Salas de lo Contencioso-administrativo de los TSJ, cuando el número de sus miembros exceda de cinco, actuarán divididas en Secciones; la opción A (cinco) es correcta. La cita recoge íntegramente ese elemento. Las opciones tres, siete y diez contradicen el texto y no hay otro caso válido. La pregunta es clara, y es material de examen útil (umbral numérico). Sin parecidas.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    },
+    {
+     "question_id": "17.1",
+     "verdict_juez": "VALID",
+     "verdict": "VALID",
+     "reason": "El apartado 4 del art. 16 indica que la Sección que resuelve casación para unificación de doctrina y revisión se completa con Magistrados hasta un total de cinco miembros; la opción A (cinco) está respaldada. La cita incluye la composición completa y la cifra total. Ninguna otra opción (tres, siete, nueve) es defendible; el 'tres' del apartado 3 se refiere a la vista y fallo ordinario, no a esta Sección, y no figura en la cita ni confunde la pregunta, que especifica la Sección de casación/revisión. Pregunta clara y útil (cifra concreta). Sin parecidas en la lista; aunque comparte el número cinco con 17.0, prueban hechos distintos.",
+     "criteria_checked": {
+      "respaldada": true,
+      "cita_suficiente": true,
+      "unica": true,
+      "clara": true,
+      "duplicada_de": ""
+     },
+     "coherente": true
+    }
+   ],
+   "evidencia": {
+    "herramientas": [
+     "Read",
+     "SubagentHandback"
+    ],
+    "no_permitidas": [],
+    "lecturas_tanda": 1,
+    "ok": true,
+    "tanda": "05",
+    "transcripcion": "agent-acc54ae883577515c.jsonl",
+    "respuesta_sha256": "f44f6bb1b09594bc09c3dc133bd58cd1c356bbb774b45f9872cfb3a174c5d81e"
+   },
+   "registrada_el": "2026-12-28T07:55:09",
+   "intentos": [
+    {
+     "t": "2026-12-28T07:55:09",
+     "evidencia": {
+      "herramientas": [
+       "Read",
+       "SubagentHandback"
+      ],
+      "no_permitidas": [],
+      "lecturas_tanda": 1,
+      "ok": true,
+      "tanda": "05",
+      "transcripcion": "agent-acc54ae883577515c.jsonl",
+      "respuesta_sha256": "f44f6bb1b09594bc09c3dc133bd58cd1c356bbb774b45f9872cfb3a174c5d81e"
+     },
+     "respuesta": "[{\"question_id\":\"17.0\",\"verdict\":\"VALID\",\"reason\":\"El apartado 2 del art. 16 dice literalmente que las Salas de lo Contencioso-administrativo de los TSJ, cuando el número de sus miembros exceda de cinco, actuarán divididas en Secciones; la opción A (cinco) es correcta. La cita recoge íntegramente ese elemento. Las opciones tres, siete y diez contradicen el texto y no hay otro caso válido. La pregunta es clara, y es material de examen útil (umbral numérico). Sin parecidas.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}},{\"question_id\":\"17.1\",\"verdict\":\"VALID\",\"reason\":\"El apartado 4 del art. 16 indica que la Sección que resuelve casación para unificación de doctrina y revisión se completa con Magistrados hasta un total de cinco miembros; la opción A (cinco) está respaldada. La cita incluye la composición completa y la cifra total. Ninguna otra opción (tres, siete, nueve) es defendible; el 'tres' del apartado 3 se refiere a la vista y fallo ordinario, no a esta Sección, y no figura en la cita ni confunde la pregunta, que especifica la Sección de casación/revisión. Pregunta clara y útil (cifra concreta). Sin parecidas en la lista; aunque comparte el número cinco con 17.0, prueban hechos distintos.\",\"criteria_checked\":{\"respaldada\":true,\"cita_suficiente\":true,\"unica\":true,\"clara\":true,\"duplicada_de\":\"\"}}]",
+     "resultado": "ACEPTADA"
+    }
+   ]
+  }
+ ]
+}

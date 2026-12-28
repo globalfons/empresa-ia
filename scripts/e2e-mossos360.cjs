@@ -59,7 +59,10 @@ const OP = 'mossos-esquadra';
     const m2 = p.locator('[data-mod="prueba_fisica"]');
     if (await m2.count()) { await m2.locator('summary').click(); await m2.locator('input[name="t"]').fill('Course Navette: palier 7'); await m2.locator('.reg-manual button').click(); await p.waitForTimeout(300); }
     ok('18 REGISTRO MANUAL anotado', /palier 7/.test(await texto()));
-    ok('19 CALENDARIO · próximas fechas oficial/previsión', /Próximas fechas/.test(await texto()));
+    // El panel solo muestra fechas futuras del perfil: si el calendario oficial ya ha pasado, el bloque no debe aparecer
+    const hoyISO = new Date().toISOString().slice(0, 10);
+    const futuras = (JSON.parse(fs.readFileSync(path.join(RAIZ, `catalogo/perfiles/${OP}.json`), 'utf8')).calendario || []).some((c) => c.fecha >= hoyISO);
+    ok(`19 CALENDARIO · próximas fechas oficial/previsión (${futuras ? 'con' : 'sin'} fechas futuras)`, /Próximas fechas/.test(await texto()) === futuras);
     await p.waitForSelector('#avisos-t', { timeout: 6000 }).catch(() => {});
     ok('19b AVISOS tipificados de la convocatoria seguida', /Avisos de tus convocatorias/.test(await texto()));
     await ir(`admin/oposiciones/${OP}/quality/`);
